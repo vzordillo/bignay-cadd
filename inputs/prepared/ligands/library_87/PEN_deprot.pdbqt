@@ -1,0 +1,21 @@
+REMARK SMILES CC(=O)CCC(=O)[O-]
+REMARK SMILES IDX 4 1 2 2 3 3 1 4 5 5 6 6 7 7 8 8
+REMARK H PARENT
+REMARK INDEX MAP 4 1 2 2 3 3 1 4 5 5 6 6 7 7 8 8
+ROOT
+ATOM      1  C   UNL     1       0.300  -0.403   0.820  1.00  0.00    +0.081 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1      -0.838  -1.076   0.078  1.00  0.00    +0.130 C 
+ATOM      3  O   UNL     1      -1.776  -1.595   0.694  1.00  0.00    -0.300 OA
+ATOM      4  C   UNL     1      -0.793  -1.124  -1.426  1.00  0.00    +0.087 C 
+ENDBRANCH   1   2
+BRANCH   1   5
+ATOM      5  C   UNL     1       0.343   1.100   0.596  1.00  0.00    +0.060 C 
+BRANCH   5   6
+ATOM      6  C   UNL     1       1.021   1.545  -0.699  1.00  0.00    +0.042 C 
+ATOM      7  O   UNL     1       1.699   0.667  -1.300  1.00  0.00    -0.550 OA
+ATOM      8  O   UNL     1       0.806   2.748  -1.014  1.00  0.00    -0.550 OA
+ENDBRANCH   5   6
+ENDBRANCH   1   5
+TORSDOF 3

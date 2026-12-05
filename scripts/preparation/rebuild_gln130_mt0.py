@@ -5,6 +5,7 @@ are replaced using ideal Phenix residue geometry anchored on fixed (N, CA, CB).
 """
 import argparse
 from datetime import datetime
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -18,8 +19,13 @@ from mmtbx.rotamer.rotamer_eval import RotamerEval
 from mmtbx.validation.clashscore import check_and_add_hydrogen, clashscore
 from scitbx.array_family import flex
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "archive"))
-from rebuild_sidechains import anchor_basis, digest, identity
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
+from bignay_cadd.structure_qc import anchor_basis, phenix_atom_identity as identity
+
+
+def digest(path: Path) -> str:
+    """Compute the hexadecimal SHA-256 digest of a file on disk."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def main():

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:29:39.658065+09:00",
+  "status": "protonated_models_generated_pending_molprobity_qc",
+  "openmm_version": "8.6.1",
+  "inputs": {
+    "model": "outputs/receptor_preparation/gln130-mt0-001/candidate.pdb",
+    "model_sha256": "2766803dc85f18fdac86e47547123565b8fed3d735c2c17d79b7cc903b0c0fb7",
+    "baseline_v2": "inputs/prepared/6rz4/refined-heavy-atoms-v2-qc.pdb",
+    "baseline_v2_sha256": "5a4de6faa41b2f0e21bcaeced8e739ae0e88c62eaadadb894c47d7d2ac2f54e6",
+    "decisions_record": "records/6rz4-protonation-decisions-v2.json",
+    "decisions_sha256": "f40902738fa2a050ddaf0e1d3bee74a2009d9e7959b5e0a3cf14363d81750fe6"
+  },
+  "terminal_OXT_added": [
+    {
+      "chain": "A",
+      "residue": 222,
+      "resname": "LYS",
+      "C_OXT_angstrom": 1.25,
+      "CA_C_OXT_deg": 120.0,
+      "O_C_OXT_deg": 120.35
+    },
+    {
+      "chain": "B",
+      "residue": 300,
+      "resname": "GLY",
+      "C_OXT_angstrom": 1.25,
+      "CA_C_OXT_deg": 120.0,
+      "O_C_OXT_deg": 118.97
+    }
+  ],
+  "h_minimization": {
+    "forcefield": [
+      "amber14-all.xml",
+      "amber14/tip3pfb.xml",
+      "implicit/gbn2.xml"
+    ],
+    "max_iterations": 1000,
+    "heavy_atoms_frozen": true,
+    "energy_before_kj_mol": -26636.55,
+    "energy_after_kj_mol": -27118.83,
+    "planar_projection": {
+      "projected_hydrogens": 107,
+      "max_projection_shift_angstrom": 0.3154,
+      "ash69": {
+        "chain": "A",
+        "residue": 69,
+        "dihedral_CB_CG_OD2_HD2_deg": 180.0,
+        "r_OH_angstrom": 0.974
+      }
+    },
+    "max_heavy_displacement_during_hmin_A": 0.0,
+    "max_experimental_displacement_vs_raw_cif_A": 0.0,
+    "experimental_atoms_verified": 2217
+  },
+  "protonation_checks": {
+    "disulfide_cys_without_HG": true,
+    "a69_asp_protonated_HD2": true,
+    "b291_asp_deprotonated": true,
+    "a175_glu_deprotonated": true,
+    "terminal_OXT_present": true,
+    "all_his_neutral_expected_tautomers": true
+  },
+  "water_checks": {
+    "W:2106": {
+      "r_OH_angstrom": 0.9572,
+      "H_O_H_degrees": 104.52,
+      "H1_to_acceptor_1": {
+        "O_acceptor_A": 2.722,
+        "H_acceptor_A": 1.842,
+        "O_H_acceptor_deg": 151.5
+      },
+      "H2_to_acceptor_2": {
+        "O_acceptor_A": 2.785,
+        "H_acceptor_A": 1.904,
+        "O_H_acceptor_deg": 151.8
+      },
+      "min_distance_to_protein_atom_A": 1.842,
+      "min_distance_to_KNT_heavy_atom_A": 1.904
+    },
+    "W:2111": {
+      "r_OH_angstrom": 0.9572,
+      "H_O_H_degrees": 104.52,
+      "H1_to_acceptor_1": {
+        "O_acceptor_A": 3.005,
+        "H_acceptor_A": 2.182,
+        "O_H_acceptor_deg": 143.3
+      },
+      "H2_to_acceptor_2": {
+        "O_acceptor_A": 3.246,
+        "H_acceptor_A": 2.419,
+        "O_H_acceptor_deg": 144.4
+      },
+      "min_distance_to_protein_atom_A": 2.367,
+      "min_distance_to_KNT_heavy_atom_A": 2.182
+    }
+  },
+  "outputs": {
+    "dry_protonated_pdb": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-002/dry_protonated.pdb",
+    "dry_protonated_sha256": "99340bce6e9663b6973209e10d94617ecdeef61fa772a72addf74c10e6c573a5",
+    "dry_atom_count": 4705,
+    "dry_heavy_atom_count": 2317,
+    "waters_protonated_pdb": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-002/waters_protonated.pdb",
+    "waters_protonated_sha256": "023fcd7989a4be56dc2f2657ae6a45ac5f6d196350e769ea2571d446591c4a55",
+    "waters_atom_count": 4711,
+    "waters_heavy_atom_count": 2319
+  },
+  "elapsed_seconds": 40.43171216599876
+}

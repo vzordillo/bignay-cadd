@@ -1,0 +1,6803 @@
+PRO_neutral
+  RxDock  12042619173D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.8168   36.9945   51.8055 C   0  0  0  0  0  0
+   41.2083   35.9902   50.8393 C   0  0  0  0  0  0
+   40.3550   34.9505   51.5758 C   0  0  0  0  0  0
+   41.2263   33.9263   52.3292 C   0  0  0  0  0  0
+   40.4411   33.4375   53.4396 O   0  0  0  0  0  0
+   41.1090   32.8040   54.4440 C   0  0  0  0  0  0
+   42.2899   32.9778   54.7157 O   0  0  0  0  0  0
+   40.1785   31.8395   55.1559 C   0  0  0  0  0  0
+   40.4171   30.4083   54.6815 C   0  0  0  0  0  0
+   40.3703   31.9511   56.6638 C   0  0  0  0  0  0
+   41.6786   32.7490   51.4180 C   0  0  0  0  0  0
+   42.6306   31.7741   52.1485 C   0  0  0  0  0  0
+   43.0041   30.5446   51.3298 C   0  0  0  0  0  0
+   42.3130   33.2472   50.1063 C   0  0  0  0  0  0
+   43.6356   33.7240   50.3170 O   0  0  0  0  0  0
+   43.9390   34.1139   49.4682 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+15.87464109,3.32740178,-9.75034422,178.08624890,-158.85115320,26.44356329
+-177.26995427,61.41913524,-63.16179397,1.89805337
+
+>  <CHROM.1>
+-74.34155033,153.12518047,-162.83495193,24.87877009,100.66307625,176.09798687
+175.12974199,76.13985956,-173.86950067,41.54811284,33.16020972,52.71595678
+1.07039055,1.03170682,-0.50865632
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-17.2436
+
+>  <SCORE.INTER>
+-7.02157
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.831125
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-17.5957
+
+>  <SCORE.INTER.norm>
+-0.468105
+
+>  <SCORE.INTRA>
+6.0911
+
+>  <SCORE.INTRA.DIHEDRAL>
+3.41437
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.79348
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.406073
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-16.3131
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+2.273
+
+>  <SCORE.SYSTEM.POLAR>
+-4.93459
+
+>  <SCORE.SYSTEM.VDW>
+-0.671995
+
+>  <SCORE.SYSTEM.norm>
+-1.08754
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.14957
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619173D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   38.9222   24.8828   57.5489 C   0  0  0  0  0  0
+   39.7592   26.1251   57.8114 C   0  0  0  0  0  0
+   39.6349   26.5866   59.2684 C   0  0  0  0  0  0
+   40.5789   27.7652   59.5771 C   0  0  0  0  0  0
+   40.0421   28.9257   58.9037 O   0  0  0  0  0  0
+   40.4671   29.1596   57.6306 C   0  0  0  0  0  0
+   41.3221   28.5051   57.0484 O   0  0  0  0  0  0
+   39.7404   30.3613   57.0554 C   0  0  0  0  0  0
+   40.1721   31.6436   57.7621 C   0  0  0  0  0  0
+   39.9976   30.4543   55.5560 C   0  0  0  0  0  0
+   40.7143   28.0318   61.1041 C   0  0  0  0  0  0
+   39.4553   28.7063   61.6956 C   0  0  0  0  0  0
+   38.3468   27.7291   62.0671 C   0  0  0  0  0  0
+   41.9758   28.8504   61.4358 C   0  0  0  0  0  0
+   43.1602   28.1336   61.1130 O   0  0  0  0  0  0
+   43.1571   27.3146   61.6550 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+21.21679528,-12.10736557,-1.47922623,77.91810099,4.11881512,25.94218743,-67.25499100
+61.80498717,-67.78959642,112.44360277
+
+>  <CHROM.1>
+174.72634056,71.64391981,-90.07288729,-4.36262797,68.58884823,-74.18822540
+84.02855252,-64.37289342,-60.81721221,40.31298577,28.38285754,59.04547302
+1.39086493,1.16709161,2.16814582
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.2613
+
+>  <SCORE.INTER>
+-2.39501
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0.014932
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.8697
+
+>  <SCORE.INTER.norm>
+-0.159667
+
+>  <SCORE.INTRA>
+1.65863
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.66145
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+-0.101078
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.110576
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.5249
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+8.0298
+
+>  <SCORE.SYSTEM.POLAR>
+-6.88291
+
+>  <SCORE.SYSTEM.VDW>
+-1.13793
+
+>  <SCORE.SYSTEM.norm>
+-1.36833
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.41742
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619173D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   39.1294   29.9123   59.2622 C   0  0  0  0  0  0
+   38.6446   28.4768   59.1320 C   0  0  0  0  0  0
+   39.5167   27.5150   59.9479 C   0  0  0  0  0  0
+   38.9983   26.0657   59.8676 C   0  0  0  0  0  0
+   39.9049   25.2479   60.6406 O   0  0  0  0  0  0
+   40.0593   23.9511   60.2525 C   0  0  0  0  0  0
+   39.5519   23.4555   59.2548 O   0  0  0  0  0  0
+   40.9316   23.2128   61.2510 C   0  0  0  0  0  0
+   42.3010   23.8772   61.3679 C   0  0  0  0  0  0
+   40.2367   23.1583   62.6064 C   0  0  0  0  0  0
+   37.5437   25.9262   60.4022 C   0  0  0  0  0  0
+   37.4457   26.2142   61.9180 C   0  0  0  0  0  0
+   36.1757   26.9502   62.3268 C   0  0  0  0  0  0
+   36.9381   24.5497   60.0705 C   0  0  0  0  0  0
+   35.5843   24.4617   60.4949 O   0  0  0  0  0  0
+   35.2539   23.5786   60.2202 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+29.57877563,-3.47657997,-177.10236268,71.72302995,-6.26769269,26.52996787
+172.94270323,61.10895295,-64.48177034,111.49260047
+
+>  <CHROM.1>
+177.68578717,178.71042522,-150.18469720,4.69357592,-58.81622221,-65.89002900
+142.85621538,-176.60352501,177.71336817,38.82904641,25.52072324,60.59136864
+-2.15478469,-0.11925480,2.84174818
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.5368
+
+>  <SCORE.INTER>
+-4.6176
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.03923
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.4842
+
+>  <SCORE.INTER.norm>
+-0.30784
+
+>  <SCORE.INTRA>
+1.78445
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.09575
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+-0.258112
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.118964
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-18.7037
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+7.51106
+
+>  <SCORE.SYSTEM.POLAR>
+-6.019
+
+>  <SCORE.SYSTEM.VDW>
+-1.99458
+
+>  <SCORE.SYSTEM.norm>
+-1.24691
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.43579
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   42.2623   33.3544   47.3689 C   0  0  0  0  0  0
+   41.1436   33.5029   48.3882 C   0  0  0  0  0  0
+   41.6731   34.0262   49.7288 C   0  0  0  0  0  0
+   40.5672   34.0721   50.8014 C   0  0  0  0  0  0
+   41.1724   33.6724   52.0514 O   0  0  0  0  0  0
+   41.5333   32.3649   52.1790 C   0  0  0  0  0  0
+   41.3819   31.5111   51.3150 O   0  0  0  0  0  0
+   42.1268   32.1242   53.5548 C   0  0  0  0  0  0
+   41.0346   31.7695   54.5605 C   0  0  0  0  0  0
+   43.1765   31.0216   53.4813 C   0  0  0  0  0  0
+   39.9250   35.4834   50.9305 C   0  0  0  0  0  0
+   39.6177   36.1163   49.5538 C   0  0  0  0  0  0
+   38.4562   35.4606   48.8171 C   0  0  0  0  0  0
+   40.7868   36.4321   51.7842 C   0  0  0  0  0  0
+   42.1211   36.5005   51.2987 O   0  0  0  0  0  0
+   42.6116   37.1107   51.8916 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+170.41992065,-13.40253944,173.09072868,75.94051141,-11.05321950,26.18965303
+57.00182547,175.48340799,-65.38466787,-5.29492856
+
+>  <CHROM.1>
+-175.40087229,141.79305265,-70.23187605,0.00633816,88.33262345,44.57153348
+71.39408518,53.89566087,-179.41104822,41.15220384,33.84006898,51.05151600
+-2.41857465,-1.16845620,1.48782166
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.2016
+
+>  <SCORE.INTER>
+-6.13864
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0.0139921
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-19.6086
+
+>  <SCORE.INTER.norm>
+-0.409243
+
+>  <SCORE.INTRA>
+3.40624
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.31316
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.47238
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.227083
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-18.4692
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.25133
+
+>  <SCORE.SYSTEM.POLAR>
+-5.30376
+
+>  <SCORE.SYSTEM.REPUL>
+0.0345711
+
+>  <SCORE.SYSTEM.VDW>
+-2.23498
+
+>  <SCORE.SYSTEM.norm>
+-1.23128
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.41344
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.6730   33.0160   47.3195 C   0  0  0  0  0  0
+   40.8319   33.2014   48.5728 C   0  0  0  0  0  0
+   41.7096   33.4646   49.8024 C   0  0  0  0  0  0
+   40.8969   34.0636   50.9670 C   0  0  0  0  0  0
+   41.4974   33.5872   52.1920 O   0  0  0  0  0  0
+   41.3655   32.2613   52.4762 C   0  0  0  0  0  0
+   40.6824   31.4741   51.8343 O   0  0  0  0  0  0
+   42.1708   31.9153   53.7150 C   0  0  0  0  0  0
+   41.8156   30.5186   54.2184 C   0  0  0  0  0  0
+   43.6607   32.0207   53.4115 C   0  0  0  0  0  0
+   40.8757   35.6192   50.9363 C   0  0  0  0  0  0
+   40.4822   36.2275   52.3021 C   0  0  0  0  0  0
+   40.8891   37.6863   52.4697 C   0  0  0  0  0  0
+   39.9657   36.1605   49.8181 C   0  0  0  0  0  0
+   40.5742   36.0231   48.5408 O   0  0  0  0  0  0
+   41.4188   36.5235   48.5695 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+12.73992198,11.87096669,-179.01878138,73.75209948,177.03985551,28.23922744
+60.80063390,-57.83240734,-66.72542078,-6.00640180
+
+>  <CHROM.1>
+162.89378779,147.91737604,-69.06771872,-6.65776620,168.32963516,-161.25177306
+160.54753702,-75.14007206,-59.09186868,41.27597648,33.82962676,51.20657574
+-2.84371584,-1.31586425,1.13525824
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-19.4779
+
+>  <SCORE.INTER>
+-4.63661
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-18.0366
+
+>  <SCORE.INTER.norm>
+-0.309107
+
+>  <SCORE.INTRA>
+3.05359
+
+>  <SCORE.INTRA.DIHEDRAL>
+-0.598258
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.762282
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.203573
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-17.8949
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+2.84602
+
+>  <SCORE.SYSTEM.POLAR>
+-5.29656
+
+>  <SCORE.SYSTEM.REPUL>
+0.066777
+
+>  <SCORE.SYSTEM.VDW>
+-1.6435
+
+>  <SCORE.SYSTEM.norm>
+-1.19299
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.29853
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.0010   37.1396   51.9577 C   0  0  0  0  0  0
+   41.6793   35.9033   51.3883 C   0  0  0  0  0  0
+   41.0323   34.6167   51.9151 C   0  0  0  0  0  0
+   41.7509   33.3588   51.3890 C   0  0  0  0  0  0
+   41.1178   32.2180   52.0105 O   0  0  0  0  0  0
+   41.2745   32.0749   53.3563 C   0  0  0  0  0  0
+   41.9955   32.7762   54.0540 O   0  0  0  0  0  0
+   40.4423   30.9069   53.8524 C   0  0  0  0  0  0
+   41.2090   29.5952   53.7047 C   0  0  0  0  0  0
+   40.0362   31.1383   55.3031 C   0  0  0  0  0  0
+   41.6858   33.2440   49.8386 C   0  0  0  0  0  0
+   40.2465   33.0032   49.3281 C   0  0  0  0  0  0
+   39.4929   34.2802   48.9774 C   0  0  0  0  0  0
+   42.6410   32.1623   49.3010 C   0  0  0  0  0  0
+   42.8748   32.3215   47.9078 O   0  0  0  0  0  0
+   42.0110   32.2023   47.4560 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+172.92557895,1.64805212,1.37667767,74.66880769,-4.18580290,27.42281856,-69.10216108
+62.34335626,-65.80822286,1.68028619
+
+>  <CHROM.1>
+-177.63302079,176.42871107,-67.01888742,-6.16558374,85.54489977,-66.67496780
+92.31539774,-162.79271081,-62.81833055,41.24040311,32.98028396,51.59039049
+1.06152526,1.37399234,-0.50654654
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-28.4281
+
+>  <SCORE.INTER>
+-7.88007
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-21.2801
+
+>  <SCORE.INTER.norm>
+-0.525338
+
+>  <SCORE.INTRA>
+1.52757
+
+>  <SCORE.INTRA.DIHEDRAL>
+-2.55758
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.215923
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.101838
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-22.0756
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+2.86496
+
+>  <SCORE.SYSTEM.POLAR>
+-6.88893
+
+>  <SCORE.SYSTEM.VDW>
+-0.0857085
+
+>  <SCORE.SYSTEM.norm>
+-1.47171
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.89521
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   44.2329   30.8848   53.0594 C   0  0  0  0  0  0
+   43.8667   32.2387   53.6472 C   0  0  0  0  0  0
+   43.3181   33.1857   52.5732 C   0  0  0  0  0  0
+   42.0051   32.6578   51.9625 C   0  0  0  0  0  0
+   41.1093   32.3775   53.0614 O   0  0  0  0  0  0
+   41.1129   31.1098   53.5604 C   0  0  0  0  0  0
+   41.3199   30.0999   52.9003 O   0  0  0  0  0  0
+   40.8007   31.1377   55.0452 C   0  0  0  0  0  0
+   39.3599   31.5803   55.2868 C   0  0  0  0  0  0
+   41.0567   29.7645   55.6551 C   0  0  0  0  0  0
+   41.3601   33.6733   50.9757 C   0  0  0  0  0  0
+   40.5584   34.7741   51.7075 C   0  0  0  0  0  0
+   40.1757   35.9531   50.8214 C   0  0  0  0  0  0
+   40.4836   32.9733   49.9206 C   0  0  0  0  0  0
+   41.2481   32.0846   49.1166 O   0  0  0  0  0  0
+   41.8969   32.6309   48.6216 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+168.89403953,174.65120509,22.09044650,76.54842775,-27.43781082,27.43266235
+-69.26580336,61.48248150,-65.74779029,113.18733388
+
+>  <CHROM.1>
+63.31228300,52.59554425,-92.50601552,-32.52266345,67.59395413,-80.98046908
+167.00594362,-61.73282409,-63.97484449,41.46213660,32.28359671,52.58645653
+-1.46843376,0.44289896,-0.94252415
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-17.4856
+
+>  <SCORE.INTER>
+-3.30439
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-16.7044
+
+>  <SCORE.INTER.norm>
+-0.220293
+
+>  <SCORE.INTRA>
+6.01019
+
+>  <SCORE.INTRA.DIHEDRAL>
+4.07184
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.38384
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.40068
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.1914
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+9.05639
+
+>  <SCORE.SYSTEM.POLAR>
+-6.86534
+
+>  <SCORE.SYSTEM.VDW>
+-1.37747
+
+>  <SCORE.SYSTEM.norm>
+-1.3461
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.16571
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.3487   21.8962   62.6848 C   0  0  0  0  0  0
+   40.7738   22.7987   61.5370 C   0  0  0  0  0  0
+   40.5537   22.1198   60.1797 C   0  0  0  0  0  0
+   41.0247   23.0096   59.0127 C   0  0  0  0  0  0
+   40.4856   24.3306   59.2425 O   0  0  0  0  0  0
+   40.2031   25.0879   58.1458 C   0  0  0  0  0  0
+   40.4023   24.7425   56.9885 O   0  0  0  0  0  0
+   39.6286   26.4253   58.5749 C   0  0  0  0  0  0
+   38.4136   26.2276   59.4775 C   0  0  0  0  0  0
+   40.7006   27.2484   59.2794 C   0  0  0  0  0  0
+   42.5755   23.0636   58.8971 C   0  0  0  0  0  0
+   43.1598   24.3817   59.4550 C   0  0  0  0  0  0
+   43.3739   24.3737   60.9636 C   0  0  0  0  0  0
+   43.0536   22.8258   57.4526 C   0  0  0  0  0  0
+   44.4246   22.4522   57.4140 O   0  0  0  0  0  0
+   44.9375   23.2021   57.7869 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+170.00207094,171.19470976,-0.66252300,76.20311638,-176.11518988,26.30974203
+172.08108249,-55.80995465,-65.06039934,-7.91767734
+
+>  <CHROM.1>
+-178.13885516,-47.43446318,-149.54914464,-1.82675432,-55.04541526,-102.82937376
+84.04530305,-161.24472691,-61.92294296,41.30767134,24.06071610,59.28309398
+0.48950467,-0.63318984,2.24417498
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-22.4048
+
+>  <SCORE.INTER>
+-9.70054
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-2.73314
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-13.8078
+
+>  <SCORE.INTER.norm>
+-0.646702
+
+>  <SCORE.INTRA>
+4.91778
+
+>  <SCORE.INTRA.DIHEDRAL>
+3.26234
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.696173
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.327852
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-17.6221
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.172
+
+>  <SCORE.SYSTEM.POLAR>
+-5.30376
+
+>  <SCORE.SYSTEM.REPUL>
+0.002474
+
+>  <SCORE.SYSTEM.VDW>
+-1.18768
+
+>  <SCORE.SYSTEM.norm>
+-1.1748
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.49366
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   37.6152   24.3885   59.9397 C   0  0  0  0  0  0
+   39.0270   24.9283   60.1061 C   0  0  0  0  0  0
+   39.1618   26.3363   59.5137 C   0  0  0  0  0  0
+   40.6083   26.8600   59.6080 C   0  0  0  0  0  0
+   40.6869   28.0398   58.7773 O   0  0  0  0  0  0
+   40.4956   27.8733   57.4387 C   0  0  0  0  0  0
+   40.2269   26.8081   56.8988 O   0  0  0  0  0  0
+   40.6876   29.1962   56.7203 C   0  0  0  0  0  0
+   40.8313   28.9790   55.2162 C   0  0  0  0  0  0
+   39.5198   30.1267   57.0258 C   0  0  0  0  0  0
+   41.0245   27.1911   61.0703 C   0  0  0  0  0  0
+   40.3569   28.4845   61.5916 C   0  0  0  0  0  0
+   38.8910   28.3143   61.9710 C   0  0  0  0  0  0
+   42.5542   27.2668   61.2303 C   0  0  0  0  0  0
+   42.9248   27.4857   62.5851 O   0  0  0  0  0  0
+   42.7347   26.6547   63.0728 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+16.30914326,-170.17434623,-5.93524294,76.50518062,0.05833955,26.03289662
+-67.56104765,61.45098948,-66.05905918,-22.84654196
+
+>  <CHROM.1>
+-176.84498899,167.77681816,-64.38561354,2.13566463,165.60521083,-73.36840004
+76.24141376,-176.29572105,71.03474876,40.31671646,27.48165756,59.33886551
+1.48174660,0.77843837,1.97672947
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-27.7305
+
+>  <SCORE.INTER>
+-6.60256
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.40122
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.2384
+
+>  <SCORE.INTER.norm>
+-0.440171
+
+>  <SCORE.INTRA>
+0.835923
+
+>  <SCORE.INTRA.DIHEDRAL>
+-5.7968
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.14388
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0557282
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-21.9639
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.06358
+
+>  <SCORE.SYSTEM.POLAR>
+-6.91931
+
+>  <SCORE.SYSTEM.VDW>
+-0.470012
+
+>  <SCORE.SYSTEM.norm>
+-1.46426
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.8487
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.9705   28.8931   55.5172 C   0  0  0  0  0  0
+   41.7623   29.9476   54.7598 C   0  0  0  0  0  0
+   41.2002   30.1645   53.3497 C   0  0  0  0  0  0
+   41.6848   31.4943   52.7396 C   0  0  0  0  0  0
+   41.6816   31.3281   51.3041 O   0  0  0  0  0  0
+   42.3977   32.2260   50.5712 C   0  0  0  0  0  0
+   43.2849   32.9419   51.0170 O   0  0  0  0  0  0
+   41.9161   32.2202   49.1321 C   0  0  0  0  0  0
+   40.5821   32.9513   49.0053 C   0  0  0  0  0  0
+   42.9696   32.8517   48.2299 C   0  0  0  0  0  0
+   40.7891   32.6974   53.1536 C   0  0  0  0  0  0
+   41.3175   34.0403   52.5988 C   0  0  0  0  0  0
+   40.2626   35.1374   52.5261 C   0  0  0  0  0  0
+   40.6009   32.7766   54.6799 C   0  0  0  0  0  0
+   39.6817   31.7955   55.1418 O   0  0  0  0  0  0
+   38.8130   32.0001   54.7317 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+174.80353627,169.13054710,4.16891506,75.14173066,-17.21466694,29.68948459
+-68.84646027,62.36392574,-61.67920068,117.53866393
+
+>  <CHROM.1>
+162.32306234,152.74041593,-162.92793440,18.74775935,75.52422114,177.12965433
+158.83735045,-75.80983258,-63.15369271,41.38464584,32.10015319,52.27286863
+-2.07844788,1.10105056,-0.71813108
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-22.3763
+
+>  <SCORE.INTER>
+-7.6912
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.968324
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-17.7989
+
+>  <SCORE.INTER.norm>
+-0.512747
+
+>  <SCORE.INTRA>
+5.61791
+
+>  <SCORE.INTRA.DIHEDRAL>
+1.45699
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+2.29898
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.374527
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.3031
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+7.28885
+
+>  <SCORE.SYSTEM.POLAR>
+-6.81511
+
+>  <SCORE.SYSTEM.VDW>
+-0.776118
+
+>  <SCORE.SYSTEM.norm>
+-1.35354
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.49176
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.6856   31.8539   53.2272 C   0  0  0  0  0  0
+   42.6413   32.9382   53.0123 C   0  0  0  0  0  0
+   42.4614   33.2551   51.5228 C   0  0  0  0  0  0
+   41.3020   34.2423   51.2846 C   0  0  0  0  0  0
+   41.7226   35.5234   51.8046 O   0  0  0  0  0  0
+   40.7450   36.4082   52.1473 C   0  0  0  0  0  0
+   39.5482   36.1520   52.1713 O   0  0  0  0  0  0
+   41.3591   37.7577   52.4708 C   0  0  0  0  0  0
+   41.4053   38.6428   51.2279 C   0  0  0  0  0  0
+   40.5721   38.4314   53.5886 C   0  0  0  0  0  0
+   40.9232   34.3597   49.7800 C   0  0  0  0  0  0
+   39.5428   35.0242   49.5727 C   0  0  0  0  0  0
+   39.1970   35.2893   48.1126 C   0  0  0  0  0  0
+   40.9837   32.9980   49.0633 C   0  0  0  0  0  0
+   42.2817   32.7417   48.5432 O   0  0  0  0  0  0
+   42.2714   31.8284   48.1823 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+179.44131021,1.10249672,172.87792672,72.80019889,1.38275798,27.24445617,171.96577838
+61.89261709,-66.09640135,-0.31465557
+
+>  <CHROM.1>
+173.92953272,69.62155834,-157.03081472,7.55172509,91.91093771,164.20661155
+174.00949107,-88.75721930,174.50703255,41.23319913,35.02017204,51.14334881
+-1.09375722,-0.96864558,0.75450588
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.4273
+
+>  <SCORE.INTER>
+-4.75756
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0.0232849
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-18.274
+
+>  <SCORE.INTER.norm>
+-0.317171
+
+>  <SCORE.INTRA>
+3.75159
+
+>  <SCORE.INTRA.DIHEDRAL>
+-0.495425
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.40886
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.250106
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.4213
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+2.49448
+
+>  <SCORE.SYSTEM.POLAR>
+-6.02745
+
+>  <SCORE.SYSTEM.VDW>
+-1.17522
+
+>  <SCORE.SYSTEM.norm>
+-1.36142
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.42849
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   45.1533   25.4045   61.5496 C   0  0  0  0  0  0
+   43.7833   24.9481   61.0730 C   0  0  0  0  0  0
+   42.8872   26.1411   60.7191 C   0  0  0  0  0  0
+   41.4973   25.6872   60.2319 C   0  0  0  0  0  0
+   40.8179   25.1084   61.3686 O   0  0  0  0  0  0
+   40.9677   23.7691   61.5684 C   0  0  0  0  0  0
+   41.5852   23.0169   60.8259 O   0  0  0  0  0  0
+   40.2381   23.3499   62.8313 C   0  0  0  0  0  0
+   38.7334   23.5581   62.6810 C   0  0  0  0  0  0
+   40.5556   21.8949   63.1552 C   0  0  0  0  0  0
+   40.6661   26.8598   59.6360 C   0  0  0  0  0  0
+   40.0909   27.7870   60.7312 C   0  0  0  0  0  0
+   39.4900   29.0801   60.1939 C   0  0  0  0  0  0
+   39.5459   26.3572   58.7064 C   0  0  0  0  0  0
+   40.0632   25.9306   57.4529 O   0  0  0  0  0  0
+   40.4574   26.7198   57.0212 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+174.38267620,-174.58920156,-175.89379041,77.89090362,9.36976294,25.99434400
+-66.76565740,64.51381135,-66.66353092,-17.97583754
+
+>  <CHROM.1>
+179.86835447,68.38051700,-90.66775631,-3.30393499,64.56252292,-75.81873587
+169.43484182,-75.27614091,-63.59327141,41.06508675,25.25883161,60.81611053
+-1.37789044,-0.05286540,-0.61342616
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-24.0488
+
+>  <SCORE.INTER>
+-3.8242
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.8
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.5042
+
+>  <SCORE.INTER.norm>
+-0.254947
+
+>  <SCORE.INTRA>
+1.78146
+
+>  <SCORE.INTRA.DIHEDRAL>
+-2.98178
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.68191
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.118764
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-22.006
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.7316
+
+>  <SCORE.SYSTEM.POLAR>
+-6.89604
+
+>  <SCORE.SYSTEM.VDW>
+-0.425305
+
+>  <SCORE.SYSTEM.norm>
+-1.46707
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.60325
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.6769   36.5259   49.7809 C   0  0  0  0  0  0
+   40.6018   36.5805   51.2988 C   0  0  0  0  0  0
+   41.5870   35.5984   51.9440 C   0  0  0  0  0  0
+   41.1546   34.1340   51.7336 C   0  0  0  0  0  0
+   41.4917   33.7839   50.3727 O   0  0  0  0  0  0
+   40.8836   32.6859   49.8428 C   0  0  0  0  0  0
+   40.1428   31.9318   50.4600 O   0  0  0  0  0  0
+   41.2798   32.5277   48.3865 C   0  0  0  0  0  0
+   40.8129   33.7270   47.5656 C   0  0  0  0  0  0
+   42.7892   32.3481   48.2759 C   0  0  0  0  0  0
+   41.8432   33.1630   52.7356 C   0  0  0  0  0  0
+   43.0991   32.4921   52.1332 C   0  0  0  0  0  0
+   43.8914   31.6552   53.1299 C   0  0  0  0  0  0
+   40.8653   32.1016   53.2730 C   0  0  0  0  0  0
+   39.9730   32.6550   54.2313 O   0  0  0  0  0  0
+   40.5209   32.9882   54.9752 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+27.24782491,3.32163436,174.73945676,77.28281545,176.18231256,25.28545723
+61.69457378,65.16597643,-65.78716019,-3.03460525
+
+>  <CHROM.1>
+-70.27160753,76.99156400,-162.29059599,-4.85957013,-62.32721886,-96.23844797
+173.50157953,-75.01104163,-61.05991031,41.39468253,33.45187331,51.03496270
+1.85705089,1.21234908,-1.54119294
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-20.9738
+
+>  <SCORE.INTER>
+-3.01579
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-16.4158
+
+>  <SCORE.INTER.norm>
+-0.201053
+
+>  <SCORE.INTRA>
+2.86144
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.4645
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.00326
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.190763
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.8195
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.77226
+
+>  <SCORE.SYSTEM.POLAR>
+-5.97306
+
+>  <SCORE.SYSTEM.REPUL>
+0.0692221
+
+>  <SCORE.SYSTEM.VDW>
+-2.74331
+
+>  <SCORE.SYSTEM.norm>
+-1.38797
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.39826
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   39.5450   25.5157   57.6976 C   0  0  0  0  0  0
+   40.2303   26.8317   58.0307 C   0  0  0  0  0  0
+   39.7591   27.9589   57.1039 C   0  0  0  0  0  0
+   40.4840   29.2857   57.4034 C   0  0  0  0  0  0
+   40.2857   30.1448   56.2584 O   0  0  0  0  0  0
+   41.0812   29.9305   55.1734 C   0  0  0  0  0  0
+   41.9529   29.0738   55.1047 O   0  0  0  0  0  0
+   40.7402   30.9237   54.0779 C   0  0  0  0  0  0
+   40.7782   32.3530   54.6127 C   0  0  0  0  0  0
+   41.7020   30.7558   52.9075 C   0  0  0  0  0  0
+   39.9579   29.9691   58.6985 C   0  0  0  0  0  0
+   40.1836   29.0973   59.9551 C   0  0  0  0  0  0
+   41.6514   28.8486   60.2798 C   0  0  0  0  0  0
+   38.4767   30.3720   58.5758 C   0  0  0  0  0  0
+   38.0686   31.1897   59.6646 O   0  0  0  0  0  0
+   38.1947   30.6620   60.4833 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+166.96125147,175.57199561,166.17043310,73.60410008,-176.60067987,27.59253909
+-67.44482556,-56.50706868,-66.22905469,26.38029123
+
+>  <CHROM.1>
+-178.06599431,163.04092002,-79.86039892,-0.58195917,52.72047149,61.86883818
+63.74919849,-170.15819350,-60.56375849,40.31344433,29.49233697,57.06095366
+-2.29951503,1.17442208,-0.48123753
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-22.7934
+
+>  <SCORE.INTER>
+-6.39255
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-19.7926
+
+>  <SCORE.INTER.norm>
+-0.42617
+
+>  <SCORE.INTRA>
+2.76521
+
+>  <SCORE.INTRA.DIHEDRAL>
+-5.97975
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+3.16465
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.184347
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-19.1661
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.04362
+
+>  <SCORE.SYSTEM.POLAR>
+-6.1975
+
+>  <SCORE.SYSTEM.REPUL>
+0.00952449
+
+>  <SCORE.SYSTEM.VDW>
+-0.164009
+
+>  <SCORE.SYSTEM.norm>
+-1.27774
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.51956
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   42.4926   32.3691   49.4788 C   0  0  0  0  0  0
+   43.0156   33.0596   50.7287 C   0  0  0  0  0  0
+   42.2832   34.3820   50.9860 C   0  0  0  0  0  0
+   40.8098   34.1528   51.3762 C   0  0  0  0  0  0
+   40.8027   33.6641   52.7362 O   0  0  0  0  0  0
+   40.9383   32.3205   52.9162 C   0  0  0  0  0  0
+   40.8538   31.4845   52.0260 O   0  0  0  0  0  0
+   41.1856   32.0176   54.3825 C   0  0  0  0  0  0
+   39.8815   32.0741   55.1739 C   0  0  0  0  0  0
+   41.8493   30.6530   54.5256 C   0  0  0  0  0  0
+   39.9563   35.4482   51.2553 C   0  0  0  0  0  0
+   39.8541   35.9493   49.7963 C   0  0  0  0  0  0
+   39.1075   35.0001   48.8672 C   0  0  0  0  0  0
+   40.4736   36.5666   52.1789 C   0  0  0  0  0  0
+   39.8808   36.4912   53.4687 O   0  0  0  0  0  0
+   40.2111   37.2605   53.9821 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+170.52624228,-1.28470598,-169.12634198,77.39019752,169.17907486,29.37647803
+59.36117133,66.75618674,-65.54559317,-1.51354697
+
+>  <CHROM.1>
+68.01728515,74.31227334,-86.69121390,-12.11741911,78.60451082,64.49129333
+65.06359548,-88.50618049,-176.56426621,40.88058803,33.71864085,52.00983342
+-1.95861725,-1.06934793,2.07235667
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.7456
+
+>  <SCORE.INTER>
+-5.69446
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0.0543244
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-19.3661
+
+>  <SCORE.INTER.norm>
+-0.37963
+
+>  <SCORE.INTRA>
+2.5684
+
+>  <SCORE.INTRA.DIHEDRAL>
+-0.91404
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.434983
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.171227
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.6195
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.56194
+
+>  <SCORE.SYSTEM.POLAR>
+-5.96898
+
+>  <SCORE.SYSTEM.REPUL>
+0.0614119
+
+>  <SCORE.SYSTEM.VDW>
+-2.41299
+
+>  <SCORE.SYSTEM.norm>
+-1.37463
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.58304
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   39.3605   30.1154   57.5792 C   0  0  0  0  0  0
+   38.4435   29.7392   58.7325 C   0  0  0  0  0  0
+   39.2374   29.1833   59.9209 C   0  0  0  0  0  0
+   39.8743   27.8183   59.5943 C   0  0  0  0  0  0
+   40.7825   27.5052   60.6739 O   0  0  0  0  0  0
+   41.8785   28.3018   60.8170 C   0  0  0  0  0  0
+   42.1485   29.2542   60.0969 O   0  0  0  0  0  0
+   42.7204   27.8184   61.9833 C   0  0  0  0  0  0
+   43.5651   26.6133   61.5779 C   0  0  0  0  0  0
+   43.6016   28.9530   62.4925 C   0  0  0  0  0  0
+   38.8122   26.6933   59.4286 C   0  0  0  0  0  0
+   38.0275   26.4305   60.7345 C   0  0  0  0  0  0
+   36.8442   25.4855   60.5655 C   0  0  0  0  0  0
+   39.4337   25.3887   58.8965 C   0  0  0  0  0  0
+   40.2544   25.6295   57.7610 O   0  0  0  0  0  0
+   40.5768   24.7558   57.4490 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+12.59971058,178.64508443,-3.43215219,78.14833589,-19.16675935,28.26930884
+-67.62978031,61.56155281,-169.39064953,108.80978388
+
+>  <CHROM.1>
+-67.83905015,169.88955135,-66.29141596,-0.30344727,79.17504734,-63.42983409
+171.49605420,-48.84570930,-177.09558440,40.34657870,27.64250099,60.02814542
+3.04705504,0.52421478,2.80875031
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-19.7456
+
+>  <SCORE.INTER>
+-3.74474
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.72066
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.6945
+
+>  <SCORE.INTER.norm>
+-0.249649
+
+>  <SCORE.INTRA>
+0.744385
+
+>  <SCORE.INTRA.DIHEDRAL>
+-6.75392
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.53091
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0496257
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-16.7453
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+8.65398
+
+>  <SCORE.SYSTEM.POLAR>
+-5.79091
+
+>  <SCORE.SYSTEM.VDW>
+-1.38316
+
+>  <SCORE.SYSTEM.norm>
+-1.11635
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.31637
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   38.5870   25.8612   62.9369 C   0  0  0  0  0  0
+   39.9235   25.2351   62.5705 C   0  0  0  0  0  0
+   39.7930   23.7225   62.3544 C   0  0  0  0  0  0
+   41.1107   23.1014   61.8510 C   0  0  0  0  0  0
+   40.8964   21.6756   61.7521 O   0  0  0  0  0  0
+   40.7611   20.9835   62.9178 C   0  0  0  0  0  0
+   40.8534   21.4734   64.0357 O   0  0  0  0  0  0
+   40.5027   19.5177   62.6218 C   0  0  0  0  0  0
+   41.7306   18.8693   61.9878 C   0  0  0  0  0  0
+   40.1051   18.7921   63.9018 C   0  0  0  0  0  0
+   41.5547   23.6849   60.4787 C   0  0  0  0  0  0
+   40.6428   23.2189   59.3204 C   0  0  0  0  0  0
+   39.3492   24.0140   59.1935 C   0  0  0  0  0  0
+   43.0299   23.3695   60.1692 C   0  0  0  0  0  0
+   43.4422   23.9622   58.9447 O   0  0  0  0  0  0
+   44.3907   23.7387   58.8223 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+172.91079941,-5.45424368,20.72142593,77.13090967,41.43410122,26.71780396
+64.72780239,61.95898132,-64.63107601,-0.37434608
+
+>  <CHROM.1>
+174.50155490,176.97193967,-69.78830508,-2.63352417,67.23168931,-70.70915290
+81.35157427,-177.15921141,178.74247242,40.84131401,22.50924546,61.64820393
+1.52976608,0.84938139,-0.48065287
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.9228
+
+>  <SCORE.INTER>
+-4.61564
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.72111
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.5639
+
+>  <SCORE.INTER.norm>
+-0.307709
+
+>  <SCORE.INTRA>
+0.51119
+
+>  <SCORE.INTRA.DIHEDRAL>
+-6.17133
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.00641
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0340793
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-19.8183
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+5.42147
+
+>  <SCORE.SYSTEM.POLAR>
+-6.02668
+
+>  <SCORE.SYSTEM.REPUL>
+0.0865781
+
+>  <SCORE.SYSTEM.VDW>
+-2.47126
+
+>  <SCORE.SYSTEM.norm>
+-1.32122
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.59485
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.5562   27.5755   62.1424 C   0  0  0  0  0  0
+   42.0848   27.7969   61.8288 C   0  0  0  0  0  0
+   41.9026   28.6088   60.5407 C   0  0  0  0  0  0
+   40.4193   28.9301   60.2726 C   0  0  0  0  0  0
+   40.3787   29.8384   59.1493 O   0  0  0  0  0  0
+   39.2591   30.6011   59.0048 C   0  0  0  0  0  0
+   38.3571   30.6807   59.8285 O   0  0  0  0  0  0
+   39.2889   31.3149   57.6659 C   0  0  0  0  0  0
+   40.5752   32.1224   57.5120 C   0  0  0  0  0  0
+   39.1441   30.3032   56.5353 C   0  0  0  0  0  0
+   39.5807   27.6537   59.9753 C   0  0  0  0  0  0
+   39.7875   27.1389   58.5322 C   0  0  0  0  0  0
+   39.4587   25.6624   58.3492 C   0  0  0  0  0  0
+   38.0837   27.8677   60.2664 C   0  0  0  0  0  0
+   37.3746   26.6356   60.2748 O   0  0  0  0  0  0
+   37.7777   26.0770   60.9748 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+20.62248553,-6.04418642,-13.29834567,77.33268935,3.51985632,26.38619111,-68.58029469
+-56.24760842,-65.67764348,-0.22892157
+
+>  <CHROM.1>
+-175.64471189,172.49332381,-158.67853380,8.41012724,-54.83479993,-77.82604650
+157.32532581,-167.25818215,59.61523414,39.92857243,28.81993992,59.46462884
+-1.16793001,-0.50981807,-0.48838638
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-20.7655
+
+>  <SCORE.INTER>
+-2.96479
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-16.3648
+
+>  <SCORE.INTER.norm>
+-0.197653
+
+>  <SCORE.INTRA>
+1.3587
+
+>  <SCORE.INTRA.DIHEDRAL>
+-2.67656
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.106546
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0905803
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-19.1594
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.9251
+
+>  <SCORE.SYSTEM.POLAR>
+-6.17935
+
+>  <SCORE.SYSTEM.REPUL>
+0.00690716
+
+>  <SCORE.SYSTEM.VDW>
+-0.146741
+
+>  <SCORE.SYSTEM.norm>
+-1.2773
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.38437
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   42.8445   31.9037   48.7485 C   0  0  0  0  0  0
+   43.1156   33.2216   49.4571 C   0  0  0  0  0  0
+   42.6171   33.1909   50.9070 C   0  0  0  0  0  0
+   41.1047   32.9048   50.9853 C   0  0  0  0  0  0
+   40.8239   32.4763   52.3366 O   0  0  0  0  0  0
+   41.2888   31.2517   52.7113 C   0  0  0  0  0  0
+   42.0966   30.5869   52.0756 O   0  0  0  0  0  0
+   40.6401   30.8294   54.0166 C   0  0  0  0  0  0
+   40.9967   29.3842   54.3550 C   0  0  0  0  0  0
+   41.0671   31.7709   55.1365 C   0  0  0  0  0  0
+   40.2463   34.1490   50.6159 C   0  0  0  0  0  0
+   40.2170   34.4100   49.0924 C   0  0  0  0  0  0
+   39.1065   35.3540   48.6479 C   0  0  0  0  0  0
+   40.7030   35.4091   51.3743 C   0  0  0  0  0  0
+   40.7315   35.1889   52.7784 O   0  0  0  0  0  0
+   39.8105   34.9923   53.0571 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+176.22110154,11.40014798,167.10718527,77.36411030,10.61623081,26.16978534
+-70.04415644,-177.82978646,-66.19085861,112.94739389
+
+>  <CHROM.1>
+-58.82909011,162.00218312,-70.18390457,12.27361645,172.13932810,75.97616961
+163.94871585,-54.11597261,-62.63679176,41.17103512,32.81474942,51.56731770
+-1.71244450,-0.97262327,2.16969940
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.6161
+
+>  <SCORE.INTER>
+-8.52871
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.0583
+
+>  <SCORE.INTER.REPUL>
+0.068644
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-18.6737
+
+>  <SCORE.INTER.norm>
+-0.568581
+
+>  <SCORE.INTRA>
+3.17517
+
+>  <SCORE.INTRA.DIHEDRAL>
+-4.29827
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+2.73387
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.211678
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-18.2626
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+7.7926
+
+>  <SCORE.SYSTEM.POLAR>
+-6.12572
+
+>  <SCORE.SYSTEM.REPUL>
+0.00698147
+
+>  <SCORE.SYSTEM.VDW>
+-1.36634
+
+>  <SCORE.SYSTEM.norm>
+-1.21751
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.57441
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.1220   23.9723   61.8487 C   0  0  0  0  0  0
+   40.6640   24.3232   60.4417 C   0  0  0  0  0  0
+   40.3048   25.8093   60.3239 C   0  0  0  0  0  0
+   39.8549   26.1770   58.8963 C   0  0  0  0  0  0
+   38.4641   25.8022   58.7805 O   0  0  0  0  0  0
+   38.1921   24.5008   58.4827 C   0  0  0  0  0  0
+   39.0372   23.6464   58.2497 O   0  0  0  0  0  0
+   36.6912   24.2779   58.4615 C   0  0  0  0  0  0
+   36.3440   23.0073   57.6900 C   0  0  0  0  0  0
+   36.1564   24.2111   59.8871 C   0  0  0  0  0  0
+   40.0417   27.6906   58.5876 C   0  0  0  0  0  0
+   38.9363   28.5608   59.2288 C   0  0  0  0  0  0
+   39.0556   28.6964   60.7417 C   0  0  0  0  0  0
+   40.1375   27.9619   57.0747 C   0  0  0  0  0  0
+   40.6202   29.2728   56.8114 O   0  0  0  0  0  0
+   39.9500   29.9010   57.1591 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+21.15017299,5.34809229,2.77086359,75.39156474,-2.93201845,30.09970638,-68.50213736
+60.85451651,-66.96011194,-6.10884541
+
+>  <CHROM.1>
+179.33755958,81.67805693,-83.15422316,-3.39234282,160.78476693,-77.46469841
+72.44080927,-166.06221547,-64.40442959,39.04895294,25.88336892,59.02460151
+-2.19047038,-0.68374666,-0.56568419
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.8585
+
+>  <SCORE.INTER>
+-1.98639
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.3864
+
+>  <SCORE.INTER.norm>
+-0.132426
+
+>  <SCORE.INTRA>
+2.07547
+
+>  <SCORE.INTRA.DIHEDRAL>
+-2.01943
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.494753
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.138365
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-21.9476
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.76265
+
+>  <SCORE.SYSTEM.POLAR>
+-6.89687
+
+>  <SCORE.SYSTEM.VDW>
+-0.379549
+
+>  <SCORE.SYSTEM.norm>
+-1.46317
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.45723
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619183D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.4081   29.6573   59.1479 C   0  0  0  0  0  0
+   40.3795   28.2974   58.4680 C   0  0  0  0  0  0
+   39.2382   27.4260   59.0062 C   0  0  0  0  0  0
+   39.1919   26.0513   58.3107 C   0  0  0  0  0  0
+   40.3881   25.3394   58.6991 O   0  0  0  0  0  0
+   40.9944   24.5745   57.7486 C   0  0  0  0  0  0
+   40.5924   24.4388   56.6004 O   0  0  0  0  0  0
+   42.2233   23.9022   58.3323 C   0  0  0  0  0  0
+   41.8279   22.8852   59.3997 C   0  0  0  0  0  0
+   43.0286   23.2386   57.2214 C   0  0  0  0  0  0
+   37.9220   25.2369   58.6916 C   0  0  0  0  0  0
+   37.8477   24.9408   60.2071 C   0  0  0  0  0  0
+   36.4980   24.4037   60.6669 C   0  0  0  0  0  0
+   37.8075   23.9348   57.8773 C   0  0  0  0  0  0
+   36.4699   23.7006   57.4571 O   0  0  0  0  0  0
+   36.4639   22.8399   56.9842 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+19.44851123,10.20516540,16.06644372,74.40443889,171.94634970,28.89034622
+-67.28617679,60.16963038,-66.85009601,-5.79530042
+
+>  <CHROM.1>
+179.34596760,66.74987307,-141.79774212,-0.73465204,66.55352718,-61.01503016
+168.07839907,-138.36703387,-177.38633027,39.62625025,25.17631485,58.50871243
+-2.79865745,-0.22022471,-2.96839928
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.0947
+
+>  <SCORE.INTER>
+-4.35896
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.79142
+
+>  <SCORE.INTER.REPUL>
+0.0984147
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.5602
+
+>  <SCORE.INTER.norm>
+-0.290597
+
+>  <SCORE.INTRA>
+3.1248
+
+>  <SCORE.INTRA.DIHEDRAL>
+0.72773
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.170501
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.20832
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-21.8605
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.9096
+
+>  <SCORE.SYSTEM.POLAR>
+-6.91465
+
+>  <SCORE.SYSTEM.VDW>
+-0.305517
+
+>  <SCORE.SYSTEM.norm>
+-1.45737
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.53965
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.2250   28.8533   62.1355 C   0  0  0  0  0  0
+   42.5580   28.3901   60.8498 C   0  0  0  0  0  0
+   41.0334   28.5363   60.9255 C   0  0  0  0  0  0
+   40.3324   27.8304   59.7483 C   0  0  0  0  0  0
+   38.9292   27.7418   60.0822 O   0  0  0  0  0  0
+   38.5670   26.8130   61.0109 C   0  0  0  0  0  0
+   39.3496   26.1173   61.6448 O   0  0  0  0  0  0
+   37.0547   26.7562   61.1229 C   0  0  0  0  0  0
+   36.5351   25.3745   60.7341 C   0  0  0  0  0  0
+   36.6254   27.1192   62.5396 C   0  0  0  0  0  0
+   40.5284   28.5862   58.4025 C   0  0  0  0  0  0
+   39.7811   29.9393   58.3753 C   0  0  0  0  0  0
+   40.2569   30.8868   57.2810 C   0  0  0  0  0  0
+   40.1293   27.7207   57.1929 C   0  0  0  0  0  0
+   40.5109   28.3324   55.9677 O   0  0  0  0  0  0
+   40.1801   27.7569   55.2439 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+15.33086016,6.48858517,171.13136021,79.38362992,8.14706671,26.21721388,61.12557876
+63.51613526,-65.82923340,2.86234628
+
+>  <CHROM.1>
+-169.23200548,166.19321387,-74.89243503,5.26943544,118.02914704,-68.60118109
+162.99238189,-170.57095294,-176.68198454,39.70001509,27.93336970,59.83447723
+-0.84643358,0.42652676,1.87382251
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-25.3024
+
+>  <SCORE.INTER>
+-6.58293
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.794582
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-17.2814
+
+>  <SCORE.INTER.norm>
+-0.438862
+
+>  <SCORE.INTRA>
+1.98197
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.78196
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.282512
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.132131
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.7015
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.56826
+
+>  <SCORE.SYSTEM.POLAR>
+-6.00833
+
+>  <SCORE.SYSTEM.REPUL>
+0.0879064
+
+>  <SCORE.SYSTEM.VDW>
+-2.49682
+
+>  <SCORE.SYSTEM.norm>
+-1.3801
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.68683
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   36.6632   27.1991   62.3696 C   0  0  0  0  0  0
+   36.3766   26.4715   61.0653 C   0  0  0  0  0  0
+   37.0684   25.1037   61.0233 C   0  0  0  0  0  0
+   38.6021   25.2408   60.9569 C   0  0  0  0  0  0
+   39.1604   24.0347   61.5245 O   0  0  0  0  0  0
+   39.1328   23.9138   62.8812 C   0  0  0  0  0  0
+   38.5501   24.6785   63.6389 O   0  0  0  0  0  0
+   39.9481   22.7076   63.3096 C   0  0  0  0  0  0
+   39.1993   21.4128   63.0049 C   0  0  0  0  0  0
+   41.3055   22.7263   62.6166 C   0  0  0  0  0  0
+   39.1160   25.4507   59.5033 C   0  0  0  0  0  0
+   38.9366   26.9091   59.0226 C   0  0  0  0  0  0
+   39.6834   27.2319   57.7342 C   0  0  0  0  0  0
+   38.4619   24.4683   58.5140 C   0  0  0  0  0  0
+   38.7749   23.1198   58.8373 O   0  0  0  0  0  0
+   38.2974   22.5519   58.1938 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+9.94643475,12.78754664,1.12531396,166.74675080,10.18519600,26.11965550,60.22813064
+63.86407863,-65.18487477,5.68699161
+
+>  <CHROM.1>
+-67.66028584,154.17814728,-76.04642103,8.03775703,-74.54262305,79.04119614
+167.75037122,-62.07378941,177.63853212,38.73094993,24.68976484,61.04794147
+1.96645965,0.91315915,-1.13924694
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-14.8775
+
+>  <SCORE.INTER>
+-1.13515
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.5352
+
+>  <SCORE.INTER.norm>
+-0.0756769
+
+>  <SCORE.INTRA>
+3.1066
+
+>  <SCORE.INTRA.DIHEDRAL>
+-2.80937
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0.018737
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.82716
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.207107
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-16.849
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+2.62965
+
+>  <SCORE.SYSTEM.POLAR>
+-4.90581
+
+>  <SCORE.SYSTEM.REPUL>
+0.0876394
+
+>  <SCORE.SYSTEM.VDW>
+-1.92224
+
+>  <SCORE.SYSTEM.norm>
+-1.12326
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-0.991835
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.2556   37.6084   52.0483 C   0  0  0  0  0  0
+   41.6909   36.2532   51.5131 C   0  0  0  0  0  0
+   40.8639   35.8426   50.2888 C   0  0  0  0  0  0
+   41.4074   34.5556   49.6377 C   0  0  0  0  0  0
+   41.1445   33.4720   50.5570 O   0  0  0  0  0  0
+   42.1488   33.1186   51.4072 C   0  0  0  0  0  0
+   43.2917   33.5543   51.3574 O   0  0  0  0  0  0
+   41.6447   32.0922   52.4048 C   0  0  0  0  0  0
+   42.7815   31.1857   52.8694 C   0  0  0  0  0  0
+   40.9927   32.7963   53.5889 C   0  0  0  0  0  0
+   40.7550   34.2704   48.2542 C   0  0  0  0  0  0
+   39.2745   33.8431   48.3806 C   0  0  0  0  0  0
+   38.3209   34.9954   48.6715 C   0  0  0  0  0  0
+   41.5530   33.2315   47.4447 C   0  0  0  0  0  0
+   42.7431   33.7937   46.9078 O   0  0  0  0  0  0
+   43.2552   34.1571   47.6629 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+169.56173245,166.69243824,-12.17442227,75.54251221,12.33626036,27.95889463
+-68.11044629,-178.21482387,-65.72758465,-4.42190781
+
+>  <CHROM.1>
+173.10586135,69.03061477,-95.31216957,-7.86517419,151.44108157,-70.47431665
+76.32161151,-74.93459539,56.54994761,41.34680288,34.04570295,50.34300514
+0.79636649,-1.14377756,1.18096467
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-28.1676
+
+>  <SCORE.INTER>
+-10.5344
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.03923
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-20.401
+
+>  <SCORE.INTER.norm>
+-0.702293
+
+>  <SCORE.INTRA>
+2.0542
+
+>  <SCORE.INTRA.DIHEDRAL>
+-0.187026
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+-0.442722
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.136947
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-19.6874
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.64887
+
+>  <SCORE.SYSTEM.POLAR>
+-6.18728
+
+>  <SCORE.SYSTEM.REPUL>
+0.00509129
+
+>  <SCORE.SYSTEM.VDW>
+-0.500558
+
+>  <SCORE.SYSTEM.norm>
+-1.31249
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.87784
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.1934   27.8631   60.9597 C   0  0  0  0  0  0
+   41.7886   28.1497   61.4666 C   0  0  0  0  0  0
+   41.0393   29.1050   60.5300 C   0  0  0  0  0  0
+   40.6685   28.4250   59.1974 C   0  0  0  0  0  0
+   39.9388   27.2213   59.5246 O   0  0  0  0  0  0
+   39.6940   26.3458   58.5099 C   0  0  0  0  0  0
+   40.0235   26.5185   57.3437 O   0  0  0  0  0  0
+   38.9356   25.1418   59.0373 C   0  0  0  0  0  0
+   38.0137   24.5703   57.9632 C   0  0  0  0  0  0
+   39.9173   24.0849   59.5292 C   0  0  0  0  0  0
+   39.8181   29.3480   58.2776 C   0  0  0  0  0  0
+   40.4205   30.7662   58.1515 C   0  0  0  0  0  0
+   39.7735   31.6188   57.0669 C   0  0  0  0  0  0
+   38.3492   29.4203   58.7344 C   0  0  0  0  0  0
+   38.2454   29.4201   60.1522 O   0  0  0  0  0  0
+   38.5503   28.5397   60.4625 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+9.10814855,175.50042688,171.72731943,77.24156262,-178.39899567,26.49620533
+172.03051361,62.91260377,-66.12305255,-22.69638252
+
+>  <CHROM.1>
+70.78703718,54.21685446,-169.73174253,-1.51193612,148.85475806,47.99778350
+169.23910310,37.34820740,-66.74524854,39.97492496,27.86756279,59.10524188
+-1.36808538,0.73399206,2.99189277
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.6054
+
+>  <SCORE.INTER>
+-4.61901
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.75906
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.4382
+
+>  <SCORE.INTER.norm>
+-0.307934
+
+>  <SCORE.INTRA>
+1.34854
+
+>  <SCORE.INTRA.DIHEDRAL>
+-3.84382
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.217367
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+2.5314
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0899029
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.3349
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.94447
+
+>  <SCORE.SYSTEM.POLAR>
+-6.01107
+
+>  <SCORE.SYSTEM.VDW>
+-1.86955
+
+>  <SCORE.SYSTEM.norm>
+-1.35566
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.57369
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.8959   37.3261   52.1377 C   0  0  0  0  0  0
+   41.5781   36.0928   51.5668 C   0  0  0  0  0  0
+   40.9165   34.8038   52.0690 C   0  0  0  0  0  0
+   41.6516   33.5483   51.5601 C   0  0  0  0  0  0
+   40.9914   32.4040   52.1459 O   0  0  0  0  0  0
+   41.1289   32.2256   53.4896 C   0  0  0  0  0  0
+   41.8399   32.9081   54.2156 O   0  0  0  0  0  0
+   40.2898   31.0452   53.9430 C   0  0  0  0  0  0
+   41.0728   29.7417   53.8089 C   0  0  0  0  0  0
+   39.8299   31.2574   55.3805 C   0  0  0  0  0  0
+   41.6473   33.4476   50.0074 C   0  0  0  0  0  0
+   40.2360   33.1672   49.4418 C   0  0  0  0  0  0
+   40.1418   33.2895   47.9259 C   0  0  0  0  0  0
+   42.6553   32.4019   49.4956 C   0  0  0  0  0  0
+   43.0244   32.6530   48.1460 O   0  0  0  0  0  0
+   43.4200   33.5515   48.1187 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+22.16846104,1.43889271,173.48171228,74.32489797,-172.05946101,26.24677179
+-66.36162230,61.92562040,-66.07687434,3.70563317
+
+>  <CHROM.1>
+-176.71973538,177.06650975,-68.98416653,-5.16916167,87.14768059,-68.65382872
+170.39584455,-157.67295764,59.23510388,41.21179566,33.08811390,51.65997757
+0.54918892,1.39354050,-0.09003929
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-32.6439
+
+>  <SCORE.INTER>
+-11.5915
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.03923
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-21.4581
+
+>  <SCORE.INTER.norm>
+-0.772767
+
+>  <SCORE.INTRA>
+1.22208
+
+>  <SCORE.INTRA.DIHEDRAL>
+-4.87611
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.0697
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0814722
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-22.2745
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.24052
+
+>  <SCORE.SYSTEM.POLAR>
+-6.93989
+
+>  <SCORE.SYSTEM.VDW>
+-0.299163
+
+>  <SCORE.SYSTEM.norm>
+-1.48497
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-2.17626
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.5194   37.3071   52.7172 C   0  0  0  0  0  0
+   40.2209   35.8256   52.5476 C   0  0  0  0  0  0
+   41.4442   35.0644   52.0227 C   0  0  0  0  0  0
+   41.1373   33.5695   51.8062 C   0  0  0  0  0  0
+   41.8844   33.1476   50.6433 O   0  0  0  0  0  0
+   41.4033   33.5207   49.4245 C   0  0  0  0  0  0
+   40.3125   34.0425   49.2342 O   0  0  0  0  0  0
+   42.4090   33.1724   48.3428 C   0  0  0  0  0  0
+   42.8987   31.7353   48.5020 C   0  0  0  0  0  0
+   41.7868   33.3851   46.9679 C   0  0  0  0  0  0
+   41.5128   32.7024   53.0425 C   0  0  0  0  0  0
+   41.6121   31.1990   52.6961 C   0  0  0  0  0  0
+   42.4689   30.3959   53.6671 C   0  0  0  0  0  0
+   40.5437   32.9262   54.2182 C   0  0  0  0  0  0
+   41.0162   32.3054   55.4065 O   0  0  0  0  0  0
+   40.3376   32.4580   56.0998 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+168.10562403,10.32776239,1.75449147,75.66877163,175.86762988,27.95651659
+55.12298098,-57.64983835,-65.68102386,6.50129559
+
+>  <CHROM.1>
+-178.22968645,144.63375640,-76.13428354,-9.19559995,48.27832027,-162.82010234
+157.57952461,-170.34173451,-177.86670160,41.40270350,33.34251280,51.45293860
+1.95380743,-1.21961161,1.98433577
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-15.2668
+
+>  <SCORE.INTER>
+-1.25395
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.6539
+
+>  <SCORE.INTER.norm>
+-0.0835964
+
+>  <SCORE.INTRA>
+3.89239
+
+>  <SCORE.INTRA.DIHEDRAL>
+-0.306347
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.45512
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.259493
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-17.9053
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.08829
+
+>  <SCORE.SYSTEM.POLAR>
+-5.30376
+
+>  <SCORE.SYSTEM.REPUL>
+0.0507414
+
+>  <SCORE.SYSTEM.VDW>
+-1.67035
+
+>  <SCORE.SYSTEM.norm>
+-1.19368
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.01779
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.8807   24.0533   59.7262 C   0  0  0  0  0  0
+   43.8319   24.8537   61.0183 C   0  0  0  0  0  0
+   42.8430   26.0213   60.9169 C   0  0  0  0  0  0
+   41.3984   25.5295   60.7006 C   0  0  0  0  0  0
+   41.0311   24.7656   61.8710 O   0  0  0  0  0  0
+   39.8357   24.1128   61.8391 C   0  0  0  0  0  0
+   39.0296   24.1761   60.9200 O   0  0  0  0  0  0
+   39.6460   23.3182   63.1180 C   0  0  0  0  0  0
+   38.1920   22.8799   63.2719 C   0  0  0  0  0  0
+   40.5801   22.1139   63.1239 C   0  0  0  0  0  0
+   40.4005   26.7022   60.4766 C   0  0  0  0  0  0
+   40.7477   27.5364   59.2222 C   0  0  0  0  0  0
+   39.5964   28.3940   58.7116 C   0  0  0  0  0  0
+   40.2885   27.6076   61.7172 C   0  0  0  0  0  0
+   39.1819   28.4940   61.6155 O   0  0  0  0  0  0
+   39.1731   29.0377   62.4333 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+26.11218753,-9.89108523,167.31754135,77.75198511,-176.97686760,26.58926592
+-68.49886388,-54.87652559,-63.60407038,0.63538640
+
+>  <CHROM.1>
+62.99213109,63.16261259,-173.33702338,-3.44776545,165.27788811,61.11378575
+161.73995417,-167.50897555,-179.88032387,40.67429612,25.39524270,61.22020337
+-1.67058961,0.35595481,-0.47137109
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-18.6623
+
+>  <SCORE.INTER>
+-0.480309
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-13.8803
+
+>  <SCORE.INTER.norm>
+-0.0320206
+
+>  <SCORE.INTRA>
+1.06365
+
+>  <SCORE.INTRA.DIHEDRAL>
+-6.78213
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.86428
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0709099
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-19.2457
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.35455
+
+>  <SCORE.SYSTEM.POLAR>
+-6.18072
+
+>  <SCORE.SYSTEM.VDW>
+-0.408488
+
+>  <SCORE.SYSTEM.norm>
+-1.28304
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.24416
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.8592   24.4655   57.9540 C   0  0  0  0  0  0
+   39.4427   24.7702   58.4158 C   0  0  0  0  0  0
+   39.2038   26.2805   58.5313 C   0  0  0  0  0  0
+   40.0194   26.9016   59.6822 C   0  0  0  0  0  0
+   39.7985   28.3290   59.6359 O   0  0  0  0  0  0
+   40.2280   28.9904   58.5249 C   0  0  0  0  0  0
+   40.9131   28.4960   57.6390 O   0  0  0  0  0  0
+   39.7504   30.4303   58.5632 C   0  0  0  0  0  0
+   40.2561   31.2004   57.3461 C   0  0  0  0  0  0
+   38.2287   30.4704   58.6377 C   0  0  0  0  0  0
+   39.6146   26.3296   61.0715 C   0  0  0  0  0  0
+   38.2421   26.8594   61.5466 C   0  0  0  0  0  0
+   37.6751   26.1163   62.7499 C   0  0  0  0  0  0
+   40.6953   26.5881   62.1375 C   0  0  0  0  0  0
+   41.8830   25.8575   61.8612 O   0  0  0  0  0  0
+   42.5009   26.0208   62.6070 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+170.33686795,-9.69511723,-177.23518720,74.57291314,-159.97544950,26.59560321
+-67.16312255,62.37161315,-176.82621144,-4.58090497
+
+>  <CHROM.1>
+-68.21613980,175.79081807,-63.40743583,-8.54766506,178.33745796,-73.24226633
+168.03147460,-66.90593843,-176.24610331,39.81532062,27.45907507,59.63596307
+-1.56518678,1.13660471,-0.62967424
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-20.2793
+
+>  <SCORE.INTER>
+-2.89782
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.414711
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.8878
+
+>  <SCORE.INTER.norm>
+-0.193188
+
+>  <SCORE.INTRA>
+0.960572
+
+>  <SCORE.INTRA.DIHEDRAL>
+-6.99558
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.86792
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0640382
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-18.342
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.24397
+
+>  <SCORE.SYSTEM.POLAR>
+-5.72214
+
+>  <SCORE.SYSTEM.VDW>
+-0.508707
+
+>  <SCORE.SYSTEM.norm>
+-1.2228
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.35195
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   43.6386   30.9115   53.1481 C   0  0  0  0  0  0
+   43.1035   30.7917   51.7296 C   0  0  0  0  0  0
+   42.6488   32.1515   51.1859 C   0  0  0  0  0  0
+   41.2102   32.4898   51.6233 C   0  0  0  0  0  0
+   41.1658   32.3704   53.0629 O   0  0  0  0  0  0
+   40.4887   31.3070   53.5794 C   0  0  0  0  0  0
+   39.7210   30.5937   52.9466 O   0  0  0  0  0  0
+   40.8110   31.1557   55.0545 C   0  0  0  0  0  0
+   39.7368   31.8177   55.9136 C   0  0  0  0  0  0
+   40.9539   29.6794   55.4056 C   0  0  0  0  0  0
+   40.7754   33.9161   51.1785 C   0  0  0  0  0  0
+   40.6528   34.0396   49.6423 C   0  0  0  0  0  0
+   39.7689   35.1926   49.1831 C   0  0  0  0  0  0
+   41.7111   35.0037   51.7380 C   0  0  0  0  0  0
+   41.1117   36.2909   51.6685 O   0  0  0  0  0  0
+   41.7598   36.9299   52.0373 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+170.40093318,6.23828649,3.20966154,81.86916127,-176.46033144,26.37505013
+61.36231147,61.43984552,-65.89258873,2.32807086
+
+>  <CHROM.1>
+-84.08903195,53.66171118,-108.23955887,-14.06023032,96.78103192,66.94813944
+158.71487995,-162.89011693,-179.88774792,41.16256658,32.55000947,52.47622116
+-1.53243496,0.74877834,-0.79397885
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-21.1079
+
+>  <SCORE.INTER>
+-7.01402
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.556943
+
+>  <SCORE.INTER.REPUL>
+0.18674
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-19.4541
+
+>  <SCORE.INTER.norm>
+-0.467601
+
+>  <SCORE.INTRA>
+6.50811
+
+>  <SCORE.INTRA.DIHEDRAL>
+5.99229
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.921528
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.433874
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.602
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.58991
+
+>  <SCORE.SYSTEM.POLAR>
+-6.03271
+
+>  <SCORE.SYSTEM.REPUL>
+0.111774
+
+>  <SCORE.SYSTEM.VDW>
+-2.44458
+
+>  <SCORE.SYSTEM.norm>
+-1.37346
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.40719
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.8890   37.2671   51.9812 C   0  0  0  0  0  0
+   41.4977   36.1163   51.1953 C   0  0  0  0  0  0
+   40.9344   34.7655   51.6531 C   0  0  0  0  0  0
+   41.7832   33.5876   51.1358 C   0  0  0  0  0  0
+   41.2577   32.3870   51.7449 O   0  0  0  0  0  0
+   41.3356   32.2912   53.1018 C   0  0  0  0  0  0
+   41.9167   33.0889   53.8260 O   0  0  0  0  0  0
+   40.6165   31.0411   53.5741 C   0  0  0  0  0  0
+   41.5231   29.8186   53.4564 C   0  0  0  0  0  0
+   40.1399   31.2279   55.0096 C   0  0  0  0  0  0
+   41.7540   33.4724   49.5844 C   0  0  0  0  0  0
+   40.3570   33.0790   49.0516 C   0  0  0  0  0  0
+   39.4108   34.2589   48.8666 C   0  0  0  0  0  0
+   42.8286   32.5026   49.0588 C   0  0  0  0  0  0
+   42.5843   31.1713   49.4930 O   0  0  0  0  0  0
+   42.4957   31.1996   50.4707 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+10.93537382,-7.36216920,171.25146980,75.61156646,4.33492482,32.15510687,56.19894630
+68.71755869,-66.59866343,-0.39149886
+
+>  <CHROM.1>
+-165.44831412,173.65006022,-63.21434414,-6.58980036,82.99128645,-67.16524200
+84.66667249,64.72565404,-53.63298590,41.26238708,33.05335015,51.51688966
+1.62453262,1.37149444,-0.83928880
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-27.8737
+
+>  <SCORE.INTER>
+-6.57067
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0.00169012
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-19.9791
+
+>  <SCORE.INTER.norm>
+-0.438044
+
+>  <SCORE.INTRA>
+-0.883005
+
+>  <SCORE.INTRA.DIHEDRAL>
+-3.96668
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.148408
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.595746
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+-0.058867
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.42
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+3.64375
+
+>  <SCORE.SYSTEM.POLAR>
+-5.93891
+
+>  <SCORE.SYSTEM.REPUL>
+0.0492705
+
+>  <SCORE.SYSTEM.VDW>
+-2.29599
+
+>  <SCORE.SYSTEM.norm>
+-1.36134
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.85825
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.4230   22.9889   59.7484 C   0  0  0  0  0  0
+   40.4970   24.4584   60.1326 C   0  0  0  0  0  0
+   40.1051   25.3645   58.9592 C   0  0  0  0  0  0
+   40.2742   26.8563   59.3079 C   0  0  0  0  0  0
+   39.8969   27.6111   58.1347 O   0  0  0  0  0  0
+   40.4662   28.8383   57.9735 C   0  0  0  0  0  0
+   41.2861   29.3334   58.7358 O   0  0  0  0  0  0
+   39.9160   29.5038   56.7256 C   0  0  0  0  0  0
+   39.8845   31.0209   56.8908 C   0  0  0  0  0  0
+   40.7514   29.1063   55.5144 C   0  0  0  0  0  0
+   39.4126   27.2800   60.5323 C   0  0  0  0  0  0
+   37.8995   27.2742   60.2150 C   0  0  0  0  0  0
+   37.0238   26.8448   61.3856 C   0  0  0  0  0  0
+   39.8445   28.6471   61.0945 C   0  0  0  0  0  0
+   39.2471   28.9011   62.3592 O   0  0  0  0  0  0
+   38.2835   29.0111   62.2048 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+19.79094416,-1.71719575,169.67755161,79.79632952,3.80275357,26.77784578,-68.65309619
+63.22187184,-66.90798283,8.88635046
+
+>  <CHROM.1>
+-175.91675033,179.26119748,-152.89377171,1.28066997,148.94434312,-69.32910023
+144.92976480,-168.10369333,-67.54476214,39.78529267,27.61872790,59.21107922
+-1.97726329,1.12670575,-0.32587003
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-20.755
+
+>  <SCORE.INTER>
+-1.58787
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+0
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-14.9879
+
+>  <SCORE.INTER.norm>
+-0.105858
+
+>  <SCORE.INTRA>
+2.87716
+
+>  <SCORE.INTRA.DIHEDRAL>
+0.396093
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.0886749
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.191811
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-22.0443
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.30933
+
+>  <SCORE.SYSTEM.POLAR>
+-6.87668
+
+>  <SCORE.SYSTEM.VDW>
+-0.81826
+
+>  <SCORE.SYSTEM.norm>
+-1.46962
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.38367
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   36.2573   24.3934   59.9860 C   0  0  0  0  0  0
+   37.7323   24.6907   60.2061 C   0  0  0  0  0  0
+   38.0870   26.1177   59.7707 C   0  0  0  0  0  0
+   39.5511   26.4685   60.1007 C   0  0  0  0  0  0
+   39.8693   27.6800   59.3800 O   0  0  0  0  0  0
+   39.9701   27.5904   58.0243 C   0  0  0  0  0  0
+   39.8487   26.5555   57.3818 O   0  0  0  0  0  0
+   40.2764   28.9558   57.4371 C   0  0  0  0  0  0
+   40.7436   28.8295   55.9894 C   0  0  0  0  0  0
+   39.0463   29.8504   57.5350 C   0  0  0  0  0  0
+   39.7847   26.6618   61.6268 C   0  0  0  0  0  0
+   39.7083   25.3284   62.4055 C   0  0  0  0  0  0
+   40.8593   24.3740   62.1122 C   0  0  0  0  0  0
+   38.8196   27.6992   62.2300 C   0  0  0  0  0  0
+   39.0239   28.9882   61.6666 O   0  0  0  0  0  0
+   39.9526   29.2424   61.8599 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+173.29430188,7.87899149,172.56658116,76.90757108,-172.19401492,25.35183295
+68.47249678,63.36092883,-65.56660481,-24.82070865
+
+>  <CHROM.1>
+175.14395018,166.64668431,-69.92188319,-2.19353578,165.48367262,70.89727913
+68.69396789,-63.05532685,-59.77194733,39.30018509,26.96464853,59.72727994
+2.03958144,1.10979621,1.79901726
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-24.4926
+
+>  <SCORE.INTER>
+-4.63452
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-0.773118
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.4059
+
+>  <SCORE.INTER.norm>
+-0.308968
+
+>  <SCORE.INTRA>
+0.666365
+
+>  <SCORE.INTRA.DIHEDRAL>
+-6.89155
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+1.5217
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.0444244
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-20.5245
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.03681
+
+>  <SCORE.SYSTEM.POLAR>
+-5.96924
+
+>  <SCORE.SYSTEM.REPUL>
+0.0631647
+
+>  <SCORE.SYSTEM.VDW>
+-2.56329
+
+>  <SCORE.SYSTEM.norm>
+-1.3683
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.63284
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   41.3712   30.6092   54.5609 C   0  0  0  0  0  0
+   40.3623   30.1501   55.6019 C   0  0  0  0  0  0
+   40.8421   28.8877   56.3284 C   0  0  0  0  0  0
+   39.7856   28.3627   57.3202 C   0  0  0  0  0  0
+   40.2921   27.1222   57.8616 O   0  0  0  0  0  0
+   39.4113   26.3306   58.5351 C   0  0  0  0  0  0
+   38.2560   26.6379   58.7982 O   0  0  0  0  0  0
+   40.0826   25.0273   58.9272 C   0  0  0  0  0  0
+   40.8877   25.1989   60.2127 C   0  0  0  0  0  0
+   39.0354   23.9311   59.0842 C   0  0  0  0  0  0
+   39.4884   29.3775   58.4616 C   0  0  0  0  0  0
+   40.1025   28.9390   59.8110 C   0  0  0  0  0  0
+   41.6258   28.9645   59.8346 C   0  0  0  0  0  0
+   37.9799   29.6475   58.6135 C   0  0  0  0  0  0
+   37.4422   30.2616   57.4497 O   0  0  0  0  0  0
+   36.4695   30.3131   57.5753 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+178.33213475,171.39244254,150.56815483,77.65570573,-35.74106060,26.28216535
+-65.37318067,60.77302458,-65.87792382,2.05586593
+
+>  <CHROM.1>
+-176.28349981,175.40455728,-166.04699297,-5.68274193,82.76353686,-106.39553958
+67.56416932,-63.64755589,173.89425495,39.77229114,27.98111217,58.08942796
+-1.52169227,-0.53634922,2.60347862
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-27.8136
+
+>  <SCORE.INTER>
+-8.63432
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-2.05684
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-15.0411
+
+>  <SCORE.INTER.norm>
+-0.575622
+
+>  <SCORE.INTRA>
+2.1719
+
+>  <SCORE.INTRA.DIHEDRAL>
+-1.24301
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.202963
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.144793
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-21.3512
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+5.79714
+
+>  <SCORE.SYSTEM.POLAR>
+-6.95884
+
+>  <SCORE.SYSTEM.VDW>
+-0.589686
+
+>  <SCORE.SYSTEM.norm>
+-1.42341
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.85424
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$
+PRO_neutral
+  RxDock  12042619193D
+librxdock.so/0.1.0
+ 16 15  0  0  0  0  0  0  0  0999 V2000
+   40.8274   29.1983   54.4267 C   0  0  0  0  0  0
+   40.7405   29.8751   55.7857 C   0  0  0  0  0  0
+   41.2711   28.9647   56.8997 C   0  0  0  0  0  0
+   40.1276   28.2554   57.6512 C   0  0  0  0  0  0
+   40.6214   26.9555   58.0447 O   0  0  0  0  0  0
+   39.6969   25.9830   58.2810 C   0  0  0  0  0  0
+   38.5120   26.0588   57.9835 O   0  0  0  0  0  0
+   40.3505   24.8082   58.9850 C   0  0  0  0  0  0
+   40.7903   25.1984   60.3937 C   0  0  0  0  0  0
+   39.3889   23.6264   59.0238 C   0  0  0  0  0  0
+   39.6479   29.0584   58.8947 C   0  0  0  0  0  0
+   38.6156   28.2741   59.7369 C   0  0  0  0  0  0
+   38.5372   28.7205   61.1917 C   0  0  0  0  0  0
+   39.0944   30.4424   58.5077 C   0  0  0  0  0  0
+   40.1415   31.3809   58.2987 O   0  0  0  0  0  0
+   39.7304   32.2727   58.2900 H   0  0  0  0  0  0
+  1  2  1  0  0  0
+  2  3  1  0  0  0
+  3  4  1  0  0  0
+  4  5  1  0  0  0
+  5  6  1  0  0  0
+  6  7  2  0  0  0
+  6  8  1  0  0  0
+  8  9  1  0  0  0
+  8 10  1  0  0  0
+  4 11  1  0  0  0
+ 11 12  1  0  0  0
+ 12 13  1  0  0  0
+ 11 14  1  0  0  0
+ 14 15  1  0  0  0
+ 15 16  1  0  0  0
+M  END
+>  <CHROM.0>
+-179.27622474,2.72636860,-174.71303126,77.47851903,-34.05572268,26.46368483
+-66.54740488,60.80012599,-65.99708620,-10.29915108
+
+>  <CHROM.1>
+-99.17796987,146.61195076,-156.95964651,12.27713917,67.34075880,-173.50677193
+156.59705462,-80.63411937,-165.54280601,39.88610122,27.81908075,58.27488925
+-1.29337231,-1.19196300,2.96104736
+
+>  <Name>
+PRO_neutral
+
+>  <RI>
+0
+
+>  <Rbt.Current_Directory>
+/Users/zielle/Desktop/md_bignay
+
+>  <Rbt.Executable>
+rbdock/0.1.0
+
+>  <Rbt.Library>
+librxdock.so/0.1.0
+
+>  <Rbt.Parameter_File>
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+
+>  <Rbt.Receptor>
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+
+>  <SCORE>
+-23.7112
+
+>  <SCORE.INTER>
+-8.93189
+
+>  <SCORE.INTER.CONST>
+1
+
+>  <SCORE.INTER.POLAR>
+-1.77254
+
+>  <SCORE.INTER.REPUL>
+0
+
+>  <SCORE.INTER.ROT>
+8
+
+>  <SCORE.INTER.VDW>
+-16.3053
+
+>  <SCORE.INTER.norm>
+-0.59546
+
+>  <SCORE.INTRA>
+6.78677
+
+>  <SCORE.INTRA.DIHEDRAL>
+6.69468
+
+>  <SCORE.INTRA.DIHEDRAL.0>
+10.1793
+
+>  <SCORE.INTRA.POLAR>
+0.761893
+
+>  <SCORE.INTRA.POLAR.0>
+-0.761893
+
+>  <SCORE.INTRA.REPUL>
+0
+
+>  <SCORE.INTRA.REPUL.0>
+0
+
+>  <SCORE.INTRA.VDW>
+0.848992
+
+>  <SCORE.INTRA.VDW.0>
+-0.0252334
+
+>  <SCORE.INTRA.norm>
+0.452451
+
+>  <SCORE.RESTR>
+0
+
+>  <SCORE.RESTR.CAVITY>
+0
+
+>  <SCORE.RESTR.norm>
+0
+
+>  <SCORE.SYSTEM>
+-21.5661
+
+>  <SCORE.SYSTEM.CONST>
+0
+
+>  <SCORE.SYSTEM.DIHEDRAL>
+4.65688
+
+>  <SCORE.SYSTEM.POLAR>
+-6.93954
+
+>  <SCORE.SYSTEM.VDW>
+-0.300087
+
+>  <SCORE.SYSTEM.norm>
+-1.43774
+
+>  <SCORE.heavy>
+15
+
+>  <SCORE.norm>
+-1.58075
+
+>  <canonical_isomeric_smiles>
+CCCC(OC(=O)C(C)C)C(CC)CO
+
+>  <etkdg_seed>
+20261204
+
+>  <expected_formal_charge>
+0
+
+>  <fallback_used>
+False
+
+>  <force_field>
+MMFF94
+
+>  <force_field_energy_kcal_mol>
+-0.042374
+
+>  <num_confs_generated>
+20
+
+>  <parent_code>
+PRO
+
+>  <pubchem_cid>
+551271
+
+>  <role>
+shared_historical_and_ph7_4_neutral
+
+>  <selected_conf_id>
+16
+
+>  <state_id>
+PRO_neutral
+
+>  <target_ph>
+7.4
+
+$$$$

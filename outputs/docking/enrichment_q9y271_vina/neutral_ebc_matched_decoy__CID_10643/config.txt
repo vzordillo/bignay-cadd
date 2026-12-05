@@ -1,0 +1,15 @@
+receptor = inputs/prepared/6rz4/refined-protonated-dry.pdbqt
+ligand = inputs/prepared/ligands/enrichment-6rz4-v2-001/neutral_ebc_matched_decoy__CID_10643.pdbqt
+out = outputs/docking/enrichment-6rz4-v2-001/neutral_ebc_matched_decoy__CID_10643/poses.pdbqt
+scoring = vina
+center_x = 40.092000
+center_y = 28.287000
+center_z = 57.099000
+size_x = 30.000000
+size_y = 30.000000
+size_z = 30.000000
+exhaustiveness = 16
+num_modes = 10
+energy_range = 3.000000
+cpu = 2
+seed = 101

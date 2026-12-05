@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T00:50:16.769948+09:00",
+  "status": "coupled_candidate_pending_independent_qc",
+  "input": "outputs/receptor_preparation/rotamer-rebuild-hydrogen-001/candidate.pdb",
+  "input_sha256": "cc8adaac9e4882a65aec8fbd9da76b842990f820787acf27a32228f284348f17",
+  "candidate": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-coupled-001/candidate.pdb",
+  "candidate_sha256": "9f065ecd72ebe3e096c24679ed81cba3700dc3f564aa7b261465b475d0685574",
+  "script_sha256": "41b2d4c0371cb71fa37e5fc90ee22dfdc6004aded3e0b609ffbff1a59578acd4",
+  "acceptance_record": "records/6rz4-coupled-rebuilding.json",
+  "acceptance_sha256": "6d61ac7b40052bb64f5e990014942972372830c7549acd38cf0192e38e652950",
+  "experimental_atoms_moved": 0,
+  "unselected_atoms_moved": 0,
+  "rebuilt_atom_count": 5,
+  "method": "Joint Phenix rotamer enumeration with +/-10 degree local torsion offsets, approximate all-atom overlap ordering, then exact regenerated-Reduce/Probe checks.",
+  "offsets_degrees": [
+    -10,
+    0,
+    10
+  ],
+  "max_exact_checks": 60,
+  "prescreen_radii_source": "cctbx.eltbx.van_der_waals_radii.vdw.table",
+  "prescreen_excluded_covalent_separation_bonds": 3,
+  "hydrogen_policy": {
+    "keep_hydrogens": false,
+    "do_flips": false,
+    "nuclear": false
+  },
+  "scope": "Prepared output remains heavy atoms only; screening hydrogens are saved separately and are not final protonation.",
+  "pools": [
+    {
+      "chain": "A",
+      "residue": "132",
+      "resname": "ILE",
+      "library_count": 7,
+      "nonoutlier_perturbed_candidates": 63,
+      "heavy_atom_names": [
+        "CG1",
+        "CG2",
+        "CD1"
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": "135",
+      "resname": "VAL",
+      "library_count": 3,
+      "nonoutlier_perturbed_candidates": 9,
+      "heavy_atom_names": [
+        "CG1",
+        "CG2"
+      ]
+    }
+  ],
+  "joint_combinations": 567,
+  "exact_evaluations": [
+    {
+      "candidate_indices": [
+        52,
+        4
+      ],
+      "prescreen_pair_count": 5,
+      "prescreen_excess_squared": 3.3086673322331244,
+      "exact_local_clashes": [],
+      "exact_local_clash_count": 0,
+      "global_clashscore": 1.7053933063312727,
+      "rotamers": [
+        {
+          "library_rotamer": "mt",
+          "offsets_degrees": [
+            10.0,
+            0.0
+          ],
+          "category": "Favored",
+          "rotamer_score": 0.46509168958664887
+        },
+        {
+          "library_rotamer": "t",
+          "offsets_degrees": [
+            0.0
+          ],
+          "category": "Favored",
+          "rotamer_score": 0.9620402693748658
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "candidate_indices": [
+      52,
+      4
+    ],
+    "prescreen_pair_count": 5,
+    "prescreen_excess_squared": 3.3086673322331244,
+    "exact_local_clashes": [],
+    "exact_local_clash_count": 0,
+    "global_clashscore": 1.7053933063312727,
+    "rotamers": [
+      {
+        "library_rotamer": "mt",
+        "offsets_degrees": [
+          10.0,
+          0.0
+        ],
+        "category": "Favored",
+        "rotamer_score": 0.46509168958664887
+      },
+      {
+        "library_rotamer": "t",
+        "offsets_degrees": [
+          0.0
+        ],
+        "category": "Favored",
+        "rotamer_score": 0.9620402693748658
+      }
+    ]
+  },
+  "elapsed_seconds": 5.671733082999708
+}

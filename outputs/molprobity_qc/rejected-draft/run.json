@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-03T23:59:11.167311+09:00",
+  "input": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-sidechains-draft.pdb",
+  "input_sha256": "9197cd934314ada69fc1ff82ea0f6b3c19d1725c2fa53bd8798723b3f026477f",
+  "executable": "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+  "dispatcher_sha256": "0834043f4f7c05cf54e07ea867b2368fedeb7517e995199dce6e37b5d950c355",
+  "phenix_version": "2.3-6249",
+  "command": [
+    "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+    "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-sidechains-draft.pdb",
+    "molprobity.keep_hydrogens=False",
+    "pdb_interpretation.flip_symmetric_amino_acids=False",
+    "output.coot=False",
+    "output.probe_dots=False",
+    "output.prefix=molprobity"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/rejected-draft",
+  "hydrogen_policy": "Request regenerated hydrogens for clash analysis; input unchanged.",
+  "scope": "Model-only validation; no diffraction data or R-factor calculation requested.",
+  "returncode": 0,
+  "elapsed_seconds": 25.308777291997103,
+  "input_unchanged": true,
+  "outputs": {
+    "molprobity.out": "8de63d1ebfb061b064d30cd406fe65db1568e79cff251dd9ed5f1c93a102d441",
+    "molprobity.log": "7385710da2240b4851d96044ab0ffe2656b132398b1fa0f20fd3954235a7022d"
+  }
+}

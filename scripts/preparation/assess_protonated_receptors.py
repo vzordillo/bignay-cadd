@@ -10,13 +10,13 @@ from zoneinfo import ZoneInfo
 
 import gemmi
 import numpy as np
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "archive"))
-from compare_repair_qc import geometry_outliers, metrics
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from bignay_cadd.structure_qc import (
     check_heavy_atom_contacts,
     parse_molprobity_artifact_checks,
+    parse_molprobity_geometry_outliers as geometry_outliers,
+    parse_molprobity_summary_metrics as metrics,
     parse_pdb_atoms,
     parse_sdf_heavy_atoms,
 )

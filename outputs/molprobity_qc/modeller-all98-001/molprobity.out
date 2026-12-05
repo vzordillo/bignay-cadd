@@ -1,0 +1,154 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 2315
+     H or D atoms   : 0
+     chains         : 2
+     a.a. residues  : 288
+     nucleotides    : 0
+     water          : 0
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.084 (Z=  3.748)
+  Mean delta:    0.013 (Z=  0.704)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   A  20  ASP  CA
+   A  20  ASP  CB
+   A  20  ASP  CG        112.60   120.57    -7.97  1.00e+00  6.36e+01   8.0*sigma
+   B 274  GLN  CA
+   B 274  GLN  CB
+   B 274  GLN  CG        114.10   100.67    13.43  2.00e+00  4.51e+01   6.7*sigma
+   B 296  PHE  CA
+   B 296  PHE  CB
+   B 296  PHE  CG        113.80   108.04     5.76  1.00e+00  3.31e+01   5.8*sigma
+   B 291  ASP  CA
+   B 291  ASP  C
+   B 292  PRO  N         116.90   123.89    -6.99  1.50e+00  2.17e+01   4.7*sigma
+   A 156  SER  CA
+   A 156  SER  C
+   A 157  PRO  N         116.90   123.79    -6.89  1.50e+00  2.11e+01   4.6*sigma
+   A  53  HIS  CD2
+   A  53  HIS  NE2
+   A  53  HIS  CE1       109.00   104.52     4.48  1.00e+00  2.01e+01   4.5*sigma
+   A  76  LEU  CA
+   A  76  LEU  C
+   A  77  PRO  N         116.90   123.34    -6.44  1.50e+00  1.84e+01   4.3*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   13.432 (Z=  7.973)
+  Mean delta:    1.565 (Z=  0.879)
+
+                      ----------Dihedral angles----------                      
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   A  20  ASP  CA
+   A  20  ASP  CB
+   A  20  ASP  CG
+   A  20  ASP  OD1         0.00  -135.29   105.29  2.00e+01  3.03e+01   5.3*sigma
+   A  16  ASP  CA
+   A  16  ASP  CB
+   A  16  ASP  CG
+   A  16  ASP  OD1         0.00  -111.12    81.12  2.00e+01  2.03e+01   4.1*sigma
+
+  Min. delta:    0.001 (Z=  0.000)
+  Max. delta:  105.292 (Z=  5.265)
+  Mean delta:   15.961 (Z=  0.956)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.214
+  Mean delta:    0.079
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.039
+  Mean delta:    0.005
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.013   0.084   2378  Z= 0.703
+    Angle     :  1.565  13.432   3226  Z= 0.878
+    Chirality :  0.079   0.214    380
+    Planarity :  0.005   0.039    387
+    Dihedral  : 15.961 105.292    839
+    Min Nonbonded Distance : 2.526
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 9.58
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  1.41 %
+      Favored  : 98.59 %
+    Rotamer:
+      Outliers :  3.41 %
+      Allowed  :  7.58 %
+      Favored  : 89.02 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -2.52 (0.39), residues: 284
+    helix: -1.45 (0.27), residues: 234
+    sheet:  None (None), residues: 0
+    loop : -1.68 (0.75), residues: 50
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.002   0.001   ARG A  79 
+   TYR   0.031   0.006   TYR A 101 
+   PHE   0.020   0.003   PHE A 112 
+   TRP   0.013   0.004   TRP A 148 
+   HIS   0.009   0.002   HIS B 228 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01292 /  0.70 ( 2376)
+    covalent geometry    : angle       1.56603 /  0.88 ( 3222)
+    SS BOND              : bond        0.00224 /  0.11 (    2)
+    SS BOND              : angle       0.55561 /  0.26 (    4)
+
+                     ----------Asn/Gln/His flips----------                     
+
+   A  59  GLN
+   A 130  GLN
+   B 274  GLN
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.00 %
+                favored =  98.59 %
+  Rotamer outliers      =   3.41 %
+  C-beta deviations     =     0
+  Clashscore            =   9.58
+  RMS(bonds)            =   0.0129
+  RMS(angles)           =   1.57
+  MolProbity score      =   1.91

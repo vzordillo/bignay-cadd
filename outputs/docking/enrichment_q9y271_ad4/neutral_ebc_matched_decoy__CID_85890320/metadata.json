@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T18:10:11.606219+09:00",
+  "job_name": "neutral_ebc_matched_decoy__CID_85890320",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 35.057,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "e39b3c33b151fb404ae96f557806940c64f7c806",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-protonated-dry.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/enrichment-6rz4-v2-001/neutral_ebc_matched_decoy__CID_85890320.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 101,
+    "exhaustiveness": 8,
+    "num_modes": 10,
+    "energy_range": 3.0,
+    "cpu": 2,
+    "scoring": "ad4",
+    "min_rmsd": null,
+    "maps": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/ad4-maps-dry/refined-protonated-dry"
+  },
+  "inputs_sha256": {
+    "receptor": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+    "ligand": "193c98f214710ce86ac051a3090f4a5e7ddc97c8c2be8f4a72d49638afe5d03a",
+    "config": "d4f96dc9bb2021b8081a341be98f4d4a023fed442eb348a71fe687240e715f67",
+    "maps_fld": "457be6dab17aa5a7ace58c15048268f2c1f35bc98fa2852709687249140ebcd2",
+    "maps_fld_pre_snake_case_rename": "eddb8301c44276b5ea3789a56837f8ef6928af0668b09705145c3af32e2ba216"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/poses.pdbqt",
+    "pdbqt_sha256": "01825c8c8e7bbd45c584f8ae9bf3c7f8bb682d31f4e7b80714164a1dda457776",
+    "sdf": "outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/poses.sdf",
+    "sdf_sha256": "468a673ec1ad115384d897d61d2daa734c2166fa5d0fddabd69639f323272d57",
+    "stdout_log": "outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/stdout.log",
+    "stderr_log": "outputs/docking/enrichment-6rz4-ad4-v2-001/neutral_ebc_matched_decoy__CID_85890320/stderr.log",
+    "pose_count": 10,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 4e-06
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -6.556,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -6.239,
+      "rmsd_lb_vs_best_pose_angstrom": 2.517,
+      "rmsd_ub_vs_best_pose_angstrom": 5.357
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -6.212,
+      "rmsd_lb_vs_best_pose_angstrom": 6.592,
+      "rmsd_ub_vs_best_pose_angstrom": 8.684
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -5.987,
+      "rmsd_lb_vs_best_pose_angstrom": 2.641,
+      "rmsd_ub_vs_best_pose_angstrom": 4.928
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -5.951,
+      "rmsd_lb_vs_best_pose_angstrom": 2.771,
+      "rmsd_ub_vs_best_pose_angstrom": 9.047
+    },
+    {
+      "mode": 6,
+      "affinity_kcal_mol": -5.828,
+      "rmsd_lb_vs_best_pose_angstrom": 13.568,
+      "rmsd_ub_vs_best_pose_angstrom": 15.977
+    },
+    {
+      "mode": 7,
+      "affinity_kcal_mol": -5.738,
+      "rmsd_lb_vs_best_pose_angstrom": 3.202,
+      "rmsd_ub_vs_best_pose_angstrom": 6.639
+    },
+    {
+      "mode": 8,
+      "affinity_kcal_mol": -5.716,
+      "rmsd_lb_vs_best_pose_angstrom": 4.878,
+      "rmsd_ub_vs_best_pose_angstrom": 7.146
+    },
+    {
+      "mode": 9,
+      "affinity_kcal_mol": -5.456,
+      "rmsd_lb_vs_best_pose_angstrom": 4.922,
+      "rmsd_ub_vs_best_pose_angstrom": 7.551
+    },
+    {
+      "mode": 10,
+      "affinity_kcal_mol": -5.284,
+      "rmsd_lb_vs_best_pose_angstrom": 6.133,
+      "rmsd_ub_vs_best_pose_angstrom": 8.905
+    }
+  ]
+}

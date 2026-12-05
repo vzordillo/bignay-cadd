@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T13:08:18.614837+09:00",
+  "job_name": "confirmed_inactive__CID_5352624",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 36.071,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "bef167e5402ca82d8fb3f4c4c86ecadffd2dcfea",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-protonated-dry.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/enrichment-6rz4-001/confirmed_inactive__CID_5352624.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 101,
+    "exhaustiveness": 16,
+    "num_modes": 10,
+    "energy_range": 3.0,
+    "cpu": 2,
+    "scoring": "vina",
+    "min_rmsd": null
+  },
+  "inputs_sha256": {
+    "receptor": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+    "ligand": "7bd03b2192b5ee9fab21c246780268e68e97478bb687d88ed1394e7b88845569",
+    "config": "87882fffdf0dcc86b8c67ffa4b213687a3cd51d4915c707e36d6dd25f9037a13"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/poses.pdbqt",
+    "pdbqt_sha256": "7ab8adda781a462bbe41e8b92213801e2827174f155fa50b0965604b6122ffa7",
+    "sdf": "outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/poses.sdf",
+    "sdf_sha256": "6dd5446b661aae87a07abf6dc1314589c3283c2540654853525fa2e2afcc02a9",
+    "stdout_log": "outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/stdout.log",
+    "stderr_log": "outputs/docking/enrichment-6rz4-001/confirmed_inactive__CID_5352624/stderr.log",
+    "pose_count": 10,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 4e-06
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -8.21,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -8.166,
+      "rmsd_lb_vs_best_pose_angstrom": 2.066,
+      "rmsd_ub_vs_best_pose_angstrom": 3.5
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -8.077,
+      "rmsd_lb_vs_best_pose_angstrom": 4.688,
+      "rmsd_ub_vs_best_pose_angstrom": 7.811
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -7.888,
+      "rmsd_lb_vs_best_pose_angstrom": 4.131,
+      "rmsd_ub_vs_best_pose_angstrom": 6.326
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -7.624,
+      "rmsd_lb_vs_best_pose_angstrom": 2.296,
+      "rmsd_ub_vs_best_pose_angstrom": 3.093
+    },
+    {
+      "mode": 6,
+      "affinity_kcal_mol": -7.346,
+      "rmsd_lb_vs_best_pose_angstrom": 4.061,
+      "rmsd_ub_vs_best_pose_angstrom": 6.557
+    },
+    {
+      "mode": 7,
+      "affinity_kcal_mol": -7.19,
+      "rmsd_lb_vs_best_pose_angstrom": 4.149,
+      "rmsd_ub_vs_best_pose_angstrom": 6.532
+    },
+    {
+      "mode": 8,
+      "affinity_kcal_mol": -6.977,
+      "rmsd_lb_vs_best_pose_angstrom": 3.963,
+      "rmsd_ub_vs_best_pose_angstrom": 6.599
+    },
+    {
+      "mode": 9,
+      "affinity_kcal_mol": -6.798,
+      "rmsd_lb_vs_best_pose_angstrom": 4.939,
+      "rmsd_ub_vs_best_pose_angstrom": 7.098
+    },
+    {
+      "mode": 10,
+      "affinity_kcal_mol": -6.143,
+      "rmsd_lb_vs_best_pose_angstrom": 18.359,
+      "rmsd_ub_vs_best_pose_angstrom": 20.717
+    }
+  ]
+}

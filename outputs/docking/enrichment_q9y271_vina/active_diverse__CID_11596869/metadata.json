@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T12:50:50.104082+09:00",
+  "job_name": "active_diverse__CID_11596869",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 111.803,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "bef167e5402ca82d8fb3f4c4c86ecadffd2dcfea",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-protonated-dry.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/enrichment-6rz4-001/active_diverse__CID_11596869.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 101,
+    "exhaustiveness": 16,
+    "num_modes": 10,
+    "energy_range": 3.0,
+    "cpu": 2,
+    "scoring": "vina",
+    "min_rmsd": null
+  },
+  "inputs_sha256": {
+    "receptor": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+    "ligand": "fcb0c84d7d73052e33b368bd9485da8f8cb772ce821bd17b8d8374bbce67d298",
+    "config": "ea536c01c0039ebc3386b5afbf6e34faa6d11f1878e3bea0e0fd56c73936c7f2"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/poses.pdbqt",
+    "pdbqt_sha256": "150d91c3d54fc97c019a22002b4fc405c6dfa7a796f9540729ac3b077c57699a",
+    "sdf": "outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/poses.sdf",
+    "sdf_sha256": "fd8f90ea0961dbe93215388d22bf03238b2588354b63293eb859a31ee300d4d9",
+    "stdout_log": "outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/stdout.log",
+    "stderr_log": "outputs/docking/enrichment-6rz4-001/active_diverse__CID_11596869/stderr.log",
+    "pose_count": 10,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 3e-06
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -10.902,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -10.666,
+      "rmsd_lb_vs_best_pose_angstrom": 4.878,
+      "rmsd_ub_vs_best_pose_angstrom": 11.807
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -10.343,
+      "rmsd_lb_vs_best_pose_angstrom": 5.304,
+      "rmsd_ub_vs_best_pose_angstrom": 12.206
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -10.323,
+      "rmsd_lb_vs_best_pose_angstrom": 4.727,
+      "rmsd_ub_vs_best_pose_angstrom": 11.308
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -10.265,
+      "rmsd_lb_vs_best_pose_angstrom": 4.249,
+      "rmsd_ub_vs_best_pose_angstrom": 8.159
+    },
+    {
+      "mode": 6,
+      "affinity_kcal_mol": -10.208,
+      "rmsd_lb_vs_best_pose_angstrom": 4.873,
+      "rmsd_ub_vs_best_pose_angstrom": 11.277
+    },
+    {
+      "mode": 7,
+      "affinity_kcal_mol": -10.176,
+      "rmsd_lb_vs_best_pose_angstrom": 5.06,
+      "rmsd_ub_vs_best_pose_angstrom": 11.5
+    },
+    {
+      "mode": 8,
+      "affinity_kcal_mol": -10.147,
+      "rmsd_lb_vs_best_pose_angstrom": 2.31,
+      "rmsd_ub_vs_best_pose_angstrom": 3.119
+    },
+    {
+      "mode": 9,
+      "affinity_kcal_mol": -10.086,
+      "rmsd_lb_vs_best_pose_angstrom": 9.257,
+      "rmsd_ub_vs_best_pose_angstrom": 13.026
+    },
+    {
+      "mode": 10,
+      "affinity_kcal_mol": -9.978,
+      "rmsd_lb_vs_best_pose_angstrom": 4.837,
+      "rmsd_ub_vs_best_pose_angstrom": 11.224
+    }
+  ]
+}

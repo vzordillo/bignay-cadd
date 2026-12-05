@@ -1,0 +1,133 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 2315
+     H or D atoms   : 0
+     chains         : 2
+     a.a. residues  : 288
+     nucleotides    : 0
+     water          : 0
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.333 (Z=  2.263)
+  Mean delta:    0.014 (Z=  0.682)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 291  ASP  CA
+   B 291  ASP  C
+   B 292  PRO  N         116.90   123.89    -6.99  1.50e+00  2.17e+01   4.7*sigma
+   A 156  SER  CA
+   A 156  SER  C
+   A 157  PRO  N         116.90   123.79    -6.89  1.50e+00  2.11e+01   4.6*sigma
+   A  76  LEU  CA
+   A  76  LEU  C
+   A  77  PRO  N         116.90   123.34    -6.44  1.50e+00  1.84e+01   4.3*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    6.994 (Z=  4.663)
+  Mean delta:    1.505 (Z=  0.829)
+
+                      ----------Dihedral angles----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.001 (Z=  0.000)
+  Max. delta:   81.748 (Z=  3.981)
+  Mean delta:   15.002 (Z=  0.914)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.214
+  Mean delta:    0.079
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.016
+  Mean delta:    0.005
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.014   0.333   2380  Z= 0.989
+    Angle     :  1.505   6.994   3226  Z= 0.829
+    Chirality :  0.079   0.214    380
+    Planarity :  0.005   0.016    387
+    Dihedral  : 15.002  81.748    839
+    Min Nonbonded Distance : 1.535
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 1.71
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  1.41 %
+      Favored  : 98.59 %
+    Rotamer:
+      Outliers :  2.65 %
+      Allowed  :  7.20 %
+      Favored  : 90.15 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -2.52 (0.39), residues: 284
+    helix: -1.45 (0.27), residues: 234
+    sheet:  None (None), residues: 0
+    loop : -1.68 (0.75), residues: 50
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.002   0.000   ARG A  79 
+   TYR   0.031   0.006   TYR A 101 
+   PHE   0.020   0.003   PHE A 112 
+   TRP   0.013   0.004   TRP A 148 
+   HIS   0.009   0.002   HIS B 228 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01259 /  0.68 ( 2376)
+    covalent geometry    : angle       1.50625 /  0.83 ( 3222)
+    SS BOND              : bond        0.00224 /  0.11 (    2)
+    SS BOND              : angle       0.55561 /  0.26 (    4)
+    Misc. bond           : bond        0.24720 / 11.89 (    2)
+
+                     ----------Asn/Gln/His flips----------                     
+
+   A 130  GLN
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.00 %
+                favored =  98.59 %
+  Rotamer outliers      =   2.65 %
+  C-beta deviations     =     0
+  Clashscore            =   1.71
+  RMS(bonds)            =   0.0145
+  RMS(angles)           =   1.51
+  MolProbity score      =   1.25

@@ -183,7 +183,7 @@ Four structural groups define an exploratory hypothesis panel for explicit-solve
   /opt/homebrew/bin/pymol -cqr scripts/analysis/render_pymol_main_figures.py
   /opt/homebrew/bin/pymol outputs/figures/6rz4_docking_and_candidates.pse
   ```
-- **Automated test suite (56 tests covering math, stereochemistry, rotation-invariant water H-bonds, pairwise RMSD bounds, SHA-256 manifests, Phenix geometry, default script paths, and Google Python Style):**
+- **Automated test suite (57 tests covering math, stereochemistry, rotation-invariant water H-bonds, pairwise RMSD bounds, SHA-256 manifests, Phenix geometry, default script paths, and Google Python Style):**
   ```sh
   conda run -n bignay pytest -v
   MPLCONFIGDIR=/tmp/mpl tools/phenix-2.3-6249/bin/phenix.python -m unittest discover -s tests -p 'test_*.py' -v
@@ -209,15 +209,16 @@ Four structural groups define an exploratory hypothesis panel for explicit-solve
 ├── CHANGELOG.md                     # Chronological research & engineering log
 ├── src/bignay_cadd/                 # Core library (docking, interactions, 2D maps, QC, enrichment)
 ├── scripts/                         # CLI workflows: curation/, preparation/, validation/, screening/,
-│                                    #   analysis/, md/ (reserved), free_energy/ (reserved), supplementary/, archive/
+│                                    #   analysis/, md/ (reserved), free_energy/ (reserved), supplementary/
 ├── records/                         # Tracked CSV/JSON evidence tables & SHA-256 manifests
 │   ├── bignay_87_results.{csv,json} # Canonical 87-row table (Ref PRA + 86 library compounds, 89 cols)
-│   └── curation/  validation/  screening/  md/  free_energy/  archive/
+│   └── curation/  validation/  screening/  md/  free_energy/
+├── inputs/                          # Tracked raw deposits/caches, crystal reference, & prepared 6RZ4/ligands
+├── outputs/                         # Tracked docking poses, QC, HTML reports, PyMOL .pse, & Figures 1–6 / S1–S8
 ├── notebooks/                       # Interactive Marimo chapters 01–09 (HTML exports in outputs/reports/)
-├── outputs/figures/                 # Tracked 300 DPI PNGs + vector pdf/ (Figs 1–6 & supplementary/ S1–S8)
 ├── environment/                     # Frozen environment specs (bignay, eval-venv, ad4-env, rxdock-env)
-├── tests/                           # Pytest, Phenix iotbx & Google Python Style AST tests (56 tests)
-├── inputs/  &  tools/               # [git-ignored] Raw caches, prepared structures & isolated binaries
+├── tests/                           # Pytest, Phenix iotbx & Google Python Style AST tests (57 tests)
+├── tools/  &  **/archive/           # [git-ignored] Isolated tool binaries & superseded trial archives
 ```
 
 | Environment | Spec File | Role & Key Pinned Stack |

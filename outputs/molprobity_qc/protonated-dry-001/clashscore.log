@@ -1,0 +1,47 @@
+Starting phenix.clashscore
+on Fri Dec  4 02:18:48 2026 by zielle
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=True
+    do_flips=False
+    nuclear=True
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb"
+    }
+    default_model = "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb"
+  }
+  keep_hydrogens = True
+  nuclear = True
+
+
+Starting job
+===============================================================================
+
+===============================================================================
+Job complete
+usr+sys time: 0.74 seconds
+wall clock time: 1.44 seconds
+
+Using nuclear cloud x-H distances and vdW radii
+
+Using input model H/D atoms...
+
+Bad Clashes >= 0.4 Angstrom:
+ A 127  PHE  CB   A 130  GLN HE22 :0.481
+ A  79  ARG  HG2  A 174  PHE  CZ  :0.425
+ A  73  VAL  O    A  77  PRO  HD3 :0.420
+clashscore = 0.64

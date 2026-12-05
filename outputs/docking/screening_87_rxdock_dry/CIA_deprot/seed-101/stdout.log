@@ -1,0 +1,76 @@
+***********************************************
+The RxDock molecular docking program is licensed under GNU LGPL version 3.
+RxDock is maintained by Vedran Miletić, Patrik Nikolić, and Luka Vretenar.
+Visit https://www.rxdock.org/ for more information.
+Executable:	rbdock/0.1.0
+Library:	librxdock.so/0.1.0
+RBT_ROOT:	/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1
+RBT_HOME:	/Users/zielle
+Current dir:	/Users/zielle/Desktop/md_bignay
+Date:		Fri Dec  4 19:33:58 2026
+***********************************************
+
+Command line args:
+ -i outputs/docking/screening-87-rxdock-001/CIA_deprot/seed-101/input_rxdock.sdf
+ -r inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+ -p dock.prm
+ -o outputs/docking/screening-87-rxdock-001/CIA_deprot/seed-101/raw_poses
+ -n 35
+ -s 101
+Reading polar hydrogens only from ligand SD file
+
+DOCKING PROTOCOL:
+/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/data/scripts/dock.prm
+Free docking (indexed VDW)
+
+RECEPTOR:
+inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+Human CysLT1R (6RZ4, Q9Y271) refined dry receptor pH 7.4
+
+DOCKING SITE
+Total volume 1490.75 A^3
+Cavity #1	Size=11926 points; Vol=1490.75 A^3; Min=(34,16.5,44); Max=(48,41.5,69); Center=(40.7531,27.9931,56.8805); Extent=(14,25,25)
+
+
+No solvent
+
+------------- Terminate filter 0------------
+
+if (SCORE.NRUNS - 34 ) > 0 then
+	0.0 
+else
+	-1.0 
+end
+
+
+**************************************************
+RECORD #1
+NAME:   CIA_deprot
+RNG seed:                     101
+Numer of docking runs done:   35 (0 errors)
+Ligand docking duration:      67.271 second(s)
+
+Average duration per ligand:  67.271 second(s)
+Approximately 0 record(s) remaining, will finish Fri Dec  4 19:35:06 2026
+
+**************************************************
+Total number of ligands: 1, all ligands docked without errors
+Docking duration for 1 ligand(s): 1 minute(s), 7.271 second(s)
+
+END OF RUN
+
+Please cite the following article: Morley, S David and Afshar, Mohammad.
+Validation of an empirical RNA-ligand scoring function for fast flexible docking
+using RiboDock®. Journal of computer-aided molecular design 18(3), 189--208
+(2004).
+Please cite the following article: Ruiz-Carmona, Sergio and Alvarez-Garcia,
+Daniel and Foloppe, Nicolas and Garmendia-Doval, A Beatriz and Juhos,
+Szilveszter and Schmidtke, Peter and Barril, Xavier and Hubbard, Roderick E and
+Morley, S David. rDock: a fast, versatile and open source program for docking
+ligands to proteins and nucleic acids. PLoS computational biology 10(4),
+e1003571 (2014).
+Please cite the following techreport: Melissa E. O'Neill. PCG: A Family of
+Simple Fast Space-Efficient Statistically Good Algorithms for Random Number
+Generation. https://www.cs.hmc.edu/tr/hmc-cs-2014-0905.pdf (2014).
+
+Thank you for using RxDock 0.1.0.

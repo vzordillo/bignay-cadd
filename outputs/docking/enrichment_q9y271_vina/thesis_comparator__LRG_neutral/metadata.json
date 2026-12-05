@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-05T06:01:54.732984+09:00",
+  "job_name": "thesis_comparator__LRG_neutral",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 64.827,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "719e12f5495de633da23418b5050ecd9ee38430d",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/library_87/LRG_neutral.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 101,
+    "exhaustiveness": 16,
+    "num_modes": 10,
+    "energy_range": 3.0,
+    "cpu": 2,
+    "scoring": "vina",
+    "min_rmsd": null,
+    "maps": null
+  },
+  "inputs_sha256": {
+    "receptor": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+    "ligand": "e82c0cb14586dca5c402056886d967064dac6bf19c96080f9ee9e00c6eb067fe",
+    "config": "984791097981da98ae007e29b49f16814134af070e507036a5ec63591c096c32"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/poses.pdbqt",
+    "pdbqt_sha256": "d08649fdf8b23d74acdc1dc2702e531cd0f678f07ade33bad5ecdd35199049f5",
+    "sdf": "outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/poses.sdf",
+    "sdf_sha256": "0287c2ced5871678ef0bcbff57c427b4b0658408b2ee56decf62a60eca95af61",
+    "stdout_log": "outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/stdout.log",
+    "stderr_log": "outputs/docking/enrichment_q9y271_vina/thesis_comparator__LRG_neutral/stderr.log",
+    "pose_count": 10,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 0.0
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -8.939,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -8.279,
+      "rmsd_lb_vs_best_pose_angstrom": 2.165,
+      "rmsd_ub_vs_best_pose_angstrom": 11.537
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -8.258,
+      "rmsd_lb_vs_best_pose_angstrom": 5.882,
+      "rmsd_ub_vs_best_pose_angstrom": 7.502
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -8.149,
+      "rmsd_lb_vs_best_pose_angstrom": 5.52,
+      "rmsd_ub_vs_best_pose_angstrom": 11.536
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -8.037,
+      "rmsd_lb_vs_best_pose_angstrom": 5.821,
+      "rmsd_ub_vs_best_pose_angstrom": 10.512
+    },
+    {
+      "mode": 6,
+      "affinity_kcal_mol": -7.88,
+      "rmsd_lb_vs_best_pose_angstrom": 1.517,
+      "rmsd_ub_vs_best_pose_angstrom": 2.764
+    },
+    {
+      "mode": 7,
+      "affinity_kcal_mol": -7.861,
+      "rmsd_lb_vs_best_pose_angstrom": 4.985,
+      "rmsd_ub_vs_best_pose_angstrom": 10.484
+    },
+    {
+      "mode": 8,
+      "affinity_kcal_mol": -7.685,
+      "rmsd_lb_vs_best_pose_angstrom": 6.318,
+      "rmsd_ub_vs_best_pose_angstrom": 7.768
+    },
+    {
+      "mode": 9,
+      "affinity_kcal_mol": -7.578,
+      "rmsd_lb_vs_best_pose_angstrom": 4.672,
+      "rmsd_ub_vs_best_pose_angstrom": 7.461
+    },
+    {
+      "mode": 10,
+      "affinity_kcal_mol": -7.467,
+      "rmsd_lb_vs_best_pose_angstrom": 10.96,
+      "rmsd_ub_vs_best_pose_angstrom": 14.972
+    }
+  ]
+}

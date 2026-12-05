@@ -1,0 +1,9 @@
+maps = inputs/prepared/6rz4/ad4-maps-dry/refined-protonated-dry
+ligand = inputs/prepared/ligands/library-87-001/TET_neutral.pdbqt
+out = outputs/docking/screening-87-ad4-001/TET_neutral/seed-101/poses.pdbqt
+scoring = ad4
+exhaustiveness = 8
+num_modes = 10
+energy_range = 3.000000
+cpu = 2
+seed = 101

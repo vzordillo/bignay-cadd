@@ -1,0 +1,293 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 2315
+     H or D atoms   : 0
+     chains         : 2
+     a.a. residues  : 288
+     nucleotides    : 0
+     water          : 0
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  atoms                 ideal   model   delta   sigma   slack  residual   deviation
+   A 121  ARG  CZ
+   A 121  ARG  NH2         1.33     1.41    -0.08  1.30e-02  3.98e+01   6.3*sigma
+   A  53  HIS  CE1
+   A  53  HIS  NE2         1.32     1.36    -0.04  1.00e-02  1.63e+01   4.0*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.084 (Z=  6.309)
+  Mean delta:    0.014 (Z=  0.735)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   A  86  LYS  CA
+   A  86  LYS  CB
+   A  86  LYS  CG        114.10   160.58   -46.48  2.00e+00  5.40e+02  23.2*sigma
+   A  90  LEU  CD1
+   A  90  LEU  CG
+   A  90  LEU  CD2       110.80    60.84    49.96  2.20e+00  5.16e+02  22.7*sigma
+   A  86  LYS  CB
+   A  86  LYS  CG
+   A  86  LYS  CD        111.30   162.94   -51.64  2.30e+00  5.04e+02  22.5*sigma
+   B 296  PHE  CA
+   B 296  PHE  CB
+   B 296  PHE  CG        113.80   136.04   -22.24  1.00e+00  4.95e+02  22.2*sigma
+   A 130  GLN  CA
+   A 130  GLN  CB
+   A 130  GLN  CG        114.10   144.64   -30.54  2.00e+00  2.33e+02  15.3*sigma
+   A  20  ASP  CA
+   A  20  ASP  CB
+   A  20  ASP  CG        112.60   127.75   -15.15  1.00e+00  2.30e+02  15.2*sigma
+   A  59  GLN  CB
+   A  59  GLN  CG
+   A  59  GLN  CD        112.60    87.21    25.39  1.70e+00  2.23e+02  14.9*sigma
+   A  90  LEU  CB
+   A  90  LEU  CG
+   A  90  LEU  CD1       110.70    69.40    41.30  3.00e+00  1.89e+02  13.8*sigma
+   A 168  LYS  CB
+   A 168  LYS  CG
+   A 168  LYS  CD        111.30    81.93    29.37  2.30e+00  1.63e+02  12.8*sigma
+   A 138  LYS  CA
+   A 138  LYS  CB
+   A 138  LYS  CG        114.10    89.17    24.93  2.00e+00  1.55e+02  12.5*sigma
+   B 263  GLU  CB
+   B 263  GLU  CG
+   B 263  GLU  CD        112.60    94.47    18.13  1.70e+00  1.14e+02  10.7*sigma
+   A 183  LYS  CG
+   A 183  LYS  CD
+   A 183  LYS  CE        111.30    87.89    23.41  2.30e+00  1.04e+02  10.2*sigma
+   A 121  ARG  CD
+   A 121  ARG  NE
+   A 121  ARG  CZ        124.40   138.10   -13.70  1.40e+00  9.58e+01   9.8*sigma
+   A  13  THR  OG1
+   A  13  THR  CB
+   A  13  THR  CG2       109.30    90.92    18.38  2.00e+00  8.45e+01   9.2*sigma
+   B 296  PHE  CB
+   B 296  PHE  CG
+   B 296  PHE  CD2       120.70   105.47    15.23  1.70e+00  8.02e+01   9.0*sigma
+   B 274  GLN  CA
+   B 274  GLN  CB
+   B 274  GLN  CG        114.10    96.26    17.84  2.00e+00  7.96e+01   8.9*sigma
+   A  24  GLN  OE1
+   A  24  GLN  CD
+   A  24  GLN  NE2       122.60   114.00     8.60  1.00e+00  7.40e+01   8.6*sigma
+   A  24  GLN  CB
+   A  24  GLN  CG
+   A  24  GLN  CD        112.60    98.51    14.09  1.70e+00  6.87e+01   8.3*sigma
+   A 172  LYS  CG
+   A 172  LYS  CD
+   A 172  LYS  CE        111.30   129.44   -18.14  2.30e+00  6.22e+01   7.9*sigma
+   B 264  THR  CA
+   B 264  THR  CB
+   B 264  THR  CG2       110.50    97.41    13.09  1.70e+00  5.93e+01   7.7*sigma
+   A  13  THR  CA
+   A  13  THR  CB
+   A  13  THR  OG1       109.60    98.40    11.20  1.50e+00  5.57e+01   7.5*sigma
+   A  54  LYS  CB
+   A  54  LYS  CG
+   A  54  LYS  CD        111.30   128.39   -17.09  2.30e+00  5.52e+01   7.4*sigma
+   A  52  TYR  CA
+   A  52  TYR  CB
+   A  52  TYR  CG        113.90   126.76   -12.86  1.80e+00  5.11e+01   7.1*sigma
+   A  52  TYR  CD1
+   A  52  TYR  CE1
+   A  52  TYR  CZ        119.60   132.35   -12.75  1.80e+00  5.02e+01   7.1*sigma
+   A  90  LEU  CA
+   A  90  LEU  CB
+   A  90  LEU  CG        116.30   139.92   -23.62  3.50e+00  4.56e+01   6.7*sigma
+   A  52  TYR  CE1
+   A  52  TYR  CZ
+   A  52  TYR  CE2       120.30   106.90    13.40  2.00e+00  4.49e+01   6.7*sigma
+   B 296  PHE  CB
+   B 296  PHE  CG
+   B 296  PHE  CD1       120.70   131.87   -11.17  1.70e+00  4.32e+01   6.6*sigma
+   A  24  GLN  CG
+   A  24  GLN  CD
+   A  24  GLN  NE2       116.40   126.02    -9.62  1.50e+00  4.12e+01   6.4*sigma
+   A 139  LYS  CB
+   A 139  LYS  CG
+   A 139  LYS  CD        111.30    96.73    14.57  2.30e+00  4.01e+01   6.3*sigma
+   A  86  LYS  CG
+   A  86  LYS  CD
+   A  86  LYS  CE        111.30   125.50   -14.20  2.30e+00  3.81e+01   6.2*sigma
+   A 121  ARG  NE
+   A 121  ARG  CZ
+   A 121  ARG  NH2       119.20   113.72     5.48  9.00e-01  3.71e+01   6.1*sigma
+   A  90  LEU  CB
+   A  90  LEU  CG
+   A  90  LEU  CD2       110.70   127.88   -17.18  3.00e+00  3.28e+01   5.7*sigma
+   A 130  GLN  OE1
+   A 130  GLN  CD
+   A 130  GLN  NE2       122.60   128.17    -5.57  1.00e+00  3.10e+01   5.6*sigma
+   B 264  THR  OG1
+   B 264  THR  CB
+   B 264  THR  CG2       109.30    98.19    11.11  2.00e+00  3.08e+01   5.6*sigma
+   A 138  LYS  CG
+   A 138  LYS  CD
+   A 138  LYS  CE        111.30    99.12    12.18  2.30e+00  2.80e+01   5.3*sigma
+   B 274  GLN  CB
+   B 274  GLN  CG
+   B 274  GLN  CD        112.60   103.80     8.80  1.70e+00  2.68e+01   5.2*sigma
+   A 168  LYS  CG
+   A 168  LYS  CD
+   A 168  LYS  CE        111.30   123.00   -11.70  2.30e+00  2.59e+01   5.1*sigma
+   A 222  LYS  CB
+   A 222  LYS  CG
+   A 222  LYS  CD        111.30    99.68    11.62  2.30e+00  2.55e+01   5.1*sigma
+   B 263  GLU  CA
+   B 263  GLU  CB
+   B 263  GLU  CG        114.10   104.18     9.92  2.00e+00  2.46e+01   5.0*sigma
+   A 188  VAL  CA
+   A 188  VAL  CB
+   A 188  VAL  CG2       110.40   118.47    -8.07  1.70e+00  2.25e+01   4.7*sigma
+   A 168  LYS  CA
+   A 168  LYS  CB
+   A 168  LYS  CG        114.10   123.58    -9.48  2.00e+00  2.25e+01   4.7*sigma
+   A 132  ILE  CG1
+   A 132  ILE  CB
+   A 132  ILE  CG2       110.70    96.70    14.00  3.00e+00  2.18e+01   4.7*sigma
+   B 291  ASP  CA
+   B 291  ASP  C
+   B 292  PRO  N         116.90   123.89    -6.99  1.50e+00  2.17e+01   4.7*sigma
+   A 168  LYS  CD
+   A 168  LYS  CE
+   A 168  LYS  NZ        111.90   126.80   -14.90  3.20e+00  2.17e+01   4.7*sigma
+   A 156  SER  CA
+   A 156  SER  C
+   A 157  PRO  N         116.90   123.79    -6.89  1.50e+00  2.11e+01   4.6*sigma
+   A  59  GLN  CG
+   A  59  GLN  CD
+   A  59  GLN  NE2       116.40   109.60     6.80  1.50e+00  2.05e+01   4.5*sigma
+   A  76  LEU  CA
+   A  76  LEU  C
+   A  77  PRO  N         116.90   123.34    -6.44  1.50e+00  1.84e+01   4.3*sigma
+   A  52  TYR  CE2
+   A  52  TYR  CZ
+   A  52  TYR  OH        119.90   132.31   -12.41  3.00e+00  1.71e+01   4.1*sigma
+   A 188  VAL  CA
+   A 188  VAL  CB
+   A 188  VAL  CG1       110.40   117.42    -7.02  1.70e+00  1.71e+01   4.1*sigma
+   B 296  PHE  CG
+   B 296  PHE  CD1
+   B 296  PHE  CE1       120.70   113.69     7.01  1.70e+00  1.70e+01   4.1*sigma
+   A 130  GLN  CB
+   A 130  GLN  CG
+   A 130  GLN  CD        112.60   119.58    -6.98  1.70e+00  1.69e+01   4.1*sigma
+   B 263  GLU  OE1
+   B 263  GLU  CD
+   B 263  GLU  OE2       122.90   113.13     9.77  2.40e+00  1.66e+01   4.1*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   51.640 (Z= 23.242)
+  Mean delta:    2.945 (Z=  1.519)
+
+                      ----------Dihedral angles----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.002 (Z=  0.000)
+  Max. delta:   81.748 (Z=  3.922)
+  Mean delta:   16.569 (Z=  1.000)
+
+                       ----------Chiral volumes----------                      
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 264  THR  CB
+   B 264  THR  CA
+   B 264  THR  OG1
+   B 264  THR  CG2         2.55    -3.07     5.62  2.00e-01  7.89e+02  28.1*sigma
+   A  90  LEU  CG
+   A  90  LEU  CB
+   A  90  LEU  CD1
+   A  90  LEU  CD2        -2.59     0.82    -3.41  2.00e-01  2.91e+02  17.0*sigma
+
+  Min. delta:    0.000
+  Max. delta:    5.617
+  Mean delta:    0.351
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.019
+  Mean delta:    0.005
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.014   0.084   2378  Z= 0.734
+    Angle     :  2.945  51.640   3226  Z= 1.518
+    Chirality :  0.351   5.617    380
+    Planarity :  0.005   0.019    387
+    Dihedral  : 16.569  81.748    839
+    Min Nonbonded Distance : 2.030
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 18.53
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  1.41 %
+      Favored  : 98.59 %
+    Rotamer:
+      Outliers :  6.44 %
+      Allowed  :  7.95 %
+      Favored  : 85.61 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -2.52 (0.39), residues: 284
+    helix: -1.45 (0.27), residues: 234
+    sheet:  None (None), residues: 0
+    loop : -1.68 (0.75), residues: 50
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.002   0.000   ARG A  79 
+   TYR   0.036   0.007   TYR A  52 
+   PHE   0.020   0.003   PHE A 112 
+   TRP   0.013   0.004   TRP A 148 
+   HIS   0.009   0.002   HIS B 228 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01374 /  0.73 ( 2376)
+    covalent geometry    : angle       2.94674 /  1.52 ( 3222)
+    SS BOND              : bond        0.00224 /  0.11 (    2)
+    SS BOND              : angle       0.55561 /  0.26 (    4)
+
+                     ----------Asn/Gln/His flips----------                     
+
+   A  85  HIS
+   B 262  ASN
+   B 274  GLN
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.00 %
+                favored =  98.59 %
+  Rotamer outliers      =   6.44 %
+  C-beta deviations     =     0
+  Clashscore            =  18.53
+  RMS(bonds)            =   0.0137
+  RMS(angles)           =   2.94
+  MolProbity score      =   2.38

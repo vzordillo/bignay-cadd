@@ -1,0 +1,211 @@
+
+=============================== Model properties ==============================
+
+   Number of:
+     all atoms      : 4705
+     H or D atoms   : 2388
+     chains         : 2
+     a.a. residues  : 288
+     nucleotides    : 0
+     water          : 0
+     other (ligands): 0
+   Ligands: None
+
+============================= Geometry restraints =============================
+
+
+                        ----------Bond lengths----------                       
+
+  atoms                 ideal   model   delta   sigma   slack  residual   deviation
+   B 288  CYS  SG
+   B 288  CYS  HG          1.20     1.34    -0.14  2.00e-02  5.22e+01   7.2*sigma
+   A 208  CYS  SG
+   A 208  CYS  HG          1.20     1.34    -0.14  2.00e-02  5.18e+01   7.2*sigma
+   A 109  CYS  SG
+   A 109  CYS  HG          1.20     1.34    -0.14  2.00e-02  5.07e+01   7.1*sigma
+   A  74  CYS  SG
+   A  74  CYS  HG          1.20     1.34    -0.14  2.00e-02  5.00e+01   7.1*sigma
+   A 122  CYS  SG
+   A 122  CYS  HG          1.20     1.34    -0.14  2.00e-02  4.97e+01   7.1*sigma
+   A  72  CYS  SG
+   A  72  CYS  HG          1.20     1.34    -0.14  2.00e-02  4.87e+01   7.0*sigma
+   B 289  CYS  SG
+   B 289  CYS  HG          1.20     1.34    -0.14  2.00e-02  4.82e+01   6.9*sigma
+   A 144  CYS  SG
+   A 144  CYS  HG          1.20     1.34    -0.14  2.00e-02  4.75e+01   6.9*sigma
+   A  69  ASP  CG
+   A  69  ASP  OD2         1.33     1.24     0.09  2.00e-02  1.96e+01   4.4*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:    0.145 (Z=  7.228)
+  Mean delta:    0.012 (Z=  0.614)
+
+                        ----------Bond angles----------                        
+
+  atoms                   ideal    model    delta   sigma  residual   deviation
+   B 291  ASP  CA
+   B 291  ASP  C
+   B 292  PRO  N         116.90   123.89    -6.99  1.50e+00  2.17e+01   4.7*sigma
+   A 156  SER  CA
+   A 156  SER  C
+   A 157  PRO  N         116.90   123.79    -6.89  1.50e+00  2.11e+01   4.6*sigma
+   A  76  LEU  CA
+   A  76  LEU  C
+   A  77  PRO  N         116.90   123.34    -6.44  1.50e+00  1.84e+01   4.3*sigma
+
+  Min. delta:    0.000 (Z=  0.000)
+  Max. delta:   14.535 (Z=  4.663)
+  Mean delta:    2.037 (Z=  0.783)
+
+                      ----------Dihedral angles----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.001 (Z=  0.000)
+  Max. delta:   82.147 (Z=  3.981)
+  Mean delta:   16.749 (Z=  0.785)
+
+                       ----------Chiral volumes----------                      
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.214
+  Mean delta:    0.079
+
+                       ----------Planar groups----------                       
+
+  All restrained atoms within 4.0 sigma of ideal values.
+
+  Min. delta:    0.000
+  Max. delta:    0.037
+  Mean delta:    0.008
+
+============================= Hydrogen validation =============================
+
+
+                ----------H/D atoms in the input model----------               
+
+  Total number of hydrogen atoms : 2388
+  Total number of deuterium atoms: 0
+  Number of H atoms (protein)    : 2388
+  Number of D atoms (protein)    : 0
+  Number of H atoms (water)      : 0
+  Number of D atoms (water)      : 0
+  Number of H atoms (other)      : 0
+  Number of D atoms (other)      : 0
+
+                      ----------Water molecules----------                      
+
+  Number of water                            : 0
+  Number of water with 0 H (or D)            : 0
+  Number of water with 1 H (or D)            : 0
+  Number of water with 2 H (or D)            : 0
+  Number of water in alternative conformation: 0
+  Number of water without oxygen atom        : 0
+
+                    ----------MISSING H or D atoms----------                   
+
+  CYS A  14  conformer  : HG 
+  HIS A  15  conformer  : HE2 
+  HIS A  53  conformer  : HD1 
+  HIS A  85  conformer  : HD1 
+  CYS A  96  conformer  : HG 
+  CYS A 173  conformer  : HG 
+  HIS A 185  conformer  : HE2 
+  HIS A 190  conformer  : HD1 
+  HIS B 228  conformer  : HD1 
+  HIS B 250  conformer  : HE2 
+  HIS B 256  conformer  : HD1 
+  HIS B 258  conformer  : HD1 
+  HIS B 261  conformer  : HE2 
+  CYS B 267  conformer  : HG 
+
+                       ----------Bond outliers----------                       
+
+   A 144  CYS  HG , Bond SG--HG, observed: 1.338, delta from target: -0.138
+   B 289  CYS  HG , Bond SG--HG, observed: 1.339, delta from target: -0.139
+   A  72  CYS  HG , Bond SG--HG, observed: 1.340, delta from target: -0.140
+   A 122  CYS  HG , Bond SG--HG, observed: 1.341, delta from target: -0.141
+   A  74  CYS  HG , Bond SG--HG, observed: 1.341, delta from target: -0.141
+   A 109  CYS  HG , Bond SG--HG, observed: 1.342, delta from target: -0.142
+   A 208  CYS  HG , Bond SG--HG, observed: 1.344, delta from target: -0.144
+   B 288  CYS  HG , Bond SG--HG, observed: 1.345, delta from target: -0.145
+
+============================ Molprobity validation ============================
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.012   0.145   4768  Z= 0.614
+    Angle     :  2.037  14.535   8625  Z= 0.783
+    Chirality :  0.079   0.214    380
+    Planarity :  0.008   0.037    666
+    Dihedral  : 16.749  82.147   1700
+    Min Nonbonded Distance : 1.697
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 0.64
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  1.41 %
+      Favored  : 98.59 %
+    Rotamer:
+      Outliers :  2.65 %
+      Allowed  :  7.20 %
+      Favored  : 90.15 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -2.52 (0.39), residues: 284
+    helix: -1.45 (0.27), residues: 234
+    sheet:  None (None), residues: 0
+    loop : -1.68 (0.75), residues: 50
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.003   0.000   ARG A  79 
+   TYR   0.062   0.009   TYR A  83 
+   PHE   0.073   0.007   PHE B 246 
+   TRP   0.033   0.009   TRP A  89 
+   HIS   0.009   0.002   HIS B 228 
+  
+
+
+  Max deviation from planes (no H):
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.002   0.000   ARG A  79 
+   TYR   0.031   0.006   TYR A 101 
+   PHE   0.020   0.003   PHE A 112 
+   TRP   0.013   0.004   TRP A 148 
+   HIS   0.009   0.002   HIS B 228 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01170 /  0.61 ( 4766)
+    covalent geometry    : angle       2.03711 /  0.78 ( 8621)
+    SS BOND              : bond        0.00224 /  0.12 (    2)
+    SS BOND              : angle       0.55561 /  0.26 (    4)
+
+                     ----------Asn/Gln/His flips----------                     
+
+  No backwards Asn/Gln/His sidechains found.
+
+=================================== Summary ===================================
+
+  Ramachandran outliers =   0.00 %
+                favored =  98.59 %
+  Rotamer outliers      =   2.65 %
+  C-beta deviations     =     0
+  Clashscore            =   0.64
+  RMS(bonds)            =   0.0117
+  RMS(angles)           =   2.04
+  MolProbity score      =   1.03

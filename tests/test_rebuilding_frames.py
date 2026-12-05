@@ -1,7 +1,4 @@
-"""Geometry checks for the anchored library-coordinate transformation.
-
-Run with `tools/phenix-2.3-6249/bin/phenix.python -m unittest discover -s tests -p 'test_rebuilding_frames.py'`.
-"""
+"""Geometry checks for the anchored library-coordinate transformation."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -10,17 +7,10 @@ import unittest
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts" / "archive"))
-try:
-    from rebuild_coupled_pair import rotate
-    from rebuild_sidechains import anchor_basis
-
-    HAS_PHENIX = True
-except ImportError:
-    HAS_PHENIX = False
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from bignay_cadd.structure_qc import anchor_basis, rotate_points as rotate
 
 
-@unittest.skipUnless(HAS_PHENIX, "Phenix iotbx environment required for sidechain frame geometry tests.")
 class AnchoredGeometryTests(unittest.TestCase):
     """Verify rigid-body anchor basis and torsion-rotation geometry helpers."""
 

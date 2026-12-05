@@ -1,0 +1,27 @@
+RBT_PARAMETER_FILE_V1.00
+TITLE Human CysLT1R (6RZ4, Q9Y271) refined dry receptor pH 7.4
+
+RECEPTOR_FILE inputs/prepared/receptor_6rz4/receptor_6rz4_dry.mol2
+RECEPTOR_FLEX 3.0
+
+##################################################################
+# CAVITY DEFINITION: REFERENCE LIGAND METHOD (KNT-crystal.sdf)
+##################################################################
+SECTION MAPPER
+    SITE_MAPPER RbtLigandSiteMapper
+    REF_MOL inputs/reference/6rz4/knt_crystal.sdf
+    RADIUS 6.0
+    SMALL_SPHERE 1.0
+    MIN_VOLUME 100
+    MAX_CAVITIES 1
+    VOL_INCR 0.0
+    GRIDSTEP 0.5
+END_SECTION
+
+#################################
+# CAVITY RESTRAINT PENALTY
+#################################
+SECTION CAVITY
+    SCORING_FUNCTION RbtCavityGridSF
+    WEIGHT 1.0
+END_SECTION

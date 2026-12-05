@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T07:49:35.926633+09:00",
+  "job_name": "HPO_neutral_seed_404",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 22.937,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "577e30da14aa08411916e2649a41f8ea477a865c",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-protonated-dry.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/library-87-001/HPO_neutral.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 404,
+    "exhaustiveness": 32,
+    "num_modes": 20,
+    "energy_range": 3.0,
+    "cpu": 2,
+    "scoring": "vina",
+    "min_rmsd": null
+  },
+  "inputs_sha256": {
+    "receptor": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+    "ligand": "f1b363c20a739d2b4744b96905483c5adba2e46c09b396f8c9301663ccae72c0",
+    "config": "c1451b9683085e6a5b22429858a5a17760aa4cce3ab6b7e606ba04e6723ca0a4"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/poses.pdbqt",
+    "pdbqt_sha256": "e6aca94e873d10c0ec691ef641f8bd26462c81ae231c4a5c1b01ec10411adc50",
+    "sdf": "outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/poses.sdf",
+    "sdf_sha256": "d5b6b02091c164c07ffb3eae518044225a6e154a1f1bbc43dabf4197f8335017",
+    "stdout_log": "outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/stdout.log",
+    "stderr_log": "outputs/docking/screening-87-dry-001/HPO_neutral/seed-404/stderr.log",
+    "pose_count": 20,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 3e-06
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -5.103,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -5.062,
+      "rmsd_lb_vs_best_pose_angstrom": 0.998,
+      "rmsd_ub_vs_best_pose_angstrom": 1.456
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -5.041,
+      "rmsd_lb_vs_best_pose_angstrom": 1.144,
+      "rmsd_ub_vs_best_pose_angstrom": 4.314
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -4.94,
+      "rmsd_lb_vs_best_pose_angstrom": 2.03,
+      "rmsd_ub_vs_best_pose_angstrom": 4.199
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -4.777,
+      "rmsd_lb_vs_best_pose_angstrom": 3.27,
+      "rmsd_ub_vs_best_pose_angstrom": 5.347
+    },
+    {
+      "mode": 6,
+      "affinity_kcal_mol": -4.768,
+      "rmsd_lb_vs_best_pose_angstrom": 6.021,
+      "rmsd_ub_vs_best_pose_angstrom": 7.653
+    },
+    {
+      "mode": 7,
+      "affinity_kcal_mol": -4.705,
+      "rmsd_lb_vs_best_pose_angstrom": 4.763,
+      "rmsd_ub_vs_best_pose_angstrom": 6.722
+    },
+    {
+      "mode": 8,
+      "affinity_kcal_mol": -4.642,
+      "rmsd_lb_vs_best_pose_angstrom": 4.722,
+      "rmsd_ub_vs_best_pose_angstrom": 6.863
+    },
+    {
+      "mode": 9,
+      "affinity_kcal_mol": -4.366,
+      "rmsd_lb_vs_best_pose_angstrom": 2.176,
+      "rmsd_ub_vs_best_pose_angstrom": 3.325
+    },
+    {
+      "mode": 10,
+      "affinity_kcal_mol": -4.355,
+      "rmsd_lb_vs_best_pose_angstrom": 1.867,
+      "rmsd_ub_vs_best_pose_angstrom": 1.989
+    },
+    {
+      "mode": 11,
+      "affinity_kcal_mol": -4.32,
+      "rmsd_lb_vs_best_pose_angstrom": 13.277,
+      "rmsd_ub_vs_best_pose_angstrom": 14.078
+    },
+    {
+      "mode": 12,
+      "affinity_kcal_mol": -4.3,
+      "rmsd_lb_vs_best_pose_angstrom": 6.495,
+      "rmsd_ub_vs_best_pose_angstrom": 8.696
+    },
+    {
+      "mode": 13,
+      "affinity_kcal_mol": -4.283,
+      "rmsd_lb_vs_best_pose_angstrom": 2.762,
+      "rmsd_ub_vs_best_pose_angstrom": 3.959
+    },
+    {
+      "mode": 14,
+      "affinity_kcal_mol": -4.268,
+      "rmsd_lb_vs_best_pose_angstrom": 1.851,
+      "rmsd_ub_vs_best_pose_angstrom": 4.301
+    },
+    {
+      "mode": 15,
+      "affinity_kcal_mol": -4.223,
+      "rmsd_lb_vs_best_pose_angstrom": 1.642,
+      "rmsd_ub_vs_best_pose_angstrom": 2.238
+    },
+    {
+      "mode": 16,
+      "affinity_kcal_mol": -4.218,
+      "rmsd_lb_vs_best_pose_angstrom": 13.054,
+      "rmsd_ub_vs_best_pose_angstrom": 13.69
+    },
+    {
+      "mode": 17,
+      "affinity_kcal_mol": -4.198,
+      "rmsd_lb_vs_best_pose_angstrom": 11.804,
+      "rmsd_ub_vs_best_pose_angstrom": 14.249
+    },
+    {
+      "mode": 18,
+      "affinity_kcal_mol": -4.19,
+      "rmsd_lb_vs_best_pose_angstrom": 12.999,
+      "rmsd_ub_vs_best_pose_angstrom": 13.609
+    },
+    {
+      "mode": 19,
+      "affinity_kcal_mol": -4.137,
+      "rmsd_lb_vs_best_pose_angstrom": 8.174,
+      "rmsd_ub_vs_best_pose_angstrom": 9.954
+    },
+    {
+      "mode": 20,
+      "affinity_kcal_mol": -4.128,
+      "rmsd_lb_vs_best_pose_angstrom": 10.978,
+      "rmsd_ub_vs_best_pose_angstrom": 13.318
+    }
+  ]
+}

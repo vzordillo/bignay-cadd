@@ -1,0 +1,260 @@
+***********************************************
+The RxDock molecular docking program is licensed under GNU LGPL version 3.
+RxDock is maintained by Vedran Miletić, Patrik Nikolić, and Luka Vretenar.
+Visit https://www.rxdock.org/ for more information.
+Executable:	rbcavity/0.1.0
+Library:	librxdock.so/0.1.0
+RBT_ROOT:	/Users/zielle/Desktop/md_bignay/tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1
+RBT_HOME:	/Users/zielle
+Current dir:	/Users/zielle/Desktop/md_bignay
+Date:		Fri Dec  4 15:02:21 2026
+***********************************************
+Command line arguments:
+-r inputs/prepared/6rz4/rxdock-6rz4-dry.prm
+-W
+-s
+
+MAPPER
+CLASS	RbtLigandSiteMapper
+ENABLED	TRUE
+GRIDSTEP	0.5
+MAX_CAVITIES	1
+MIN_VOLUME	100
+NAME	MAPPER
+RADIUS	6.0
+REF_MOL	inputs/reference/6rz4/KNT-crystal.sdf
+SMALL_SPHERE	1.0
+TRACE	0
+VOL_INCR	0.0
+
+**WARNING** RBT_MODEL_ERROR at ../src/lib/RbtMdlFileSource.cxx, line 441
+N1 makes too few bonds
+**WARNING** RBT_MODEL_ERROR at ../src/lib/RbtMdlFileSource.cxx, line 441
+N25 makes too few bonds
+
+DOCKING SITE
+Total volume 1490.75 A^3
+Cavity #1	Size=11926 points; Vol=1490.75 A^3; Min=(34,16.5,44); Max=(48,41.5,69); Center=(40.7531,27.9931,56.8805); Extent=(14,25,25)
+
+Cav = 11926; total = 11926
+
+SOLVENT EXPOSED CAVITY ATOMS
+1) Consider atoms within 4A of docking site
+2) Determine #neighbours within 4A of each atom
+3) If #neighbours < 15 => exposed
+4) Calculate SITE* descriptors over exposed cavity atoms only
+
+ATOM NAME	#NEIGHBOURS
+A:ARG_22:CB	14
+A:ARG_22:CD	12
+A:ARG_22:NE	11
+A:ARG_22:HE	11
+A:ARG_22:CZ	12
+A:ARG_22:NH1	11
+A:ARG_22:HH11	11
+A:ARG_22:HH12	12
+A:ARG_22:NH2	11
+A:ARG_22:HH21	9
+A:ARG_22:HH22	12
+A:TYR_26:CG	12
+A:TYR_26:CE1	14
+A:TYR_26:CE2	13
+A:TYR_26:CZ	10
+A:TYR_26:OH	13
+A:TYR_26:HH	11
+A:TYR_30:CG	11
+A:TYR_30:CD1	11
+A:TYR_30:CD2	12
+A:TYR_30:CE1	10
+A:TYR_30:CE2	12
+A:TYR_30:CZ	10
+A:TYR_30:OH	12
+A:LEU_76:CD2	7
+A:ARG_79:CB	14
+A:ARG_79:CD	13
+A:ARG_79:NE	12
+A:ARG_79:HE	11
+A:ARG_79:CZ	14
+A:TYR_83:CD2	14
+A:TYR_83:CE1	13
+A:TYR_83:CE2	11
+A:TYR_83:CZ	11
+A:TYR_83:OH	9
+A:TYR_83:HH	10
+A:CYS_96:SG	10
+A:THR_100:CB	12
+A:THR_100:OG1	13
+A:THR_100:CG2	11
+A:LEU_103:CG	7
+A:LEU_103:CD1	6
+A:LEU_103:CD2	6
+A:TYR_104:CB	14
+A:TYR_104:CG	11
+A:TYR_104:CD1	12
+A:TYR_104:CD2	13
+A:TYR_104:CE1	10
+A:TYR_104:CZ	8
+A:TYR_104:OH	8
+A:TYR_104:HH	9
+A:VAL_105:CB	12
+A:VAL_105:CG1	10
+A:VAL_105:CG2	12
+A:LEU_107:CB	13
+A:LEU_107:CG	9
+A:LEU_107:CD1	6
+A:LEU_107:CD2	10
+A:TYR_108:CB	14
+A:TYR_108:CG	11
+A:TYR_108:CD1	12
+A:TYR_108:CD2	11
+A:TYR_108:CE1	14
+A:TYR_108:CE2	10
+A:TYR_108:CZ	13
+A:CYS_109:HG	12
+A:ILE_111:CB	13
+A:ILE_111:CG1	14
+A:ILE_111:CG2	13
+A:ILE_111:CD1	10
+A:PHE_112:CG	11
+A:PHE_112:CD1	9
+A:PHE_112:CD2	10
+A:PHE_112:CE1	9
+A:PHE_112:CE2	9
+A:PHE_112:CZ	7
+A:PHE_150:CG	13
+A:PHE_150:CD1	9
+A:PHE_150:CD2	12
+A:PHE_150:CE1	7
+A:PHE_150:CE2	8
+A:PHE_150:CZ	6
+A:VAL_151:CB	12
+A:VAL_151:CG1	14
+A:VAL_151:CG2	10
+A:THR_154:O	13
+A:THR_154:CB	12
+A:THR_154:CG2	10
+A:SER_155:CA	14
+A:SER_155:CB	14
+A:SER_155:OG	11
+A:SER_155:HG	13
+A:SER_156:HG	12
+A:PRO_157:CB	10
+A:PRO_157:CG	8
+A:PHE_158:CB	14
+A:PHE_158:CG	12
+A:PHE_158:CD1	9
+A:PHE_158:CD2	12
+A:PHE_158:CE1	9
+A:PHE_158:CE2	8
+A:PHE_158:CZ	7
+A:GLN_164:CD	10
+A:GLN_164:NE2	9
+A:GLN_164:HE21	7
+A:PHE_174:CA	14
+A:PHE_174:C	14
+A:PHE_174:O	10
+A:PHE_174:CD2	13
+A:PHE_174:CE2	10
+A:PHE_174:CZ	10
+A:GLU_175:O	13
+A:GLU_175:CB	13
+A:GLU_175:CG	10
+A:GLU_175:CD	8
+A:GLU_175:OE1	8
+A:GLU_175:OE2	9
+A:PRO_176:N	12
+A:PRO_176:CA	12
+A:PRO_176:CB	10
+A:PRO_176:CG	10
+A:PRO_176:CD	13
+A:PRO_177:N	14
+A:PRO_177:CA	12
+A:PRO_177:CG	7
+A:PRO_177:CD	10
+A:LYS_183:CG	14
+A:LYS_183:CD	12
+A:LYS_183:CE	12
+A:LYS_183:HZ3	13
+A:VAL_186:CB	11
+A:VAL_186:CG1	8
+A:VAL_186:CG2	13
+A:LEU_187:CB	13
+A:LEU_187:CD1	8
+A:VAL_188:CG1	7
+A:LEU_189:CB	13
+A:LEU_189:CG	8
+A:LEU_189:CD1	8
+A:LEU_189:CD2	5
+A:HIS_190:CD2	13
+A:HIS_190:CE1	14
+A:VAL_192:CB	11
+A:VAL_192:CG1	8
+A:VAL_192:CG2	7
+A:VAL_196:CB	11
+A:VAL_196:CG1	7
+A:VAL_196:CG2	7
+A:GLY_197:C	14
+A:GLY_197:O	12
+A:PRO_201:CB	14
+A:PRO_201:CG	11
+B:TYR_249:CG	13
+B:TYR_249:CD1	12
+B:TYR_249:CE1	10
+B:TYR_249:CZ	11
+B:TYR_249:OH	12
+B:TYR_249:HH	10
+B:HIS_250:CD2	13
+B:HIS_250:CE1	13
+B:GLN_252:CG	13
+B:ARG_253:CB	13
+B:ARG_253:CG	11
+B:ARG_253:CD	14
+B:ARG_253:NE	13
+B:HIS_256:CG	13
+B:HIS_256:ND1	14
+B:HIS_256:CD2	11
+B:HIS_256:CE1	13
+B:HIS_256:NE2	9
+B:HIS_256:HE2	10
+B:LEU_257:CB	13
+B:LEU_257:CG	8
+B:LEU_257:CD1	10
+B:LEU_257:CD2	6
+B:LEU_260:CG	9
+B:LEU_260:CD1	8
+B:LEU_260:CD2	5
+B:HIS_261:CE1	14
+B:MET_273:CB	14
+B:GLN_274:CG	13
+B:GLN_274:CD	11
+B:GLN_274:OE1	12
+B:GLN_274:NE2	11
+B:GLN_274:HE21	11
+B:GLN_274:HE22	9
+B:VAL_277:CG1	13
+B:VAL_277:CG2	7
+B:VAL_278:CB	13
+B:VAL_278:CG2	10
+B:LEU_281:CB	13
+B:LEU_281:CG	7
+B:LEU_281:CD1	5
+B:LEU_281:CD2	9
+B:ALA_285:CB	12
+
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_VOL,1490.75
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NATOMS,195
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NLIPOC,146
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NAROMATOMS,58
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NHBD,18
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NMETAL,0
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NGUAN,2
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NHBA,15
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_LIPOC,74.8718
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_AROMATOMS,29.7436
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_HBD,9.23077
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_METAL,0
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_GUAN,1.02564
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_PERC_HBA,7.69231
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_POS_CHG,1.669
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_NEG_CHG,0
+inputs/prepared/6rz4/rxdock-6rz4-dry,SITE_TOT_CHG,1.669
