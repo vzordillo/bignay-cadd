@@ -1,0 +1,44 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : ad4
+Ligand: inputs/prepared/ligands/library-87-001/DEC_deprot.pdbqt
+Exhaustiveness: 8
+CPU: 2
+Verbosity: 1
+
+Reading AD4.2 maps ... done.
+Performing docking (random seed: 101) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -5.864          0          0
+   2       -5.692       1.83      2.771
+   3       -5.502      4.372      8.098
+   4       -5.374      11.73      12.71
+   5       -5.284      1.925       2.89
+   6       -5.105      4.176      5.208
+   7       -5.085      3.801      6.213
+   8        -5.06      4.694      7.294
+   9           -5      12.66      13.49
+  10       -4.794      13.49      14.25

@@ -1,0 +1,57 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: inputs/prepared/6rz4/refined-protonated-dry.pdbqt
+Ligand: inputs/prepared/ligands/library-87-001/EPI_neutral.pdbqt
+Grid center: X 40.092 Y 28.287 Z 57.099
+Grid size  : X 30 Y 30 Z 30
+Grid space : 0.375
+Exhaustiveness: 32
+CPU: 2
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 101) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -9.082          0          0
+   2       -8.795      1.205      6.759
+   3        -8.44      1.703      6.881
+   4       -7.978      2.593      4.292
+   5       -7.563      1.412      1.625
+   6       -7.511      1.689      6.536
+   7       -7.314      2.508      4.305
+   8       -7.266      3.994      6.201
+   9       -7.218      1.823      3.152
+  10       -7.017      3.461      5.243
+  11       -6.876      4.774      6.787
+  12       -6.858      2.068      6.846
+  13       -6.804      1.646      6.715
+  14       -6.722      3.586      5.574
+  15       -6.689      4.326      5.532
+  16       -6.598       2.04      3.194
+  17       -6.443      1.541      2.053
+  18       -6.159      15.36      17.04
+  19       -6.152      15.14       16.2

@@ -1,0 +1,44 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : ad4
+Ligand: inputs/prepared/ligands/enrichment-6rz4-v2-001/matched_decoy__CID_71457142.pdbqt
+Exhaustiveness: 8
+CPU: 2
+Verbosity: 1
+
+Reading AD4.2 maps ... done.
+Performing docking (random seed: 101) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -11.4          0          0
+   2       -11.28      5.453      12.04
+   3       -11.24      6.207      12.39
+   4        -11.2      5.602      11.68
+   5        -11.2        9.8      12.42
+   6       -11.06      5.975      10.93
+   7       -11.05      5.294      12.06
+   8       -9.523      2.248      3.965
+   9       -9.337      6.621      9.113
+  10       -7.062      4.983      7.479

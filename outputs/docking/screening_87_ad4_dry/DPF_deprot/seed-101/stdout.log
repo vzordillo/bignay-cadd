@@ -1,0 +1,44 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : ad4
+Ligand: inputs/prepared/ligands/library-87-001/DPF_deprot.pdbqt
+Exhaustiveness: 8
+CPU: 2
+Verbosity: 1
+
+Reading AD4.2 maps ... done.
+Performing docking (random seed: 101) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1        -9.83          0          0
+   2       -9.523      4.381      10.22
+   3        -9.39      10.65      12.66
+   4       -8.918      6.808      9.887
+   5       -8.062      1.912       8.22
+   6        -8.05      2.384      9.052
+   7       -7.978      1.995      8.852
+   8       -7.773      6.856      10.08
+   9       -6.863       5.15      8.284
+  10       -5.013      8.717      11.18

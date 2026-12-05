@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T03:06:46.936646+09:00",
+  "job_name": "waters_pra_deprot_seed_101",
+  "status": "completed",
+  "error": null,
+  "command": [
+    "tools/vina/1.2.7/vina",
+    "--config",
+    "outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/config.txt"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay",
+  "elapsed_seconds": 67.36,
+  "returncode": 0,
+  "vina_version": "AutoDock Vina v1.2.7",
+  "vina_executable_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+  "meeko_version": "0.8.0",
+  "os_platform": "macOS-15.8.3-arm64-arm-64bit",
+  "architecture": "arm64",
+  "git_head": "7ad0dce39d923c7aaf91836f73b868bb47e87622",
+  "git_dirty": true,
+  "config": {
+    "executable": "/Users/zielle/Desktop/md_bignay/tools/vina/1.2.7/vina",
+    "receptor": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-protonated-waters.pdbqt",
+    "ligand": "/Users/zielle/Desktop/md_bignay/inputs/prepared/ligands/pilot-001/PRA_deprot.pdbqt",
+    "out": "/Users/zielle/Desktop/md_bignay/outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/poses.pdbqt",
+    "center_x": 40.092,
+    "center_y": 28.287,
+    "center_z": 57.099,
+    "size_x": 30.0,
+    "size_y": 30.0,
+    "size_z": 30.0,
+    "seed": 101,
+    "exhaustiveness": 32,
+    "num_modes": 20,
+    "energy_range": 3.0,
+    "cpu": 4,
+    "scoring": "vina",
+    "min_rmsd": null
+  },
+  "inputs_sha256": {
+    "receptor": "46ed4b6d2267a297c1de33ba73d997f3e45bc674579405eea5c281a9e34ea55f",
+    "ligand": "73066fadbc8ab62c1baf2d5e928406eac45fc1edbc251b17ed450799e6993a66",
+    "config": "0cfe9c984c0a14cd1f75ac639e1a503c059d48a498d0350b3eafd7e5e597d3d9"
+  },
+  "outputs": {
+    "pdbqt": "outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/poses.pdbqt",
+    "pdbqt_sha256": "ff38bbb6213eb3664fc4439edb24d7deceea77e62ba6f9e18219f487eda25ddf",
+    "sdf": "outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/poses.sdf",
+    "sdf_sha256": "662410e38edf0333b8e2b8afb19d22023a44fcf9d73f15d8b85c401d46d5e24a",
+    "stdout_log": "outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/stdout.log",
+    "stderr_log": "outputs/docking/redocking-6rz4-001/waters_pra_deprot/seed-101/stderr.log",
+    "pose_count": 5,
+    "max_sdf_heavy_coord_drift_vs_pdbqt_angstrom": 3e-06
+  },
+  "scores": [
+    {
+      "mode": 1,
+      "affinity_kcal_mol": -13.213,
+      "rmsd_lb_vs_best_pose_angstrom": 0.0,
+      "rmsd_ub_vs_best_pose_angstrom": 0.0
+    },
+    {
+      "mode": 2,
+      "affinity_kcal_mol": -12.512,
+      "rmsd_lb_vs_best_pose_angstrom": 0.806,
+      "rmsd_ub_vs_best_pose_angstrom": 1.551
+    },
+    {
+      "mode": 3,
+      "affinity_kcal_mol": -11.926,
+      "rmsd_lb_vs_best_pose_angstrom": 1.425,
+      "rmsd_ub_vs_best_pose_angstrom": 2.022
+    },
+    {
+      "mode": 4,
+      "affinity_kcal_mol": -11.523,
+      "rmsd_lb_vs_best_pose_angstrom": 2.245,
+      "rmsd_ub_vs_best_pose_angstrom": 4.151
+    },
+    {
+      "mode": 5,
+      "affinity_kcal_mol": -10.266,
+      "rmsd_lb_vs_best_pose_angstrom": 6.306,
+      "rmsd_ub_vs_best_pose_angstrom": 8.399
+    }
+  ]
+}

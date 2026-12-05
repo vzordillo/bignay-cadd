@@ -1,0 +1,3054 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:10:07.137359+09:00",
+  "propka_version": "3.5.1",
+  "inputs": {
+    "receptor_pdb": "inputs/prepared/6rz4/refined-heavy-atoms-v2-qc.pdb",
+    "receptor_pdb_sha256": "5a4de6faa41b2f0e21bcaeced8e739ae0e88c62eaadadb894c47d7d2ac2f54e6",
+    "raw_cif": "inputs/raw/6rz4/6RZ4.cif",
+    "raw_cif_sha256": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+    "reference_sdf": "inputs/reference/6rz4/KNT-crystal.sdf",
+    "reference_sdf_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc"
+  },
+  "predictions": {
+    "apo": [
+      {
+        "group": "ASP",
+        "resseq": "16",
+        "chain": "A",
+        "pka": 3.93,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "19",
+        "chain": "A",
+        "pka": 4.51,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "20",
+        "chain": "A",
+        "pka": 4.06,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "69",
+        "chain": "A",
+        "pka": 7.06,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "93",
+        "chain": "A",
+        "pka": 3.78,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "166",
+        "chain": "A",
+        "pka": 3.39,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "179",
+        "chain": "A",
+        "pka": 1.37,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "268",
+        "chain": "B",
+        "pka": 3.33,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "291",
+        "chain": "B",
+        "pka": 11.44,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "167",
+        "chain": "A",
+        "pka": 4.47,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "175",
+        "chain": "A",
+        "pka": 5.23,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "263",
+        "chain": "B",
+        "pka": 4.57,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "15",
+        "chain": "A",
+        "pka": 7.1,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "53",
+        "chain": "A",
+        "pka": 6.38,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "85",
+        "chain": "A",
+        "pka": 6.23,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "185",
+        "chain": "A",
+        "pka": 7.01,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "190",
+        "chain": "A",
+        "pka": 4.12,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "228",
+        "chain": "B",
+        "pka": 6.03,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "250",
+        "chain": "B",
+        "pka": 2.25,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "256",
+        "chain": "B",
+        "pka": 4.61,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "258",
+        "chain": "B",
+        "pka": 6.28,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "261",
+        "chain": "B",
+        "pka": 6.38,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "14",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "72",
+        "chain": "A",
+        "pka": 12.09,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "74",
+        "chain": "A",
+        "pka": 9.57,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "96",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "109",
+        "chain": "A",
+        "pka": 12.65,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "122",
+        "chain": "A",
+        "pka": 10.06,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "144",
+        "chain": "A",
+        "pka": 11.59,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "173",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "208",
+        "chain": "A",
+        "pka": 11.46,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "267",
+        "chain": "B",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "288",
+        "chain": "B",
+        "pka": 18.59,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "289",
+        "chain": "B",
+        "pka": 7.47,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "26",
+        "chain": "A",
+        "pka": 14.38,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "30",
+        "chain": "A",
+        "pka": 11.89,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "46",
+        "chain": "A",
+        "pka": 10.11,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "52",
+        "chain": "A",
+        "pka": 9.84,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "61",
+        "chain": "A",
+        "pka": 13.41,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "82",
+        "chain": "A",
+        "pka": 12.72,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "83",
+        "chain": "A",
+        "pka": 15.83,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "101",
+        "chain": "A",
+        "pka": 11.25,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "104",
+        "chain": "A",
+        "pka": 12.81,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "108",
+        "chain": "A",
+        "pka": 12.01,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "191",
+        "chain": "A",
+        "pka": 10.28,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "209",
+        "chain": "A",
+        "pka": 13.01,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "249",
+        "chain": "B",
+        "pka": 10.23,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "295",
+        "chain": "B",
+        "pka": 10.43,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "50",
+        "chain": "A",
+        "pka": 10.4,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "54",
+        "chain": "A",
+        "pka": 10.43,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "55",
+        "chain": "A",
+        "pka": 10.04,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "86",
+        "chain": "A",
+        "pka": 10.53,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "138",
+        "chain": "A",
+        "pka": 10.34,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "139",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "162",
+        "chain": "A",
+        "pka": 11.31,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "165",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "168",
+        "chain": "A",
+        "pka": 10.62,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "172",
+        "chain": "A",
+        "pka": 10.23,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "183",
+        "chain": "A",
+        "pka": 9.43,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "218",
+        "chain": "A",
+        "pka": 10.36,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "219",
+        "chain": "A",
+        "pka": 10.08,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "222",
+        "chain": "A",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "229",
+        "chain": "B",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "230",
+        "chain": "B",
+        "pka": 10.05,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "265",
+        "chain": "B",
+        "pka": 10.25,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "275",
+        "chain": "B",
+        "pka": 10.2,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "22",
+        "chain": "A",
+        "pka": 13.66,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "79",
+        "chain": "A",
+        "pka": 13.09,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "97",
+        "chain": "A",
+        "pka": 12.31,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "121",
+        "chain": "A",
+        "pka": 10.98,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "141",
+        "chain": "A",
+        "pka": 12.2,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "253",
+        "chain": "B",
+        "pka": 15.19,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "272",
+        "chain": "B",
+        "pka": 12.45,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "N+",
+        "resseq": "11",
+        "chain": "A",
+        "pka": 7.94,
+        "model_pka": 8.0,
+        "buried_percent": null,
+        "note": ""
+      }
+    ],
+    "waters_na": [
+      {
+        "group": "ASP",
+        "resseq": "16",
+        "chain": "A",
+        "pka": 3.93,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "19",
+        "chain": "A",
+        "pka": 4.51,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "20",
+        "chain": "A",
+        "pka": 4.06,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "69",
+        "chain": "A",
+        "pka": 9.68,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "93",
+        "chain": "A",
+        "pka": 3.78,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "166",
+        "chain": "A",
+        "pka": 3.39,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "179",
+        "chain": "A",
+        "pka": 1.37,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "268",
+        "chain": "B",
+        "pka": 3.33,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "291",
+        "chain": "B",
+        "pka": 5.22,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "167",
+        "chain": "A",
+        "pka": 4.47,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "175",
+        "chain": "A",
+        "pka": 5.23,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "263",
+        "chain": "B",
+        "pka": 4.57,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "15",
+        "chain": "A",
+        "pka": 7.1,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "53",
+        "chain": "A",
+        "pka": 6.38,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "85",
+        "chain": "A",
+        "pka": 6.23,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "185",
+        "chain": "A",
+        "pka": 7.01,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "190",
+        "chain": "A",
+        "pka": 4.12,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "228",
+        "chain": "B",
+        "pka": 6.03,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "250",
+        "chain": "B",
+        "pka": 2.23,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "256",
+        "chain": "B",
+        "pka": 4.61,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "258",
+        "chain": "B",
+        "pka": 6.28,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "261",
+        "chain": "B",
+        "pka": 6.38,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "14",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "72",
+        "chain": "A",
+        "pka": 11.77,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "74",
+        "chain": "A",
+        "pka": 9.57,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "96",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "109",
+        "chain": "A",
+        "pka": 12.52,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "122",
+        "chain": "A",
+        "pka": 10.06,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "144",
+        "chain": "A",
+        "pka": 11.6,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "173",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "208",
+        "chain": "A",
+        "pka": 11.46,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "267",
+        "chain": "B",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "288",
+        "chain": "B",
+        "pka": 17.91,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "289",
+        "chain": "B",
+        "pka": 7.16,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "26",
+        "chain": "A",
+        "pka": 14.38,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "30",
+        "chain": "A",
+        "pka": 11.89,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "46",
+        "chain": "A",
+        "pka": 10.11,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "52",
+        "chain": "A",
+        "pka": 9.84,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "61",
+        "chain": "A",
+        "pka": 13.42,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "82",
+        "chain": "A",
+        "pka": 12.72,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "83",
+        "chain": "A",
+        "pka": 15.83,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "101",
+        "chain": "A",
+        "pka": 11.25,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "104",
+        "chain": "A",
+        "pka": 12.81,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "108",
+        "chain": "A",
+        "pka": 12.01,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "191",
+        "chain": "A",
+        "pka": 10.28,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "209",
+        "chain": "A",
+        "pka": 13.02,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "249",
+        "chain": "B",
+        "pka": 10.23,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "295",
+        "chain": "B",
+        "pka": 10.43,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "50",
+        "chain": "A",
+        "pka": 10.4,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "54",
+        "chain": "A",
+        "pka": 10.43,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "55",
+        "chain": "A",
+        "pka": 10.04,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "86",
+        "chain": "A",
+        "pka": 10.53,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "138",
+        "chain": "A",
+        "pka": 10.34,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "139",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "162",
+        "chain": "A",
+        "pka": 11.31,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "165",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "168",
+        "chain": "A",
+        "pka": 10.62,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "172",
+        "chain": "A",
+        "pka": 10.23,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "183",
+        "chain": "A",
+        "pka": 9.43,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "218",
+        "chain": "A",
+        "pka": 10.36,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "219",
+        "chain": "A",
+        "pka": 10.08,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "222",
+        "chain": "A",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "229",
+        "chain": "B",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "230",
+        "chain": "B",
+        "pka": 10.05,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "265",
+        "chain": "B",
+        "pka": 10.25,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "275",
+        "chain": "B",
+        "pka": 10.2,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "22",
+        "chain": "A",
+        "pka": 13.66,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "79",
+        "chain": "A",
+        "pka": 13.09,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "97",
+        "chain": "A",
+        "pka": 12.31,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "121",
+        "chain": "A",
+        "pka": 10.98,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "141",
+        "chain": "A",
+        "pka": 12.2,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "253",
+        "chain": "B",
+        "pka": 15.19,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "272",
+        "chain": "B",
+        "pka": 12.45,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "N+",
+        "resseq": "11",
+        "chain": "A",
+        "pka": 7.94,
+        "model_pka": 8.0,
+        "buried_percent": null,
+        "note": ""
+      }
+    ],
+    "holo": [
+      {
+        "group": "ASP",
+        "resseq": "16",
+        "chain": "A",
+        "pka": 3.93,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "19",
+        "chain": "A",
+        "pka": 4.52,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "20",
+        "chain": "A",
+        "pka": 4.06,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "69",
+        "chain": "A",
+        "pka": 9.69,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "93",
+        "chain": "A",
+        "pka": 3.78,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "166",
+        "chain": "A",
+        "pka": 3.39,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "179",
+        "chain": "A",
+        "pka": 1.37,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "268",
+        "chain": "B",
+        "pka": 3.33,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ASP",
+        "resseq": "291",
+        "chain": "B",
+        "pka": 5.23,
+        "model_pka": 3.8,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "167",
+        "chain": "A",
+        "pka": 4.46,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "175",
+        "chain": "A",
+        "pka": 5.23,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "GLU",
+        "resseq": "263",
+        "chain": "B",
+        "pka": 4.57,
+        "model_pka": 4.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "15",
+        "chain": "A",
+        "pka": 7.08,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "53",
+        "chain": "A",
+        "pka": 6.38,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "85",
+        "chain": "A",
+        "pka": 6.23,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "185",
+        "chain": "A",
+        "pka": 7.0,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "190",
+        "chain": "A",
+        "pka": 3.45,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "228",
+        "chain": "B",
+        "pka": 6.03,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "250",
+        "chain": "B",
+        "pka": 1.85,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "256",
+        "chain": "B",
+        "pka": 3.93,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "258",
+        "chain": "B",
+        "pka": 6.32,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "HIS",
+        "resseq": "261",
+        "chain": "B",
+        "pka": 6.21,
+        "model_pka": 6.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "14",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "72",
+        "chain": "A",
+        "pka": 11.8,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "74",
+        "chain": "A",
+        "pka": 9.57,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "96",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "109",
+        "chain": "A",
+        "pka": 12.71,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "122",
+        "chain": "A",
+        "pka": 10.06,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "144",
+        "chain": "A",
+        "pka": 11.6,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "173",
+        "chain": "A",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "208",
+        "chain": "A",
+        "pka": 11.46,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "267",
+        "chain": "B",
+        "pka": 99.99,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "288",
+        "chain": "B",
+        "pka": 17.94,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "CYS",
+        "resseq": "289",
+        "chain": "B",
+        "pka": 7.16,
+        "model_pka": 9.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "26",
+        "chain": "A",
+        "pka": 14.46,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "30",
+        "chain": "A",
+        "pka": 11.99,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "46",
+        "chain": "A",
+        "pka": 10.11,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "52",
+        "chain": "A",
+        "pka": 9.84,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "61",
+        "chain": "A",
+        "pka": 13.43,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "82",
+        "chain": "A",
+        "pka": 13.01,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "83",
+        "chain": "A",
+        "pka": 16.07,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "101",
+        "chain": "A",
+        "pka": 11.41,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "104",
+        "chain": "A",
+        "pka": 14.56,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "108",
+        "chain": "A",
+        "pka": 11.01,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "191",
+        "chain": "A",
+        "pka": 10.29,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "209",
+        "chain": "A",
+        "pka": 13.02,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "249",
+        "chain": "B",
+        "pka": 12.69,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "TYR",
+        "resseq": "295",
+        "chain": "B",
+        "pka": 10.43,
+        "model_pka": 10.0,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "50",
+        "chain": "A",
+        "pka": 10.4,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "54",
+        "chain": "A",
+        "pka": 10.43,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "55",
+        "chain": "A",
+        "pka": 10.04,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "86",
+        "chain": "A",
+        "pka": 10.53,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "138",
+        "chain": "A",
+        "pka": 10.34,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "139",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "162",
+        "chain": "A",
+        "pka": 11.31,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "165",
+        "chain": "A",
+        "pka": 10.37,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "168",
+        "chain": "A",
+        "pka": 10.62,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "172",
+        "chain": "A",
+        "pka": 10.21,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "183",
+        "chain": "A",
+        "pka": 9.21,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "218",
+        "chain": "A",
+        "pka": 10.36,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "219",
+        "chain": "A",
+        "pka": 10.08,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "222",
+        "chain": "A",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "229",
+        "chain": "B",
+        "pka": 10.41,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "230",
+        "chain": "B",
+        "pka": 10.05,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "265",
+        "chain": "B",
+        "pka": 10.21,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "LYS",
+        "resseq": "275",
+        "chain": "B",
+        "pka": 10.2,
+        "model_pka": 10.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "22",
+        "chain": "A",
+        "pka": 14.04,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "79",
+        "chain": "A",
+        "pka": 12.93,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "97",
+        "chain": "A",
+        "pka": 12.3,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "121",
+        "chain": "A",
+        "pka": 10.98,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "141",
+        "chain": "A",
+        "pka": 12.2,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "253",
+        "chain": "B",
+        "pka": 14.38,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "ARG",
+        "resseq": "272",
+        "chain": "B",
+        "pka": 12.45,
+        "model_pka": 12.5,
+        "buried_percent": null,
+        "note": ""
+      },
+      {
+        "group": "N+",
+        "resseq": "11",
+        "chain": "A",
+        "pka": 7.94,
+        "model_pka": 8.0,
+        "buried_percent": null,
+        "note": ""
+      }
+    ]
+  },
+  "combined_table": [
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "16",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 14.232,
+      "pka_apo": 3.93,
+      "pka_waters_na": 3.93,
+      "pka_holo": 3.93
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "19",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 10.733,
+      "pka_apo": 4.51,
+      "pka_waters_na": 4.51,
+      "pka_holo": 4.52
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "20",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 14.062,
+      "pka_apo": 4.06,
+      "pka_waters_na": 4.06,
+      "pka_holo": 4.06
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "69",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 14.776,
+      "pka_apo": 7.06,
+      "pka_waters_na": 9.68,
+      "pka_holo": 9.69
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "93",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 12.945,
+      "pka_apo": 3.78,
+      "pka_waters_na": 3.78,
+      "pka_holo": 3.78
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "166",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 12.98,
+      "pka_apo": 3.39,
+      "pka_waters_na": 3.39,
+      "pka_holo": 3.39
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "179",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 10.565,
+      "pka_apo": 1.37,
+      "pka_waters_na": 1.37,
+      "pka_holo": 1.37
+    },
+    {
+      "group": "ASP",
+      "chain": "B",
+      "resseq": "268",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 14.442,
+      "pka_apo": 3.33,
+      "pka_waters_na": 3.33,
+      "pka_holo": 3.33
+    },
+    {
+      "group": "ASP",
+      "chain": "B",
+      "resseq": "291",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 16.165,
+      "pka_apo": 11.44,
+      "pka_waters_na": 5.22,
+      "pka_holo": 5.23
+    },
+    {
+      "group": "GLU",
+      "chain": "A",
+      "resseq": "167",
+      "model_pka": 4.5,
+      "nearest_knt_angstrom": 15.423,
+      "pka_apo": 4.47,
+      "pka_waters_na": 4.47,
+      "pka_holo": 4.46
+    },
+    {
+      "group": "GLU",
+      "chain": "A",
+      "resseq": "175",
+      "model_pka": 4.5,
+      "nearest_knt_angstrom": 4.335,
+      "pka_apo": 5.23,
+      "pka_waters_na": 5.23,
+      "pka_holo": 5.23
+    },
+    {
+      "group": "GLU",
+      "chain": "B",
+      "resseq": "263",
+      "model_pka": 4.5,
+      "nearest_knt_angstrom": 14.601,
+      "pka_apo": 4.57,
+      "pka_waters_na": 4.57,
+      "pka_holo": 4.57
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "15",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 10.884,
+      "pka_apo": 7.1,
+      "pka_waters_na": 7.1,
+      "pka_holo": 7.08
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "53",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 33.216,
+      "pka_apo": 6.38,
+      "pka_waters_na": 6.38,
+      "pka_holo": 6.38
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "85",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 15.977,
+      "pka_apo": 6.23,
+      "pka_waters_na": 6.23,
+      "pka_holo": 6.23
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "185",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 6.613,
+      "pka_apo": 7.01,
+      "pka_waters_na": 7.01,
+      "pka_holo": 7.0
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "190",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 3.917,
+      "pka_apo": 4.12,
+      "pka_waters_na": 4.12,
+      "pka_holo": 3.45
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "228",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 30.009,
+      "pka_apo": 6.03,
+      "pka_waters_na": 6.03,
+      "pka_holo": 6.03
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "250",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 7.278,
+      "pka_apo": 2.25,
+      "pka_waters_na": 2.23,
+      "pka_holo": 1.85
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "256",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 3.484,
+      "pka_apo": 4.61,
+      "pka_waters_na": 4.61,
+      "pka_holo": 3.93
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "258",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 7.656,
+      "pka_apo": 6.28,
+      "pka_waters_na": 6.28,
+      "pka_holo": 6.32
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "261",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 8.236,
+      "pka_apo": 6.38,
+      "pka_waters_na": 6.38,
+      "pka_holo": 6.21
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "14",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 13.588,
+      "pka_apo": 99.99,
+      "pka_waters_na": 99.99,
+      "pka_holo": 99.99
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "72",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 9.84,
+      "pka_apo": 12.09,
+      "pka_waters_na": 11.77,
+      "pka_holo": 11.8
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "74",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 14.063,
+      "pka_apo": 9.57,
+      "pka_waters_na": 9.57,
+      "pka_holo": 9.57
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "96",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 8.068,
+      "pka_apo": 99.99,
+      "pka_waters_na": 99.99,
+      "pka_holo": 99.99
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "109",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 7.382,
+      "pka_apo": 12.65,
+      "pka_waters_na": 12.52,
+      "pka_holo": 12.71
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "122",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 21.705,
+      "pka_apo": 10.06,
+      "pka_waters_na": 10.06,
+      "pka_holo": 10.06
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "144",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 13.107,
+      "pka_apo": 11.59,
+      "pka_waters_na": 11.6,
+      "pka_holo": 11.6
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "173",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 6.434,
+      "pka_apo": 99.99,
+      "pka_waters_na": 99.99,
+      "pka_holo": 99.99
+    },
+    {
+      "group": "CYS",
+      "chain": "A",
+      "resseq": "208",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 18.242,
+      "pka_apo": 11.46,
+      "pka_waters_na": 11.46,
+      "pka_holo": 11.46
+    },
+    {
+      "group": "CYS",
+      "chain": "B",
+      "resseq": "267",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 13.802,
+      "pka_apo": 99.99,
+      "pka_waters_na": 99.99,
+      "pka_holo": 99.99
+    },
+    {
+      "group": "CYS",
+      "chain": "B",
+      "resseq": "288",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 14.428,
+      "pka_apo": 18.59,
+      "pka_waters_na": 17.91,
+      "pka_holo": 17.94
+    },
+    {
+      "group": "CYS",
+      "chain": "B",
+      "resseq": "289",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 16.7,
+      "pka_apo": 7.47,
+      "pka_waters_na": 7.16,
+      "pka_holo": 7.16
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "26",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.63,
+      "pka_apo": 14.38,
+      "pka_waters_na": 14.38,
+      "pka_holo": 14.46
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "30",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.577,
+      "pka_apo": 11.89,
+      "pka_waters_na": 11.89,
+      "pka_holo": 11.99
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "46",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 27.327,
+      "pka_apo": 10.11,
+      "pka_waters_na": 10.11,
+      "pka_holo": 10.11
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "52",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 29.929,
+      "pka_apo": 9.84,
+      "pka_waters_na": 9.84,
+      "pka_holo": 9.84
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "61",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 16.014,
+      "pka_apo": 13.41,
+      "pka_waters_na": 13.42,
+      "pka_holo": 13.43
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "82",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 8.692,
+      "pka_apo": 12.72,
+      "pka_waters_na": 12.72,
+      "pka_holo": 13.01
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "83",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.75,
+      "pka_apo": 15.83,
+      "pka_waters_na": 15.83,
+      "pka_holo": 16.07
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "101",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 7.089,
+      "pka_apo": 11.25,
+      "pka_waters_na": 11.25,
+      "pka_holo": 11.41
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "104",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 2.728,
+      "pka_apo": 12.81,
+      "pka_waters_na": 12.81,
+      "pka_holo": 14.56
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "108",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 3.62,
+      "pka_apo": 12.01,
+      "pka_waters_na": 12.01,
+      "pka_holo": 11.01
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "191",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 6.446,
+      "pka_apo": 10.28,
+      "pka_waters_na": 10.28,
+      "pka_holo": 10.29
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "209",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 18.9,
+      "pka_apo": 13.01,
+      "pka_waters_na": 13.02,
+      "pka_holo": 13.02
+    },
+    {
+      "group": "TYR",
+      "chain": "B",
+      "resseq": "249",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 3.793,
+      "pka_apo": 10.23,
+      "pka_waters_na": 10.23,
+      "pka_holo": 12.69
+    },
+    {
+      "group": "TYR",
+      "chain": "B",
+      "resseq": "295",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 24.04,
+      "pka_apo": 10.43,
+      "pka_waters_na": 10.43,
+      "pka_holo": 10.43
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "50",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 30.992,
+      "pka_apo": 10.4,
+      "pka_waters_na": 10.4,
+      "pka_holo": 10.4
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "54",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 29.693,
+      "pka_apo": 10.43,
+      "pka_waters_na": 10.43,
+      "pka_holo": 10.43
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "55",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 28.248,
+      "pka_apo": 10.04,
+      "pka_waters_na": 10.04,
+      "pka_holo": 10.04
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "86",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 14.701,
+      "pka_apo": 10.53,
+      "pka_waters_na": 10.53,
+      "pka_holo": 10.53
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "138",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 22.146,
+      "pka_apo": 10.34,
+      "pka_waters_na": 10.34,
+      "pka_holo": 10.34
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "139",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 19.24,
+      "pka_apo": 10.37,
+      "pka_waters_na": 10.37,
+      "pka_holo": 10.37
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "162",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 11.909,
+      "pka_apo": 11.31,
+      "pka_waters_na": 11.31,
+      "pka_holo": 11.31
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "165",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 12.937,
+      "pka_apo": 10.37,
+      "pka_waters_na": 10.37,
+      "pka_holo": 10.37
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "168",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 17.919,
+      "pka_apo": 10.62,
+      "pka_waters_na": 10.62,
+      "pka_holo": 10.62
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "172",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 9.989,
+      "pka_apo": 10.23,
+      "pka_waters_na": 10.23,
+      "pka_holo": 10.21
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "183",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 6.64,
+      "pka_apo": 9.43,
+      "pka_waters_na": 9.43,
+      "pka_holo": 9.21
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "218",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 34.687,
+      "pka_apo": 10.36,
+      "pka_waters_na": 10.36,
+      "pka_holo": 10.36
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "219",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 32.881,
+      "pka_apo": 10.08,
+      "pka_waters_na": 10.08,
+      "pka_holo": 10.08
+    },
+    {
+      "group": "LYS",
+      "chain": "A",
+      "resseq": "222",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 39.536,
+      "pka_apo": 10.41,
+      "pka_waters_na": 10.41,
+      "pka_holo": 10.41
+    },
+    {
+      "group": "LYS",
+      "chain": "B",
+      "resseq": "229",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 29.337,
+      "pka_apo": 10.41,
+      "pka_waters_na": 10.41,
+      "pka_holo": 10.41
+    },
+    {
+      "group": "LYS",
+      "chain": "B",
+      "resseq": "230",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 26.167,
+      "pka_apo": 10.05,
+      "pka_waters_na": 10.05,
+      "pka_holo": 10.05
+    },
+    {
+      "group": "LYS",
+      "chain": "B",
+      "resseq": "265",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 11.195,
+      "pka_apo": 10.25,
+      "pka_waters_na": 10.25,
+      "pka_holo": 10.21
+    },
+    {
+      "group": "LYS",
+      "chain": "B",
+      "resseq": "275",
+      "model_pka": 10.5,
+      "nearest_knt_angstrom": 8.529,
+      "pka_apo": 10.2,
+      "pka_waters_na": 10.2,
+      "pka_holo": 10.2
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "22",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 6.959,
+      "pka_apo": 13.66,
+      "pka_waters_na": 13.66,
+      "pka_holo": 14.04
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "79",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 3.575,
+      "pka_apo": 13.09,
+      "pka_waters_na": 13.09,
+      "pka_holo": 12.93
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "97",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 9.115,
+      "pka_apo": 12.31,
+      "pka_waters_na": 12.31,
+      "pka_holo": 12.3
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "121",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 21.335,
+      "pka_apo": 10.98,
+      "pka_waters_na": 10.98,
+      "pka_holo": 10.98
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "141",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 18.023,
+      "pka_apo": 12.2,
+      "pka_waters_na": 12.2,
+      "pka_holo": 12.2
+    },
+    {
+      "group": "ARG",
+      "chain": "B",
+      "resseq": "253",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 3.626,
+      "pka_apo": 15.19,
+      "pka_waters_na": 15.19,
+      "pka_holo": 14.38
+    },
+    {
+      "group": "ARG",
+      "chain": "B",
+      "resseq": "272",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 10.078,
+      "pka_apo": 12.45,
+      "pka_waters_na": 12.45,
+      "pka_holo": 12.45
+    },
+    {
+      "group": "N+",
+      "chain": "A",
+      "resseq": "11",
+      "model_pka": 8.0,
+      "nearest_knt_angstrom": 15.358,
+      "pka_apo": 7.94,
+      "pka_waters_na": 7.94,
+      "pka_holo": 7.94
+    }
+  ],
+  "flagged": [
+    {
+      "group": "N+",
+      "chain": "A",
+      "resseq": "11",
+      "model_pka": 8.0,
+      "nearest_knt_angstrom": 15.358,
+      "pka_apo": 7.94,
+      "pka_waters_na": 7.94,
+      "pka_holo": 7.94,
+      "reasons": [
+        "near_pH7.4",
+        "terminus_or_ligand"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "15",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 10.884,
+      "pka_apo": 7.1,
+      "pka_waters_na": 7.1,
+      "pka_holo": 7.08,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "26",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.63,
+      "pka_apo": 14.38,
+      "pka_waters_na": 14.38,
+      "pka_holo": 14.46,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "30",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.577,
+      "pka_apo": 11.89,
+      "pka_waters_na": 11.89,
+      "pka_holo": 11.99,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "53",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 33.216,
+      "pka_apo": 6.38,
+      "pka_waters_na": 6.38,
+      "pka_holo": 6.38,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "ASP",
+      "chain": "A",
+      "resseq": "69",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 14.776,
+      "pka_apo": 7.06,
+      "pka_waters_na": 9.68,
+      "pka_holo": 9.69,
+      "reasons": [
+        "sodium_site",
+        "near_pH7.4",
+        "nonstandard_pH7.4_state"
+      ]
+    },
+    {
+      "group": "ARG",
+      "chain": "A",
+      "resseq": "79",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 3.575,
+      "pka_apo": 13.09,
+      "pka_waters_na": 13.09,
+      "pka_holo": 12.93,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "83",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 5.75,
+      "pka_apo": 15.83,
+      "pka_waters_na": 15.83,
+      "pka_holo": 16.07,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "85",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 15.977,
+      "pka_apo": 6.23,
+      "pka_waters_na": 6.23,
+      "pka_holo": 6.23,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "104",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 2.728,
+      "pka_apo": 12.81,
+      "pka_waters_na": 12.81,
+      "pka_holo": 14.56,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "A",
+      "resseq": "108",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 3.62,
+      "pka_apo": 12.01,
+      "pka_waters_na": 12.01,
+      "pka_holo": 11.01,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "GLU",
+      "chain": "A",
+      "resseq": "175",
+      "model_pka": 4.5,
+      "nearest_knt_angstrom": 4.335,
+      "pka_apo": 5.23,
+      "pka_waters_na": 5.23,
+      "pka_holo": 5.23,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "185",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 6.613,
+      "pka_apo": 7.01,
+      "pka_waters_na": 7.01,
+      "pka_holo": 7.0,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "A",
+      "resseq": "190",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 3.917,
+      "pka_apo": 4.12,
+      "pka_waters_na": 4.12,
+      "pka_holo": 3.45,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "228",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 30.009,
+      "pka_apo": 6.03,
+      "pka_waters_na": 6.03,
+      "pka_holo": 6.03,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "TYR",
+      "chain": "B",
+      "resseq": "249",
+      "model_pka": 10.0,
+      "nearest_knt_angstrom": 3.793,
+      "pka_apo": 10.23,
+      "pka_waters_na": 10.23,
+      "pka_holo": 12.69,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "ARG",
+      "chain": "B",
+      "resseq": "253",
+      "model_pka": 12.5,
+      "nearest_knt_angstrom": 3.626,
+      "pka_apo": 15.19,
+      "pka_waters_na": 15.19,
+      "pka_holo": 14.38,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "256",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 3.484,
+      "pka_apo": 4.61,
+      "pka_waters_na": 4.61,
+      "pka_holo": 3.93,
+      "reasons": [
+        "pocket<=6A"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "258",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 7.656,
+      "pka_apo": 6.28,
+      "pka_waters_na": 6.28,
+      "pka_holo": 6.32,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "HIS",
+      "chain": "B",
+      "resseq": "261",
+      "model_pka": 6.5,
+      "nearest_knt_angstrom": 8.236,
+      "pka_apo": 6.38,
+      "pka_waters_na": 6.38,
+      "pka_holo": 6.21,
+      "reasons": [
+        "near_pH7.4"
+      ]
+    },
+    {
+      "group": "CYS",
+      "chain": "B",
+      "resseq": "289",
+      "model_pka": 9.0,
+      "nearest_knt_angstrom": 16.7,
+      "pka_apo": 7.47,
+      "pka_waters_na": 7.16,
+      "pka_holo": 7.16,
+      "reasons": [
+        "near_pH7.4",
+        "nonstandard_pH7.4_state"
+      ]
+    },
+    {
+      "group": "ASP",
+      "chain": "B",
+      "resseq": "291",
+      "model_pka": 3.8,
+      "nearest_knt_angstrom": 16.165,
+      "pka_apo": 11.44,
+      "pka_waters_na": 5.22,
+      "pka_holo": 5.23,
+      "reasons": [
+        "sodium_site",
+        "nonstandard_pH7.4_state"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "model_name": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/waters_protonated.pdb",
+  "time_analyzed": "2026-12-04 02:18:59.019298",
+  "params": {
+    "fast": false,
+    "condensed_probe": false,
+    "keep_hydrogens": true,
+    "nuclear": true,
+    "b_factor_cutoff": null,
+    "do_flips": false
+  },
+  "validation_type": "clashscore",
+  "flat_results": [
+    {
+      "atom_selection": null,
+      "xyz": [
+        30.607,
+        35.308,
+        21.715
+      ],
+      "outlier": true,
+      "score": null,
+      "overlap": -0.481,
+      "probe_type": "bo",
+      "max_b_factor": 0.0,
+      "chain_id": " A",
+      "resseq": " 127",
+      "icode": " ",
+      "resname": "PHE",
+      "altloc": " ",
+      "segid": null,
+      "name": " CB ",
+      "element": null,
+      "symop": null,
+      "occupancy": null,
+      "b_iso": null,
+      "model_id": "",
+      "target_chain_id": " A",
+      "target_resseq": " 130",
+      "target_icode": " ",
+      "target_resname": "GLN",
+      "target_altloc": " ",
+      "target_segid": null,
+      "target_name": "HE22",
+      "target_element": null,
+      "target_symop": null,
+      "target_occupancy": null,
+      "target_b_iso": null,
+      "target_model_id": ""
+    },
+    {
+      "atom_selection": null,
+      "xyz": [
+        48.976,
+        18.559,
+        57.558
+      ],
+      "outlier": true,
+      "score": null,
+      "overlap": -0.425,
+      "probe_type": "bo",
+      "max_b_factor": 0.0,
+      "chain_id": " A",
+      "resseq": "  79",
+      "icode": " ",
+      "resname": "ARG",
+      "altloc": " ",
+      "segid": null,
+      "name": " HG2",
+      "element": null,
+      "symop": null,
+      "occupancy": null,
+      "b_iso": null,
+      "model_id": "",
+      "target_chain_id": " A",
+      "target_resseq": " 174",
+      "target_icode": " ",
+      "target_resname": "PHE",
+      "target_altloc": " ",
+      "target_segid": null,
+      "target_name": " CZ ",
+      "target_element": null,
+      "target_symop": null,
+      "target_occupancy": null,
+      "target_b_iso": null,
+      "target_model_id": ""
+    },
+    {
+      "atom_selection": null,
+      "xyz": [
+        51.432,
+        14.678,
+        49.601
+      ],
+      "outlier": true,
+      "score": null,
+      "overlap": -0.42,
+      "probe_type": "bo",
+      "max_b_factor": 0.0,
+      "chain_id": " A",
+      "resseq": "  73",
+      "icode": " ",
+      "resname": "VAL",
+      "altloc": " ",
+      "segid": null,
+      "name": " O  ",
+      "element": null,
+      "symop": null,
+      "occupancy": null,
+      "b_iso": null,
+      "model_id": "",
+      "target_chain_id": " A",
+      "target_resseq": "  77",
+      "target_icode": " ",
+      "target_resname": "PRO",
+      "target_altloc": " ",
+      "target_segid": null,
+      "target_name": " HD3",
+      "target_element": null,
+      "target_symop": null,
+      "target_occupancy": null,
+      "target_b_iso": null,
+      "target_model_id": ""
+    }
+  ],
+  "hierarchical_results": {
+    "": {
+      " A": {
+        " 127 ": {
+          "": [
+            {
+              "atom_selection": null,
+              "xyz": [
+                30.607,
+                35.308,
+                21.715
+              ],
+              "outlier": true,
+              "score": null,
+              "overlap": -0.481,
+              "probe_type": "bo",
+              "max_b_factor": 0.0,
+              "chain_id": " A",
+              "resseq": " 127",
+              "icode": " ",
+              "resname": "PHE",
+              "altloc": " ",
+              "segid": null,
+              "name": " CB ",
+              "element": null,
+              "symop": null,
+              "occupancy": null,
+              "b_iso": null,
+              "model_id": "",
+              "target_chain_id": " A",
+              "target_resseq": " 130",
+              "target_icode": " ",
+              "target_resname": "GLN",
+              "target_altloc": " ",
+              "target_segid": null,
+              "target_name": "HE22",
+              "target_element": null,
+              "target_symop": null,
+              "target_occupancy": null,
+              "target_b_iso": null,
+              "target_model_id": ""
+            }
+          ]
+        },
+        "  79 ": {
+          "": [
+            {
+              "atom_selection": null,
+              "xyz": [
+                48.976,
+                18.559,
+                57.558
+              ],
+              "outlier": true,
+              "score": null,
+              "overlap": -0.425,
+              "probe_type": "bo",
+              "max_b_factor": 0.0,
+              "chain_id": " A",
+              "resseq": "  79",
+              "icode": " ",
+              "resname": "ARG",
+              "altloc": " ",
+              "segid": null,
+              "name": " HG2",
+              "element": null,
+              "symop": null,
+              "occupancy": null,
+              "b_iso": null,
+              "model_id": "",
+              "target_chain_id": " A",
+              "target_resseq": " 174",
+              "target_icode": " ",
+              "target_resname": "PHE",
+              "target_altloc": " ",
+              "target_segid": null,
+              "target_name": " CZ ",
+              "target_element": null,
+              "target_symop": null,
+              "target_occupancy": null,
+              "target_b_iso": null,
+              "target_model_id": ""
+            }
+          ]
+        },
+        "  73 ": {
+          "": [
+            {
+              "atom_selection": null,
+              "xyz": [
+                51.432,
+                14.678,
+                49.601
+              ],
+              "outlier": true,
+              "score": null,
+              "overlap": -0.42,
+              "probe_type": "bo",
+              "max_b_factor": 0.0,
+              "chain_id": " A",
+              "resseq": "  73",
+              "icode": " ",
+              "resname": "VAL",
+              "altloc": " ",
+              "segid": null,
+              "name": " O  ",
+              "element": null,
+              "symop": null,
+              "occupancy": null,
+              "b_iso": null,
+              "model_id": "",
+              "target_chain_id": " A",
+              "target_resseq": "  77",
+              "target_icode": " ",
+              "target_resname": "PRO",
+              "target_altloc": " ",
+              "target_segid": null,
+              "target_name": " HD3",
+              "target_element": null,
+              "target_symop": null,
+              "target_occupancy": null,
+              "target_b_iso": null,
+              "target_model_id": ""
+            }
+          ]
+        }
+      }
+    }
+  },
+  "summary_results": {
+    "": {
+      "clashscore": 0.6376195536663124,
+      "num_clashes": 3
+    }
+  }
+}

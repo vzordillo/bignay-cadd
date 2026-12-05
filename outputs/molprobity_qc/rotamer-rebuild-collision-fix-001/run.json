@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-04T01:43:15.638540+09:00",
+  "input": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb",
+  "input_sha256": "5a4de6faa41b2f0e21bcaeced8e739ae0e88c62eaadadb894c47d7d2ac2f54e6",
+  "executable": "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+  "dispatcher_sha256": "0834043f4f7c05cf54e07ea867b2368fedeb7517e995199dce6e37b5d950c355",
+  "phenix_version": "2.3-6249",
+  "command": [
+    "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+    "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb",
+    "molprobity.keep_hydrogens=False",
+    "pdb_interpretation.flip_symmetric_amino_acids=False",
+    "output.coot=False",
+    "output.probe_dots=False",
+    "output.prefix=molprobity"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/rotamer-rebuild-collision-fix-001",
+  "hydrogen_policy": "Request regenerated hydrogens for clash analysis; input unchanged.",
+  "scope": "Model-only validation; no diffraction data or R-factor calculation requested.",
+  "returncode": 0,
+  "detail_runs": [
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.rotalyze",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb",
+        "outliers_only=False",
+        "--json",
+        "--json-filename",
+        "rotalyze.json"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.clashscore",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb",
+        "keep_hydrogens=False",
+        "do_flips=False",
+        "nuclear=False",
+        "--json",
+        "--json-filename",
+        "clashscore.json"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.python",
+        "/Users/zielle/Desktop/md_bignay/scripts/audit_reduce_hydrogens.py",
+        "--model",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb",
+        "--output",
+        "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/rotamer-rebuild-collision-fix-001/hydrogen_audit.json"
+      ],
+      "returncode": 0
+    }
+  ],
+  "elapsed_seconds": 11.29012141599378,
+  "input_unchanged": true,
+  "outputs": {
+    "hydrogen_audit.json": "93660927771b951d73729834404e330f83465c2c035643e9922ba05d17c2baa3",
+    "molprobity.out": "f2e8235295fe0e92ced681ffd5b4b37192947d6f2e488dc4de37cfa7f5b24909",
+    "clashscore.log": "c63ddc2d1e87a4438adda3cd9a804d3f742ec90424b22128e8b28dc14bbd5ef6",
+    "rotalyze.json": "d556a9f43ba875d4ed05b7c685563f69f6630e34c96248c136c274e45d1b1586",
+    "molprobity.log": "48ee102299335fc88275a1cb2ae7cf6311266818d6b6750920e11426461e0010",
+    "rotalyze.log": "222a9f58c8d06a42cd1b658890d45a73c2e2b6446262039f090c36833c03b94a",
+    "clashscore.json": "9e191f95e2680e7db72c79d52f20f18649191f477534ffb48d3d2f0962017937",
+    "hydrogen_audit.log": "bd97acbb9cb9fd036cff98500b3feca747f947f31574a86b5341475023a4a84d"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-04T02:18:37.716411+09:00",
+  "input": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb",
+  "input_sha256": "7dbc0ae1f607ad386345ff966639f4abe14b46862b4a017bfe8536cc80e9929a",
+  "executable": "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+  "dispatcher_sha256": "0834043f4f7c05cf54e07ea867b2368fedeb7517e995199dce6e37b5d950c355",
+  "phenix_version": "2.3-6249",
+  "command": [
+    "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+    "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb",
+    "molprobity.keep_hydrogens=True",
+    "pdb_interpretation.flip_symmetric_amino_acids=False",
+    "output.coot=False",
+    "output.probe_dots=False",
+    "output.prefix=molprobity",
+    "pdb_interpretation.use_neutron_distances=True"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/protonated-dry-001",
+  "keep_hydrogens": true,
+  "hydrogen_policy": "Retain prepared nuclear hydrogens (keep_hydrogens=True, use_neutron_distances=True, nuclear=True); input unchanged.",
+  "scope": "Model-only validation; no diffraction data or R-factor calculation requested.",
+  "returncode": 0,
+  "detail_runs": [
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.rotalyze",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb",
+        "outliers_only=False",
+        "--json",
+        "--json-filename",
+        "rotalyze.json"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.clashscore",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/protonated-001/dry_protonated.pdb",
+        "keep_hydrogens=True",
+        "do_flips=False",
+        "nuclear=True",
+        "--json",
+        "--json-filename",
+        "clashscore.json"
+      ],
+      "returncode": 0
+    }
+  ],
+  "elapsed_seconds": 11.360623083004612,
+  "input_unchanged": true,
+  "outputs": {
+    "molprobity.out": "71a3518d38f2da1f24058c6e5085250fc4e02d5ada105c8148e74c9389462d33",
+    "clashscore.log": "0e9ad17be2642addec40697754ddc0aa6cd290e68209d2b0f61e93d74a3ddc89",
+    "rotalyze.json": "1fbef5d89e0d4c120fa541d372fad3693ebe5060a0cdcfe26917d0e2485fd092",
+    "molprobity.log": "a0679d347817cf5ea523ae7431b57c01ba58f88b7949935de2d4039849dd18a3",
+    "rotalyze.log": "3411b4a24381c4cfa1285173000d3b61c31bad16fc1d3872f3bf6faf42735fe0",
+    "clashscore.json": "2a0ad3336311dfe2a7f08a48f844893ff45dff4a664bb4beb09a47d76de154d0"
+  }
+}

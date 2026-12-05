@@ -1,0 +1,16 @@
+REMARK SMILES O=Cc1ccco1
+REMARK SMILES IDX 3 1 4 2 5 3 6 4 7 5 2 6 1 7
+REMARK H PARENT
+REMARK INDEX MAP 3 1 4 2 5 3 6 4 7 5 2 6 1 7
+ROOT
+ATOM      1  C   UNL     1       0.610  -0.081   0.021  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      -0.260   0.988   0.107  1.00  0.00    +0.054 A 
+ATOM      3  C   UNL     1      -1.565   0.457  -0.023  1.00  0.00    +0.043 A 
+ATOM      4  C   UNL     1      -1.412  -0.900  -0.180  1.00  0.00    +0.196 A 
+ATOM      5  O   UNL     1      -0.096  -1.237  -0.155  1.00  0.00    -0.462 OA
+ENDROOT
+BRANCH   1   6
+ATOM      6  C   UNL     1       2.044  -0.156   0.084  1.00  0.00    +0.298 C 
+ATOM      7  O   UNL     1       2.795   0.805   0.238  1.00  0.00    -0.294 OA
+ENDBRANCH   1   6
+TORSDOF 1

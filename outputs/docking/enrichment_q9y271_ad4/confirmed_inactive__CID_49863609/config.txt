@@ -1,0 +1,9 @@
+maps = inputs/prepared/6rz4/ad4-maps-dry/refined-protonated-dry
+ligand = inputs/prepared/ligands/enrichment-6rz4-v2-001/confirmed_inactive__CID_49863609.pdbqt
+out = outputs/docking/enrichment-6rz4-ad4-v2-001/confirmed_inactive__CID_49863609/poses.pdbqt
+scoring = ad4
+exhaustiveness = 8
+num_modes = 10
+energy_range = 3.000000
+cpu = 2
+seed = 101

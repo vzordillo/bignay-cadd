@@ -1,0 +1,9 @@
+maps = inputs/prepared/receptor_6rz4/ad4_maps_dry/receptor_6rz4_dry
+ligand = inputs/prepared/ligands/library_87/NOB_neutral.pdbqt
+out = outputs/docking/screening_87_ad4_dry/NOB_neutral/seed-202/poses.pdbqt
+scoring = ad4
+exhaustiveness = 8
+num_modes = 10
+energy_range = 3.000000
+cpu = 2
+seed = 202

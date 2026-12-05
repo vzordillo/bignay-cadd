@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-04T00:47:54.378083+09:00",
+  "input": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-hydrogen-001/candidate.pdb",
+  "input_sha256": "cc8adaac9e4882a65aec8fbd9da76b842990f820787acf27a32228f284348f17",
+  "executable": "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+  "dispatcher_sha256": "0834043f4f7c05cf54e07ea867b2368fedeb7517e995199dce6e37b5d950c355",
+  "phenix_version": "2.3-6249",
+  "command": [
+    "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+    "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-hydrogen-001/candidate.pdb",
+    "molprobity.keep_hydrogens=False",
+    "pdb_interpretation.flip_symmetric_amino_acids=False",
+    "output.coot=False",
+    "output.probe_dots=False",
+    "output.prefix=molprobity"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/rotamer-rebuild-hydrogen-001",
+  "hydrogen_policy": "Request regenerated hydrogens for clash analysis; input unchanged.",
+  "scope": "Model-only validation; no diffraction data or R-factor calculation requested.",
+  "returncode": 0,
+  "detail_runs": [
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.rotalyze",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-hydrogen-001/candidate.pdb",
+        "outliers_only=False",
+        "--json",
+        "--json-filename",
+        "rotalyze.json"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.clashscore",
+        "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-hydrogen-001/candidate.pdb",
+        "keep_hydrogens=False",
+        "do_flips=False",
+        "nuclear=False",
+        "--json",
+        "--json-filename",
+        "clashscore.json"
+      ],
+      "returncode": 0
+    }
+  ],
+  "elapsed_seconds": 15.472983499988914,
+  "input_unchanged": true,
+  "outputs": {
+    "molprobity.out": "f0ddcdbf3d866693eba559b6ba0677ab7347c200868739cfd67668505b1c2f84",
+    "clashscore.log": "b6b3f8987bd30a628a9365aec96dcf236f41b32ab6bfe50b7eb10d4188a34a80",
+    "rotalyze.json": "b5faf02adcf3b02128e51139d53a5d78867bbdbef28c52cb5c5b08f40b64f179",
+    "molprobity.log": "f30c05c2242a84a19a4fdedd0f49c8bbceadcbd4a37be805d35f179e59c43799",
+    "rotalyze.log": "1fd690a50629ce80ce81606d0ffe68201cd8b120354737a00ac06059f492bb95",
+    "clashscore.json": "855f6dca75f9427d7535c06ae84d320cb697b6cd04c732b8dce4b0a16e19a382"
+  }
+}

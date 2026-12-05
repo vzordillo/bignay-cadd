@@ -1,0 +1,50 @@
+Starting phenix.clashscore
+on Fri Dec  4 01:43:24 2026 by zielle
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=False
+    do_flips=False
+    nuclear=False
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb"
+    }
+    default_model = "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/rotamer-rebuild-collision-fix-001/candidate.pdb"
+  }
+
+
+Starting job
+===============================================================================
+
+===============================================================================
+Job complete
+usr+sys time: 0.66 seconds
+wall clock time: 1.93 seconds
+
+Using electron cloud x-H distances and vdW radii
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A  76  LEU HD23  A  79  ARG  HD2 :0.584
+ A  73  VAL  HA   A  76  LEU HD12 :0.527
+ B 255  ILE HG22  B 273  MET  HE1 :0.475
+ A  70  LEU  HA   A  73  VAL HG22 :0.436
+ B 242  PHE  O    B 247  MET  HB2 :0.425
+ A 177  PRO  HG2  A 186  VAL HG21 :0.418
+ A  44  VAL HG21  B 292  PRO  HA  :0.412
+ A  73  VAL  O    A  77  PRO  HD3 :0.402
+clashscore = 1.70

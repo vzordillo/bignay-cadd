@@ -1,0 +1,24 @@
+npts 80 80 80
+gridfld receptor_6rz4_dry.maps.fld
+spacing 0.375
+receptor_types A C HD N NA OA SA
+ligand_types A Br C Cl F HD I N NA OA P S SA
+receptor receptor_6rz4_dry.pdbqt
+gridcenter 40.092 28.287 57.099
+smooth 0.5
+map receptor_6rz4_dry.A.map
+map receptor_6rz4_dry.Br.map
+map receptor_6rz4_dry.C.map
+map receptor_6rz4_dry.Cl.map
+map receptor_6rz4_dry.F.map
+map receptor_6rz4_dry.HD.map
+map receptor_6rz4_dry.I.map
+map receptor_6rz4_dry.N.map
+map receptor_6rz4_dry.NA.map
+map receptor_6rz4_dry.OA.map
+map receptor_6rz4_dry.P.map
+map receptor_6rz4_dry.S.map
+map receptor_6rz4_dry.SA.map
+elecmap receptor_6rz4_dry.e.map
+dsolvmap receptor_6rz4_dry.d.map
+dielectric -0.1465

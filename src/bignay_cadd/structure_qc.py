@@ -538,3 +538,171 @@ def audit_reduce_hydrogen_counts(atoms_with_h: list[dict[str, Any]]) -> dict[str
         "anomaly_count": len(anomalies),
         "anomalies": anomalies,
     }
+
+
+def phenix_atom_identity(atom: Any) -> tuple[str, str, str]:
+    """Return canonical `(chain_id, res_id, atom_name)` tuple for a Phenix iotbx atom.
+
+    Args:
+        atom: Phenix `iotbx.pdb` atom object.
+
+    Returns:
+        Three-element tuple `(chain_id, res_id, atom_name)`.
+    """
+    group = atom.parent()
+    residue = group.parent()
+    return (
+        residue.parent().id,
+        residue.resseq.strip() + residue.icode.strip(),
+        atom.name.strip(),
+    )
+
+
+def anchor_basis(coordinates: dict[str, np.ndarray]) -> np.ndarray:
+    """Construct a right-handed orthonormal 3x3 frame from backbone `(CB, CA, N)` coordinates.
+
+    Args:
+        coordinates: Mapping containing `"CB"`, `"CA"`, and `"N"` 3D NumPy vectors.
+
+    Returns:
+        Orthonormal 3x3 basis matrix with columns `[e1, e2, e3]`.
+
+    Raises:
+        ValueError: If the three anchor points are collinear or non-finite.
+    """
+    cb, ca, n = (coordinates[name] for name in ("CB", "CA", "N"))
+    first = ca - cb
+    first = first / np.linalg.norm(first)
+    second = n - cb
+    second = second - np.dot(second, first) * first
+    second = second / np.linalg.norm(second)
+    result = np.column_stack([first, second, np.cross(first, second)])
+    if (
+        not np.isfinite(result).all()
+        or not np.allclose(result.T @ result, np.eye(3), atol=1e-10)
+        or np.linalg.det(result) < 0.99999
+    ):
+        raise ValueError("Invalid local anchor frame.")
+    return result
+
+
+def rotate_points(
+    points: np.ndarray,
+    axis_start: np.ndarray,
+    axis_end: np.ndarray,
+    indices: list[int],
+    degrees: float,
+) -> np.ndarray:
+    """Rotate selected atom coordinates around a directed bond axis by Rodrigues' formula.
+
+    Args:
+        points: `(N, 3)` coordinate array.
+        axis_start: 3D origin vector of the rotation axis.
+        axis_end: 3D endpoint vector defining the axis direction.
+        indices: Row indices in `points` to rotate (all other rows remain unchanged).
+        degrees: Rotation angle in degrees.
+
+    Returns:
+        Copy of `points` with `indices` rotated around `axis_end - axis_start`.
+    """
+    result = points.copy()
+    direction = axis_end - axis_start
+    direction = direction / np.linalg.norm(direction)
+    theta = np.radians(degrees)
+    v = points[indices] - axis_start
+    result[indices] = (
+        axis_start
+        + v * np.cos(theta)
+        + np.cross(direction, v) * np.sin(theta)
+        + np.outer(v @ direction, direction) * (1.0 - np.cos(theta))
+    )
+    return result
+
+
+def parse_molprobity_summary_metrics(molprobity_out_text: str) -> dict[str, float]:
+    """Parse summary statistics from `phenix.molprobity` text output.
+
+    Args:
+        molprobity_out_text: Full contents of `molprobity.out`.
+
+    Returns:
+        Dictionary of parsed numerical summary metrics.
+
+    Raises:
+        ValueError: If any expected MolProbity summary line is absent.
+    """
+    tail = molprobity_out_text.rsplit("Summary", 1)[-1]
+    patterns = {
+        "clashscore": r"Clashscore\s*=\s*([\d.]+)",
+        "rotamer_outliers_percent": r"Rotamer outliers\s*=\s*([\d.]+)",
+        "ramachandran_outliers_percent": r"Ramachandran outliers\s*=\s*([\d.]+)",
+        "ramachandran_favored_percent": r"favored\s*=\s*([\d.]+)",
+        "bond_rmsd_angstrom": r"RMS\(bonds\)\s*=\s*([\d.]+)",
+        "angle_rmsd_degrees": r"RMS\(angles\)\s*=\s*([\d.]+)",
+        "molprobity_score": r"MolProbity score\s*=\s*([\d.]+)",
+    }
+    result: dict[str, float] = {}
+    for field, pattern in patterns.items():
+        match = re.search(pattern, tail)
+        if not match:
+            raise ValueError(f"Missing summary metric {field}")
+        result[field] = float(match.group(1))
+    return result
+
+
+def parse_molprobity_geometry_outliers(
+    molprobity_out_text: str,
+    title: str,
+    atom_count: int,
+    reconstructed_atoms: set[tuple[str, str, str]],
+) -> list[dict[str, Any]]:
+    """Parse bond-length, bond-angle, or dihedral outlier sections from `molprobity.out`.
+
+    Args:
+        molprobity_out_text: Full contents of `molprobity.out`.
+        title: Section header title (`"Bond lengths"`, `"Bond angles"`, or `"Dihedral angles"`).
+        atom_count: Number of atoms per geometry restraint (`2`, `3`, or `4`).
+        reconstructed_atoms: Set of `(chain, residue, atom)` keys flagged as reconstructed.
+
+    Returns:
+        List of parsed geometry outlier records.
+
+    Raises:
+        ValueError: If the section header is missing or an atom group is malformed.
+    """
+    match = re.search(
+        r"-{5,}\s*" + re.escape(title) + r"\s*-{5,}(.*?)(?=\n\s*-{5,}|\Z)",
+        molprobity_out_text,
+        re.S,
+    )
+    if not match:
+        raise ValueError(f"Missing geometry section: {title}")
+    rows: list[dict[str, Any]] = []
+    atoms: list[dict[str, str]] = []
+    for line in match.group(1).splitlines():
+        atom = re.match(r"^\s+(\S+)\s+(-?\d+\w?)\s+([A-Z]{3})\s+(\S+)(.*)$", line)
+        if not atom:
+            continue
+        chain, residue, resname, name, remainder = atom.groups()
+        atoms.append({"chain": chain, "residue": residue, "resname": resname, "atom": name})
+        if remainder.strip():
+            numbers = re.findall(r"[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?", remainder)
+            if len(atoms) != atom_count or len(numbers) != 6:
+                raise ValueError(f"Unrecognized geometry row: {line}")
+            rows.append(
+                {
+                    "atoms": atoms,
+                    "ideal": float(numbers[0]),
+                    "model": float(numbers[1]),
+                    "deviation_sigma": float(numbers[-1]),
+                    "involves_reconstructed_atom": any(
+                        (a["chain"], a["residue"], a["atom"]) in reconstructed_atoms
+                        for a in atoms
+                    ),
+                }
+            )
+            atoms = []
+    if atoms:
+        raise ValueError("Incomplete geometry atom group.")
+    return rows
+

@@ -209,6 +209,15 @@ class CodeStyleAndSystematicNamingTests(unittest.TestCase):
                 for lineno, label, path_obj in candidates:
                     resolved_count += 1
                     maps_fld = path_obj.with_name(path_obj.name + ".maps.fld")
+                    rel_parts = path_obj.relative_to(ROOT).parts
+                    is_gitignored_scope = (
+                        "archive" in rel_parts
+                        or "pymol_panels" in rel_parts
+                        or (len(rel_parts) >= 1 and rel_parts[0] == "tools")
+                        or rel_parts[:2] == ("outputs", "thesis_extraction")
+                    )
+                    if is_gitignored_scope and not (os.path.lexists(path_obj) or os.path.lexists(maps_fld)):
+                        continue
                     if not (os.path.lexists(path_obj) or os.path.lexists(maps_fld)):
                         missing.append(
                             f"{py_path.relative_to(ROOT)}:{lineno} ({label}) -> {path_obj.relative_to(ROOT)}"

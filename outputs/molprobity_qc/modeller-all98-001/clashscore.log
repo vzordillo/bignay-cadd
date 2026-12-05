@@ -1,0 +1,87 @@
+Starting phenix.clashscore
+on Fri Dec  4 00:30:12 2026 by zielle
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, outputs/receptor_preparation/modeller-all98-001/candidate.pdb
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    keep_hydrogens=False
+    do_flips=False
+    nuclear=False
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "outputs/receptor_preparation/modeller-all98-001/candidate.pdb"
+    }
+    default_model = "outputs/receptor_preparation/modeller-all98-001/candidate.pdb"
+  }
+
+
+Starting job
+===============================================================================
+
+===============================================================================
+Job complete
+usr+sys time: 1.38 seconds
+wall clock time: 3.86 seconds
+
+Using electron cloud x-H distances and vdW radii
+
+Adding H/D atoms with reduce...
+
+Bad Clashes >= 0.4 Angstrom:
+ A 183  LYS  HE3  B 260  LEU  HB3 :0.915
+ A 132  ILE  HB   A 135  VAL  CG2 :0.874
+ A  22  ARG HH21  B 274  GLN  CD  :0.857
+ A 183  LYS  HE3  B 260  LEU  CB  :0.836
+ A 132  ILE  HB   A 135  VAL HG21 :0.734
+ A 132  ILE  HB   A 135  VAL HG22 :0.727
+ A  13  THR  HA   A  16  ASP  OD1 :0.690
+ A 183  LYS  CE   B 260  LEU  HB3 :0.688
+ A 132  ILE  O    A 135  VAL HG22 :0.657
+ A  18  ILE  HB   B 274  GLN  NE2 :0.653
+ B 274  GLN  HG2  B 274  GLN  O   :0.646
+ A 132  ILE  CG2  A 135  VAL HG13 :0.629
+ A  85  HIS  ND1  A  90  LEU HD11 :0.610
+ A  56  SER  HB3  A  59  GLN  HG3 :0.589
+ A  22  ARG  HE   B 274  GLN  NE2 :0.589
+ A  76  LEU HD23  A  79  ARG  HD2 :0.584
+ A 183  LYS  HE3  B 260  LEU  HB2 :0.568
+ A 121  ARG HH22  B 230  LYS  CB  :0.564
+ A  24  GLN  HG3  A  25  VAL  N   :0.559
+ A  85  HIS  CG   A  90  LEU HD11 :0.551
+ A  49  ILE HD12  A  52  TYR  OH  :0.536
+ A 132  ILE HG21  A 135  VAL HG13 :0.535
+ A  49  ILE  HA   A  52  TYR  CE2 :0.532
+ A  73  VAL  HA   A  76  LEU HD12 :0.527
+ A  22  ARG HH21  B 274  GLN  NE2 :0.523
+ A 184  ASN  O    A 188  VAL HG23 :0.509
+ A  18  ILE  CG2  B 274  GLN  NE2 :0.485
+ B 255  ILE HG22  B 273  MET  HE1 :0.475
+ A 132  ILE HG22  A 135  VAL HG13 :0.473
+ A 132  ILE  CB   A 135  VAL HG22 :0.473
+ A  18  ILE  HB   B 274  GLN  CD  :0.450
+ A  18  ILE  CG2  B 274  GLN  CD  :0.446
+ A  24  GLN  HG3  A  25  VAL HG23 :0.446
+ A  18  ILE HG21  B 274  GLN  CD  :0.444
+ A  18  ILE  CB   B 274  GLN  NE2 :0.438
+ A  70  LEU  HA   A  73  VAL HG22 :0.436
+ A 132  ILE HG21  A 135  VAL  CG1 :0.434
+ A 121  ARG HH22  B 230  LYS  HB3 :0.434
+ B 242  PHE  O    B 247  MET  HB2 :0.425
+ A 177  PRO  HG2  A 186  VAL HG21 :0.418
+ A  21  PHE  O    A  24  GLN  HG2 :0.415
+ A  44  VAL HG21  B 292  PRO  HA  :0.412
+ A  18  ILE  CD1  B 274  GLN  OE1 :0.406
+ A  85  HIS  CE1  A  90  LEU HD11 :0.403
+ A  73  VAL  O    A  77  PRO  HD3 :0.402
+clashscore = 9.58

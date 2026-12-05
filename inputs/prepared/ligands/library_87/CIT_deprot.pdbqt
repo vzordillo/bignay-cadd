@@ -1,0 +1,34 @@
+REMARK SMILES O=C([O-])CC(O)(CC(=O)[O-])C(=O)[O-]
+REMARK SMILES IDX 5 1 4 2 2 3 1 4 3 5 6 6 7 8 8 9 9 10 10 11 11 12 12 13 13 14
+REMARK H PARENT 6 7
+REMARK INDEX MAP 5 1 4 2 2 3 1 4 3 5 6 6 16 7 7 8 8 9 9 10 10 11 11 12 12 13
+REMARK INDEX MAP 13 14
+ROOT
+ATOM      1  C   UNL     1       0.140   0.302  -0.067  1.00  0.00    +0.114 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1      -0.900  -0.812   0.119  1.00  0.00    +0.094 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1      -1.943  -0.982  -0.997  1.00  0.00    +0.045 C 
+ATOM      4  O   UNL     1      -3.020  -1.572  -0.661  1.00  0.00    -0.550 OA
+ATOM      5  O   UNL     1      -1.607  -0.614  -2.165  1.00  0.00    -0.550 OA
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   6
+ATOM      6  O   UNL     1       0.901   0.031  -1.277  1.00  0.00    -0.383 OA
+ATOM      7  H   UNL     1       0.195   0.100  -1.964  1.00  0.00    +0.211 HD
+ENDBRANCH   1   6
+BRANCH   1   8
+ATOM      8  C   UNL     1       1.133   0.459   1.108  1.00  0.00    +0.094 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1       2.016  -0.673   1.651  1.00  0.00    +0.045 C 
+ATOM     10  O   UNL     1       1.439  -1.709   2.098  1.00  0.00    -0.550 OA
+ATOM     11  O   UNL     1       3.263  -0.414   1.724  1.00  0.00    -0.550 OA
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+BRANCH   1  12
+ATOM     12  C   UNL     1      -0.579   1.731  -0.171  1.00  0.00    +0.074 C 
+ATOM     13  O   UNL     1      -0.184   2.506  -1.104  1.00  0.00    -0.547 OA
+ATOM     14  O   UNL     1      -1.440   2.007   0.725  1.00  0.00    -0.547 OA
+ENDBRANCH   1  12
+TORSDOF 6

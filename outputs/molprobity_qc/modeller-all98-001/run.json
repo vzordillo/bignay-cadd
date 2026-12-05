@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-12-04T00:11:48.480375+09:00",
+  "input": "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/modeller-all98-001/candidate.pdb",
+  "input_sha256": "8a8f9ad79ae235e9179eb1e399d922968509d7b5fc47aa89071b4902bf5a8c04",
+  "executable": "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+  "dispatcher_sha256": "0834043f4f7c05cf54e07ea867b2368fedeb7517e995199dce6e37b5d950c355",
+  "phenix_version": "2.3-6249",
+  "command": [
+    "/Users/zielle/Desktop/md_bignay/tools/phenix-2.3-6249/bin/phenix.molprobity",
+    "/Users/zielle/Desktop/md_bignay/outputs/receptor_preparation/modeller-all98-001/candidate.pdb",
+    "molprobity.keep_hydrogens=False",
+    "pdb_interpretation.flip_symmetric_amino_acids=False",
+    "output.coot=False",
+    "output.probe_dots=False",
+    "output.prefix=molprobity"
+  ],
+  "cwd": "/Users/zielle/Desktop/md_bignay/outputs/qc/phenix-2.3-6249/modeller-all98-001",
+  "hydrogen_policy": "Request regenerated hydrogens for clash analysis; input unchanged.",
+  "scope": "Model-only validation; no diffraction data or R-factor calculation requested.",
+  "returncode": 0,
+  "elapsed_seconds": 11.883123042003717,
+  "input_unchanged": true,
+  "outputs": {
+    "molprobity.out": "f6cfed78a64f1f2d31aa89e16b273006344b9864e02fbe6b5b43b10d580e7139",
+    "molprobity.log": "56072888001624624461313768694ee0ee75f0b5156a2d75f011d25fda28d3f4"
+  }
+}

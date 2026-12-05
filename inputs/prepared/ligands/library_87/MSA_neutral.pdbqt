@@ -1,0 +1,30 @@
+REMARK SMILES COc1ccc(O)c(C(=O)O)c1
+REMARK SMILES IDX 3 1 4 2 5 3 6 4 8 5 12 6 2 7 1 8 9 9 10 10 11 11 7 13
+REMARK H PARENT 11 12 7 14
+REMARK INDEX MAP 3 1 4 2 5 3 6 4 8 5 12 6 2 7 1 8 9 9 10 10 11 11 19 12 7 13
+REMARK INDEX MAP 18 14
+ROOT
+ATOM      1  C   UNL     1       1.013   0.460  -0.202  1.00  0.00    +0.119 A 
+ATOM      2  C   UNL     1       1.131  -0.695  -0.977  1.00  0.00    +0.050 A 
+ATOM      3  C   UNL     1       0.038  -1.553  -1.130  1.00  0.00    +0.051 A 
+ATOM      4  C   UNL     1      -1.174  -1.260  -0.510  1.00  0.00    +0.130 A 
+ATOM      5  C   UNL     1      -1.306  -0.105   0.271  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1      -0.206   0.750   0.420  1.00  0.00    +0.066 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1       2.001   1.377   0.027  1.00  0.00    -0.497 OA
+ATOM      8  C   UNL     1       3.263   1.132  -0.581  1.00  0.00    +0.278 C 
+ENDBRANCH   1   7
+BRANCH   5   9
+ATOM      9  C   UNL     1      -2.601   0.190   0.922  1.00  0.00    +0.339 C 
+ATOM     10  O   UNL     1      -3.591  -0.516   0.828  1.00  0.00    -0.246 OA
+BRANCH   9  11
+ATOM     11  O   UNL     1      -2.604   1.323   1.642  1.00  0.00    -0.478 OA
+ATOM     12  H   UNL     1      -3.511   1.386   2.007  1.00  0.00    +0.297 HD
+ENDBRANCH   9  11
+ENDBRANCH   5   9
+BRANCH   4  13
+ATOM     13  O   UNL     1      -2.188  -2.157  -0.715  1.00  0.00    -0.507 OA
+ATOM     14  H   UNL     1      -2.986  -1.849  -0.234  1.00  0.00    +0.293 HD
+ENDBRANCH   4  13
+TORSDOF 4

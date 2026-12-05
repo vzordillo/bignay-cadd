@@ -1,20 +1,31 @@
 # Local reference documents and planning materials
 /docs/
-# Generated scientific inputs and outputs; track provenance in records/
-/inputs/
-/outputs/*
-!/outputs/figures/
-/outputs/figures/*.pse
+
+# Superseded trial runs, archived scripts/records, and raw thesis extractions
+**/archive/
+/outputs/thesis_extraction/
+
+# Intermediate PyMOL panel scratch renders
 /outputs/figures/pymol_panels/
-/outputs/figures/pymol_main_anchors.json
-/outputs/figures/supplementary/*.pse
 /outputs/figures/supplementary/pymol_panels/
-/outputs/figures/supplementary/pymol_anchors.json
+
+# Future explicit-solvent MD binary trajectories and checkpoints (>100 MB)
+*.xtc
+*.dcd
+*.trr
+*.nc
+*.netcdf
+*.chk
+*.cpt
+*.tpr
+*.edr
+
+# Local caches, isolated tool environments, and installers
 /cache/
 /tools/
-# Downloaded Phenix installers
 /Phenix-*.sh
 /Phenix-*.pkg
+
 # Python and notebook artifacts
 __pycache__/
 *.py[cod]
@@ -27,6 +38,7 @@ build/
 dist/
 .DS_Store
 .env
+
 # Local credentials and license keys
 .api_keys
 api_keys
