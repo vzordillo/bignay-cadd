@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T00:00:39.498720+09:00",
+  "phenix_version": "2.3-6249",
+  "runs": {
+    "rejected-draft": {
+      "status": "rejected_for_downstream_preparation_pending_geometry_correction",
+      "input": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-sidechains-draft.pdb",
+      "input_sha256": "9197cd934314ada69fc1ff82ea0f6b3c19d1725c2fa53bd8798723b3f026477f",
+      "report": "outputs/qc/phenix-2.3-6249/rejected-draft/molprobity.out",
+      "report_sha256": "8de63d1ebfb061b064d30cd406fe65db1568e79cff251dd9ed5f1c93a102d441",
+      "metrics": {
+        "ramachandran_outliers_percent": 0.0,
+        "ramachandran_favored_percent": 98.59,
+        "rotamer_outliers_percent": 5.68,
+        "clashscore": 19.17,
+        "bond_rmsd_angstrom": 0.0142,
+        "angle_rmsd_degrees": 3.23,
+        "molprobity_score": 2.35
+      },
+      "execution_manifest": "outputs/qc/phenix-2.3-6249/rejected-draft/run.json"
+    },
+    "modeller-candidate": {
+      "status": "rejected_for_downstream_preparation_pending_geometry_correction",
+      "input": "/Users/zielle/Desktop/md_bignay/inputs/prepared/6rz4/refined-modeller-candidate.pdb",
+      "input_sha256": "26eead161a3d997c0ee5cc9b3314577d802eb959e79aee7b4265f3ade23144e9",
+      "report": "outputs/qc/phenix-2.3-6249/modeller-candidate/molprobity.out",
+      "report_sha256": "82d8e97a63f14fc3830b3c8ab65a083b1aac699b5aa2caaab70ba31fec35924d",
+      "metrics": {
+        "ramachandran_outliers_percent": 0.0,
+        "ramachandran_favored_percent": 98.59,
+        "rotamer_outliers_percent": 6.44,
+        "clashscore": 18.53,
+        "bond_rmsd_angstrom": 0.0137,
+        "angle_rmsd_degrees": 2.94,
+        "molprobity_score": 2.38
+      },
+      "execution_manifest": "outputs/qc/phenix-2.3-6249/modeller-candidate/run.json"
+    }
+  },
+  "interpretation": [
+    "The modeller candidate reduced clashscore slightly but increased rotamer outliers.",
+    "The candidate still has severe bond-angle outliers, including Lys86 CA-CB-CG at 160.58 degrees (report ideal 114.10) and Leu90 CD1-CG-CD2 at 60.84 degrees (report ideal 110.80).",
+    "Clearing the fixed 2 angstrom heavy-atom screen was insufficient to establish acceptable structural quality.",
+    "Both models use the same receptor subset and requested hydrogen-generation policy; deposited whole-construct QC is not directly comparable."
+  ],
+  "next_step": "Reassess reconstruction of all incomplete side chains; do not limit correction to the three original short contacts. Geometry, rotamer and all-atom clash QC required before acceptance."
+}

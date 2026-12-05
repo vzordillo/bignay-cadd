@@ -1,0 +1,766 @@
+{
+  "schema_version": 2,
+  "recorded_at": "2026-12-05T04:39:46.831384+09:00",
+  "total_entries": 87,
+  "pubchem_manifest_cache_sha256": "507210d6ceac52df5ffe4915b587629cacdfaf60cb673bea0d0b67140266c5b0",
+  "appendix_b_verification": {
+    "row_count": 87,
+    "code_mismatch_had_vs_hda": true,
+    "all_rank_sums_exact": true,
+    "all_consensus_means_within_0_015": true,
+    "rank_tie_discrepancy_count": 0,
+    "rank_tie_discrepancies": [],
+    "positive_vina_entries": [
+      {
+        "code": "PYR",
+        "historical_vina_kcal_mol": 6.2,
+        "historical_ad4_kcal_mol": -5.34,
+        "historical_consensus_score_thesis": 0.43
+      }
+    ]
+  },
+  "counts": {
+    "rdkit_parse_failures": 0,
+    "multi_fragment_entries": 0,
+    "nonzero_formal_charge_entries": 1,
+    "unusual_element_entries": 3,
+    "mmff94_missing_params_entries": 0,
+    "unassigned_tetrahedral_center_entries": 18,
+    "unassigned_double_bond_entries": 5,
+    "ionizable_ph7_4_likely_entries": 25,
+    "phenol_or_aniline_only_entries": 7,
+    "cid_name_review_entries": 18,
+    "duplicate_or_stereoisomer_entries": 0
+  },
+  "anomalies": {
+    "cid_name_mismatches": [
+      {
+        "code": "ACE",
+        "pubchem_cid": 9161,
+        "source_name": "Acenaphthalene",
+        "pubchem_title": "Acenaphthylene",
+        "pubchem_iupac": "acenaphthylene",
+        "smiles": "C1=CC2=C3C(=C1)C=CC3=CC=C2"
+      },
+      {
+        "code": "AMB",
+        "pubchem_cid": 5365703,
+        "source_name": "Ambrettolide",
+        "pubchem_title": "Oxacycloheptadec-8-en-2-one, (8Z)-",
+        "pubchem_iupac": "(8Z)-1-oxacycloheptadec-8-en-2-one",
+        "smiles": "C1CCCCOC(=O)CCCCC/C=C\\CCC1"
+      },
+      {
+        "code": "BUT",
+        "pubchem_cid": 4398339,
+        "source_name": "Butylacetate",
+        "pubchem_title": "Hexanoate",
+        "pubchem_iupac": "hexanoate",
+        "smiles": "CCCCCC(=O)[O-]"
+      },
+      {
+        "code": "CHE",
+        "pubchem_cid": 13594,
+        "source_name": "2-Cyclohexenone",
+        "pubchem_title": "2-Cyclohexen-1-one",
+        "pubchem_iupac": "cyclohex-2-en-1-one",
+        "smiles": "C1CC=CC(=O)C1"
+      },
+      {
+        "code": "DPF",
+        "pubchem_cid": 53394202,
+        "source_name": "11-Deoxy prostaglandin F2\u03b2",
+        "pubchem_title": "11-Deoxyprostaglandin F2alpha",
+        "pubchem_iupac": "7-[2-hydroxy-5-(3-hydroxyoct-1-enyl)cyclopentyl]hept-5-enoic acid",
+        "smiles": "CCCCCC(C=CC1CCC(C1CC=CCCCC(=O)O)O)O"
+      },
+      {
+        "code": "HMF",
+        "pubchem_cid": 237332,
+        "source_name": "5-hydroxymethylfurfural",
+        "pubchem_title": "5-(Hydroxymethyl)furfural",
+        "pubchem_iupac": "5-(hydroxymethyl)furan-2-carbaldehyde",
+        "smiles": "C1=C(OC(=C1)C=O)CO"
+      },
+      {
+        "code": "HPL",
+        "pubchem_cid": 5497123,
+        "source_name": "13(S)-Hydroperoxylinolenic acid",
+        "pubchem_title": "(9Z,11E,13S,15Z)-13-hydroperoxyoctadeca-9,11,15-trienoic acid",
+        "pubchem_iupac": "(9Z,11E,13S,15Z)-13-hydroperoxyoctadeca-9,11,15-trienoic acid",
+        "smiles": "CC/C=C\\C[C@@H](/C=C/C=C\\CCCCCCCC(=O)O)OO"
+      },
+      {
+        "code": "MCD",
+        "pubchem_cid": 15977,
+        "source_name": "Methacrolein dimer",
+        "pubchem_title": "3,4-Dihydro-2,5-dimethyl-2H-pyran-2-carbaldehyde",
+        "pubchem_iupac": "2,5-dimethyl-3,4-dihydropyran-2-carbaldehyde",
+        "smiles": "CC1=COC(CC1)(C)C=O"
+      },
+      {
+        "code": "MFR",
+        "pubchem_cid": 12097,
+        "source_name": "5-methyl furfural",
+        "pubchem_title": "5-Methylfurfural",
+        "pubchem_iupac": "5-methylfuran-2-carbaldehyde",
+        "smiles": "CC1=CC=C(O1)C=O"
+      },
+      {
+        "code": "MLA",
+        "pubchem_cid": 597432,
+        "source_name": "Malonic acid,isobutylidene-,bimol. cyclic ethylene ester",
+        "pubchem_title": "6,13-Bis(2-methylpropylidene)-1,4,8,11-tetraoxacyclotetradecane-5,7,12,14-tetrone",
+        "pubchem_iupac": "6,13-bis(2-methylpropylidene)-1,4,8,11-tetraoxacyclotetradecane-5,7,12,14-tetrone",
+        "smiles": "CC(C)C=C1C(=O)OCCOC(=O)C(=CC(C)C)C(=O)OCCOC1=O"
+      },
+      {
+        "code": "MSA",
+        "pubchem_cid": 75787,
+        "source_name": "5-Methoxy salicylic acid",
+        "pubchem_title": "5-Methoxysalicylic Acid",
+        "pubchem_iupac": "2-hydroxy-5-methoxybenzoic acid",
+        "smiles": "COC1=CC(=C(C=C1)O)C(=O)O"
+      },
+      {
+        "code": "OCT",
+        "pubchem_cid": 24775,
+        "source_name": "OCTOXYNOL-2",
+        "pubchem_title": "Poly(oxy-1,2-ethanediyl), alpha-((1,1,3,3-tetramethylbutyl)phenyl)-omega-hydroxy-, potassium salt (1:1)",
+        "pubchem_iupac": "2-[2-[4-(2,4,4-trimethylpentan-2-yl)phenoxy]ethoxy]ethanol",
+        "smiles": "CC(C)(C)CC(C)(C)C1=CC=C(C=C1)OCCOCCO"
+      },
+      {
+        "code": "PEN",
+        "pubchem_cid": 11579,
+        "source_name": "Pentanoic acid, 4-oxo",
+        "pubchem_title": "Levulinic Acid",
+        "pubchem_iupac": "4-oxopentanoic acid",
+        "smiles": "CC(=O)CCC(=O)O"
+      },
+      {
+        "code": "RHA",
+        "pubchem_cid": 222284,
+        "source_name": "Rhamnol",
+        "pubchem_title": "(-)-beta-Sitosterol",
+        "pubchem_iupac": "(3S,8S,9S,10R,13R,14S,17R)-17-[(2R,5R)-5-ethyl-6-methylheptan-2-yl]-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol",
+        "smiles": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C"
+      },
+      {
+        "code": "TDE",
+        "pubchem_cid": 12389,
+        "source_name": "Teradecane",
+        "pubchem_title": "Tetradecane",
+        "pubchem_iupac": "tetradecane",
+        "smiles": "CCCCCCCCCCCCCC"
+      },
+      {
+        "code": "TET",
+        "pubchem_cid": 5281365,
+        "source_name": "Tetraprenol",
+        "pubchem_title": "Geranylgeraniol",
+        "pubchem_iupac": "(2E,6E,10E)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-ol",
+        "smiles": "CC(=CCC/C(=C/CC/C(=C/CC/C(=C/CO)/C)/C)/C)C"
+      },
+      {
+        "code": "TNP",
+        "pubchem_cid": 99766,
+        "source_name": "1,3,3-trimethylindolino-6\u2019-nitrobenzopyrylospiran",
+        "pubchem_title": "1',3'-dihydro-1',3',3'-trimethyl-6-nitrospiro(2H-1-benzopyran-2,2'-(2H)indole)",
+        "pubchem_iupac": "1',3',3'-trimethyl-6-nitrospiro[chromene-2,2'-indole]",
+        "smiles": "CC1(C2=CC=CC=C2N(C13C=CC4=C(O3)C=CC(=C4)[N+](=O)[O-])C)C"
+      },
+      {
+        "code": "VTE",
+        "pubchem_cid": 14985,
+        "source_name": "Vitamin E",
+        "pubchem_title": "alpha-Tocopherol",
+        "pubchem_iupac": "(2R)-2,5,7,8-tetramethyl-2-[(4R,8R)-4,8,12-trimethyltridecyl]-3,4-dihydrochromen-6-ol",
+        "smiles": "CC1=C(C2=C(CC[C@@](O2)(C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)C(=C1O)C)C"
+      }
+    ],
+    "thesis_cid_structure_misassignments": [
+      {
+        "code": "BUT",
+        "appendix_a_pubchem_cid": 4398339,
+        "appendix_a_pubchem_title": "Hexanoate",
+        "source_name": "Butylacetate",
+        "primary_paper_report": "Yelliantty (2022) Table 1 Row 13 GC-MS reported 'Butylacetate' (C6H12O2, RT 15.908 min; canonical n-butyl acetate is CID 31272)",
+        "resolution_policy": "Retained Appendix A CID 4398339 (Hexanoate, -1) in the 111-state cohort to preserve exact 87-entry historical Appendix A/B CID traceability (AD4 -7.77 kcal/mol, consensus rank #79) while explicitly flagging the thesis CID misassignment."
+      }
+    ],
+    "curated_stereoisomer_upgrades": [
+      {
+        "code": "LRG",
+        "appendix_a_pubchem_cid": 45027869,
+        "refined_modeled_pubchem_cid": 11972395,
+        "refined_modeled_inchikey": "KNFOHFRALRKTOJ-SAOYRWCPSA-N",
+        "refined_modeled_name": "(+)-(7S,8R,8'R)-Lariciresinol 4-O-beta-D-glucopyranoside",
+        "resolution_policy": "Appendix A listed flat CID 45027869 (8 unassigned tetrahedral stereocenters); upgraded in ligand preparation and screening to canonical higher-plant (+)-lariciresinol 4-O-beta-D-glucopyranoside (CID 11972395, 0 unassigned centers)."
+      }
+    ],
+    "multi_fragment_entries": [],
+    "nonzero_charge_entries": [
+      {
+        "code": "BUT",
+        "cid": 4398339,
+        "source_name": "Butylacetate",
+        "formal_charge": -1
+      }
+    ],
+    "unusual_element_entries": [
+      {
+        "code": "AHP",
+        "cid": 76043308,
+        "source_name": "1-{[(2-Aminoethoxy)(hydroxy)phosphoryl]ox y}-3-hydroxy-2-propanyl (4Z)-4-icosenoate",
+        "unusual_elements": [
+          "P"
+        ]
+      },
+      {
+        "code": "FUZ",
+        "cid": 6421350,
+        "source_name": "Furazane, 3-amino-4-iodo-",
+        "unusual_elements": [
+          "I"
+        ]
+      },
+      {
+        "code": "PYR",
+        "cid": 573214,
+        "source_name": "Pyrimidine, 4-chloro-5-ethoxy-2-methyl-",
+        "unusual_elements": [
+          "Cl"
+        ]
+      }
+    ],
+    "mmff94_missing_params_entries": [],
+    "unassigned_tetrahedral_center_entries": [
+      {
+        "code": "AHP",
+        "cid": 76043308,
+        "source_name": "1-{[(2-Aminoethoxy)(hydroxy)phosphoryl]ox y}-3-hydroxy-2-propanyl (4Z)-4-icosenoate",
+        "unassigned_tetrahedral_centers": 2,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "DDA",
+        "cid": 10236635,
+        "source_name": "(+/-)12(13)-DiHOME /(Z)-12,13-dihydroxyoctadec-9-enoic acid",
+        "unassigned_tetrahedral_centers": 2,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "DDF",
+        "cid": 538757,
+        "source_name": "2,4-Dihydroxy-2,5-dimethyl-3(2H)-furan-3-one",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "DHK",
+        "cid": 5088391,
+        "source_name": "16,17-Dihydroxykauran-18-oic acid",
+        "unassigned_tetrahedral_centers": 7,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "DOA",
+        "cid": 71433684,
+        "source_name": "(11alpha,13E,15S)-11,15-Dihydroxy-N-(2-hydroxyethyl)-9-oxoprost-13-en-1-amide",
+        "unassigned_tetrahedral_centers": 3,
+        "assigned_chiral": 1
+      },
+      {
+        "code": "DOC",
+        "cid": 44715198,
+        "source_name": "(9Z,12Z)-6,8-Dihydroxy-9,12-octadecadienoic acid",
+        "unassigned_tetrahedral_centers": 2,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "DPF",
+        "cid": 53394202,
+        "source_name": "11-Deoxy prostaglandin F2\u03b2",
+        "unassigned_tetrahedral_centers": 4,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "EDC",
+        "cid": 336004,
+        "source_name": "Ethyl 1,4-dioxaspiro[4.5]decane-6-Carboxylate",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "ENO",
+        "cid": 551218,
+        "source_name": "2-Ethyl-3-nitroso-1,3-oxazinane",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "HPO",
+        "cid": 11520,
+        "source_name": "3-Heptanol",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "LRG",
+        "cid": 45027869,
+        "source_name": "Lariciresinol 4-O-glucoside",
+        "unassigned_tetrahedral_centers": 8,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "MBP",
+        "cid": 102817,
+        "source_name": "2-Methylbutyl propionate",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "MCD",
+        "cid": 15977,
+        "source_name": "Methacrolein dimer",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "MTD",
+        "cid": 25835,
+        "source_name": "6-Methyltridecane",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "PRO",
+        "cid": 551271,
+        "source_name": "Propanoic acid, 2-methyl-, 2-(hydroxymethyl)-1-propylbutyl ester",
+        "unassigned_tetrahedral_centers": 2,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "THA",
+        "cid": 4519551,
+        "source_name": "(5alpha)-3,5,6-Trihydroxyandrostan-17-one",
+        "unassigned_tetrahedral_centers": 8,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "TNP",
+        "cid": 99766,
+        "source_name": "1,3,3-trimethylindolino-6\u2019-nitrobenzopyrylospiran",
+        "unassigned_tetrahedral_centers": 1,
+        "assigned_chiral": 0
+      },
+      {
+        "code": "TOA",
+        "cid": 24066906,
+        "source_name": "(15Z)-9,12,13-Trihydroxy-15-octadecenoic acid",
+        "unassigned_tetrahedral_centers": 3,
+        "assigned_chiral": 0
+      }
+    ],
+    "unassigned_double_bond_entries": [
+      {
+        "code": "AHP",
+        "cid": 76043308,
+        "source_name": "1-{[(2-Aminoethoxy)(hydroxy)phosphoryl]ox y}-3-hydroxy-2-propanyl (4Z)-4-icosenoate",
+        "unassigned_double_bonds": 1
+      },
+      {
+        "code": "DOA",
+        "cid": 71433684,
+        "source_name": "(11alpha,13E,15S)-11,15-Dihydroxy-N-(2-hydroxyethyl)-9-oxoprost-13-en-1-amide",
+        "unassigned_double_bonds": 1
+      },
+      {
+        "code": "DPF",
+        "cid": 53394202,
+        "source_name": "11-Deoxy prostaglandin F2\u03b2",
+        "unassigned_double_bonds": 2
+      },
+      {
+        "code": "DPR",
+        "cid": 4585870,
+        "source_name": "Disperse red 17",
+        "unassigned_double_bonds": 1
+      },
+      {
+        "code": "MLA",
+        "cid": 597432,
+        "source_name": "Malonic acid,isobutylidene-,bimol. cyclic ethylene ester",
+        "unassigned_double_bonds": 2
+      }
+    ],
+    "ionizable_at_ph7_4_candidates": [
+      {
+        "code": "AHP",
+        "cid": 76043308,
+        "source_name": "1-{[(2-Aminoethoxy)(hydroxy)phosphoryl]ox y}-3-hydroxy-2-propanyl (4Z)-4-icosenoate",
+        "groups": [
+          "aliphatic_amine",
+          "phosphoric_acid_or_diester_oh"
+        ],
+        "all_groups": [
+          "aliphatic_amine",
+          "phosphoric_acid_or_diester_oh"
+        ],
+        "smiles": "CCCCCCCCC=CCCCCCCCCCC(=O)OC(CO)COP(=O)(O)OCCN"
+      },
+      {
+        "code": "BUT",
+        "cid": 4398339,
+        "source_name": "Butylacetate",
+        "groups": [
+          "pre_charged_-1"
+        ],
+        "all_groups": [
+          "pre_charged_-1"
+        ],
+        "smiles": "CCCCCC(=O)[O-]"
+      },
+      {
+        "code": "CCA",
+        "cid": 260003,
+        "source_name": "1-(Carboxymethyl)cyclohexanecarboxyli c Acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "C1CCC(CC1)(CC(=O)O)C(=O)O"
+      },
+      {
+        "code": "CIA",
+        "cid": 444539,
+        "source_name": "Cinnamic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "C1=CC=C(C=C1)/C=C/C(=O)O"
+      },
+      {
+        "code": "CIT",
+        "cid": 311,
+        "source_name": "Citric acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O"
+      },
+      {
+        "code": "DBA",
+        "cid": 8485,
+        "source_name": "4-Dodecylbenzenesulfonic acid",
+        "groups": [
+          "sulfonic_acid"
+        ],
+        "all_groups": [
+          "sulfonic_acid"
+        ],
+        "smiles": "CCCCCCCCCCCCC1=CC=C(C=C1)S(=O)(=O)O"
+      },
+      {
+        "code": "DDA",
+        "cid": 10236635,
+        "source_name": "(+/-)12(13)-DiHOME /(Z)-12,13-dihydroxyoctadec-9-enoic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCC(C(C/C=C\\CCCCCCCC(=O)O)O)O"
+      },
+      {
+        "code": "DDS",
+        "cid": 8778,
+        "source_name": "Dodecyl sulfate",
+        "groups": [
+          "sulfate_monoester",
+          "sulfonic_acid"
+        ],
+        "all_groups": [
+          "sulfate_monoester",
+          "sulfonic_acid"
+        ],
+        "smiles": "CCCCCCCCCCCCOS(=O)(=O)O"
+      },
+      {
+        "code": "DEC",
+        "cid": 2969,
+        "source_name": "Decanoic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCCCCCC(=O)O"
+      },
+      {
+        "code": "DHK",
+        "cid": 5088391,
+        "source_name": "16,17-Dihydroxykauran-18-oic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CC12CCCC(C1CCC34C2CCC(C3)C(C4)(CO)O)(C)C(=O)O"
+      },
+      {
+        "code": "DOC",
+        "cid": 44715198,
+        "source_name": "(9Z,12Z)-6,8-Dihydroxy-9,12-octadecadienoic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCC/C=C\\C/C=C\\C(CC(CCCCC(=O)O)O)O"
+      },
+      {
+        "code": "DPF",
+        "cid": 53394202,
+        "source_name": "11-Deoxy prostaglandin F2\u03b2",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCC(C=CC1CCC(C1CC=CCCCC(=O)O)O)O"
+      },
+      {
+        "code": "GLC",
+        "cid": 10140,
+        "source_name": "Glycocholic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C"
+      },
+      {
+        "code": "HAD",
+        "cid": 985,
+        "source_name": "Hexadecanoic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCCCCCCCCCCCC(=O)O"
+      },
+      {
+        "code": "HPL",
+        "cid": 5497123,
+        "source_name": "13(S)-Hydroperoxylinolenic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CC/C=C\\C[C@@H](/C=C/C=C\\CCCCCCCC(=O)O)OO"
+      },
+      {
+        "code": "IKP",
+        "cid": 5283215,
+        "source_name": "8-Iso-15-keto-prostaglandin-F2\u03b2",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCC(=O)/C=C/[C@H]1[C@@H](C[C@@H]([C@H]1C/C=C\\CCCC(=O)O)O)O"
+      },
+      {
+        "code": "LIN",
+        "cid": 5280934,
+        "source_name": "Linolenic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CC/C=C\\C/C=C\\C/C=C\\CCCCCCCC(=O)O"
+      },
+      {
+        "code": "MSA",
+        "cid": 75787,
+        "source_name": "5-Methoxy salicylic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid",
+          "phenol_oh"
+        ],
+        "smiles": "COC1=CC(=C(C=C1)O)C(=O)O"
+      },
+      {
+        "code": "PEN",
+        "cid": 11579,
+        "source_name": "Pentanoic acid, 4-oxo",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CC(=O)CCC(=O)O"
+      },
+      {
+        "code": "PRA",
+        "cid": 4887,
+        "source_name": "Pranlukast",
+        "groups": [
+          "tetrazole_nh"
+        ],
+        "all_groups": [
+          "aniline_nh",
+          "tetrazole_nh"
+        ],
+        "smiles": "C1=CC=C(C=C1)CCCCOC2=CC=C(C=C2)C(=O)NC3=CC=CC4=C3OC(=CC4=O)C5=NNN=N5"
+      },
+      {
+        "code": "SBA",
+        "cid": 10457,
+        "source_name": "Suberic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "C(CCCC(=O)O)CCC(=O)O"
+      },
+      {
+        "code": "STE",
+        "cid": 5281,
+        "source_name": "Stearic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CCCCCCCCCCCCCCCCCC(=O)O"
+      },
+      {
+        "code": "TMP",
+        "cid": 13035,
+        "source_name": "2,2,6,6-Tetramethylpiperidine",
+        "groups": [
+          "aliphatic_amine"
+        ],
+        "all_groups": [
+          "aliphatic_amine"
+        ],
+        "smiles": "CC1(CCCC(N1)(C)C)C"
+      },
+      {
+        "code": "TOA",
+        "cid": 24066906,
+        "source_name": "(15Z)-9,12,13-Trihydroxy-15-octadecenoic acid",
+        "groups": [
+          "carboxylic_acid"
+        ],
+        "all_groups": [
+          "carboxylic_acid"
+        ],
+        "smiles": "CC/C=C\\CC(C(CCC(CCCCCCCC(=O)O)O)O)O"
+      },
+      {
+        "code": "UBS",
+        "cid": 38222,
+        "source_name": "4-Undecylbenzenesulfonic acid",
+        "groups": [
+          "sulfonic_acid"
+        ],
+        "all_groups": [
+          "sulfonic_acid"
+        ],
+        "smiles": "CCCCCCCCCCCC1=CC=C(C=C1)S(=O)(=O)O"
+      }
+    ],
+    "phenol_or_aniline_only_candidates": [
+      {
+        "code": "ESA",
+        "cid": 8365,
+        "source_name": "Ethyl salicylate",
+        "groups": [
+          "phenol_oh"
+        ]
+      },
+      {
+        "code": "FUZ",
+        "cid": 6421350,
+        "source_name": "Furazane, 3-amino-4-iodo-",
+        "groups": [
+          "aniline_nh"
+        ]
+      },
+      {
+        "code": "LRG",
+        "cid": 45027869,
+        "source_name": "Lariciresinol 4-O-glucoside",
+        "groups": [
+          "phenol_oh"
+        ]
+      },
+      {
+        "code": "ORC",
+        "cid": 10436,
+        "source_name": "Orcinol",
+        "groups": [
+          "phenol_oh"
+        ]
+      },
+      {
+        "code": "RBO",
+        "cid": 5951499,
+        "source_name": "Rubone",
+        "groups": [
+          "phenol_oh"
+        ]
+      },
+      {
+        "code": "TBP",
+        "cid": 7311,
+        "source_name": "2,4-Di-tert-butylphenol",
+        "groups": [
+          "phenol_oh"
+        ]
+      },
+      {
+        "code": "VTE",
+        "cid": 14985,
+        "source_name": "Vitamin E",
+        "groups": [
+          "phenol_oh"
+        ]
+      }
+    ],
+    "duplicate_entries": []
+  }
+}

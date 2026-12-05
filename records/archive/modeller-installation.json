@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-03T22:30:31.268733+09:00",
+  "environment": "bignay",
+  "platform": "osx-arm64",
+  "modeller_version": "10.8",
+  "modeller_build": "py311h8a0c2ca_0",
+  "new_support_package": "hdf5-1146 1.14.6 build 2",
+  "command": "conda install -n bignay -c salilab modeller=10.8 --yes",
+  "license_source": "local ignored credential file; key omitted",
+  "checks": {
+    "modeller_import": "passed",
+    "licensed_environment_initialization": "passed",
+    "heavy_atom_topology_library": "passed",
+    "parameter_library": "passed",
+    "pip_check": "No broken requirements found"
+  },
+  "structure_changed": false,
+  "scientific_repair_test": "not_run",
+  "log": "records/modeller-installation.log",
+  "environment_snapshots": [
+    "environment/bignay-osx-arm64-after-modeller.txt",
+    "environment/bignay-packages-after-modeller.json"
+  ]
+}

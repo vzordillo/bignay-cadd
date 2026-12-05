@@ -1,0 +1,319 @@
+{
+  "status": "side-chain repair draft; QC incomplete",
+  "pdbfixer_version": "1.12.0",
+  "openmm_version": "8.6.1",
+  "platform": "CPU",
+  "seed": 20261203,
+  "residues": 288,
+  "atoms_before": 2217,
+  "atoms_added": 98,
+  "atoms_after": 2315,
+  "working_to_deposited_chain": {
+    "A": "A",
+    "B": "A"
+  },
+  "lys50_alternate": "A; provisional tie-break",
+  "loops_rebuilt": false,
+  "terminal_OXT_added": false,
+  "hydrogens_added": false,
+  "integrity_checks": {
+    "missing_original_atoms": [],
+    "maximum_original_atom_displacement_angstrom": 0.0,
+    "cross_chain_backbone_bonds": [],
+    "all_coordinates_finite": true
+  },
+  "output": "inputs/prepared/receptor_6rz4/archive/refined_sidechains_draft.pdb",
+  "output_sha256": "9197cd934314ada69fc1ff82ea0f6b3c19d1725c2fa53bd8798723b3f026477f",
+  "repair_proposal": {
+    "missing_heavy_atoms": [
+      {
+        "working_chain": "A",
+        "residue": "SER:11",
+        "atoms": [
+          "OG"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "THR:13",
+        "atoms": [
+          "CG2",
+          "OG1"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "ASP:16",
+        "atoms": [
+          "CG",
+          "OD1",
+          "OD2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "ASP:20",
+        "atoms": [
+          "CG",
+          "OD1",
+          "OD2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "GLN:24",
+        "atoms": [
+          "CG",
+          "CD",
+          "OE1",
+          "NE2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:50",
+        "atoms": [
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "TYR:52",
+        "atoms": [
+          "CG",
+          "CD1",
+          "CE1",
+          "CZ",
+          "OH",
+          "CE2",
+          "CD2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "HIS:53",
+        "atoms": [
+          "CG",
+          "ND1",
+          "CE1",
+          "NE2",
+          "CD2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:54",
+        "atoms": [
+          "CG",
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "GLN:59",
+        "atoms": [
+          "CG",
+          "CD",
+          "OE1",
+          "NE2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:86",
+        "atoms": [
+          "CG",
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LEU:90",
+        "atoms": [
+          "CG",
+          "CD1",
+          "CD2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "ARG:121",
+        "atoms": [
+          "NE",
+          "CZ",
+          "NH1",
+          "NH2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "GLN:130",
+        "atoms": [
+          "CG",
+          "CD",
+          "OE1",
+          "NE2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "ILE:132",
+        "atoms": [
+          "CG2",
+          "CG1",
+          "CD1"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "VAL:135",
+        "atoms": [
+          "CG1",
+          "CG2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:138",
+        "atoms": [
+          "CG",
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:139",
+        "atoms": [
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:168",
+        "atoms": [
+          "CG",
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:172",
+        "atoms": [
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:183",
+        "atoms": [
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "VAL:188",
+        "atoms": [
+          "CG1",
+          "CG2"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:218",
+        "atoms": [
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "A",
+        "residue": "LYS:222",
+        "atoms": [
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "GLU:263",
+        "atoms": [
+          "CG",
+          "CD",
+          "OE1",
+          "OE2"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "THR:264",
+        "atoms": [
+          "CG2",
+          "OG1"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "LYS:265",
+        "atoms": [
+          "CG",
+          "CD",
+          "CE",
+          "NZ"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "GLN:274",
+        "atoms": [
+          "CG",
+          "CD",
+          "OE1",
+          "NE2"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "PHE:296",
+        "atoms": [
+          "CG",
+          "CD1",
+          "CE1",
+          "CZ",
+          "CE2",
+          "CD2"
+        ]
+      }
+    ],
+    "terminal_atoms": [
+      {
+        "working_chain": "A",
+        "residue": "LYS:222",
+        "atoms": [
+          "OXT"
+        ]
+      },
+      {
+        "working_chain": "B",
+        "residue": "GLY:300",
+        "atoms": [
+          "OXT"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "status": "reference_extracted; receptor_not_prepared",
+  "input_sha256": {
+    "inputs/raw/6rz4/6RZ4.cif": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+    "inputs/raw/6rz4/KNT.cif": "7e742b79582987eed2af1e39690da36746801d5419ffe787dd7f6dddb0cc38ba"
+  },
+  "output": "inputs/reference/6rz4/knt_crystal.sdf",
+  "output_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+  "revision_dates": [
+    "2019-10-30",
+    "2020-01-15",
+    "2020-04-08",
+    "2022-03-30",
+    "2024-01-24",
+    "2024-11-13"
+  ],
+  "resolution_angstrom": 2.7,
+  "author_chain": "A",
+  "author_residue": "2001",
+  "component": "KNT",
+  "heavy_atoms": 36,
+  "atom_names_in_sdf_order": [
+    "N1",
+    "N3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C10",
+    "C13",
+    "C15",
+    "C17",
+    "C20",
+    "C21",
+    "C22",
+    "C24",
+    "C26",
+    "O1",
+    "C9",
+    "N4",
+    "N2",
+    "O2",
+    "C3",
+    "C2",
+    "C1",
+    "N",
+    "C",
+    "O",
+    "C11",
+    "C25",
+    "C14",
+    "C12",
+    "O3",
+    "C16",
+    "C18",
+    "C19",
+    "C23"
+  ],
+  "smiles_from_ccd_graph": "O=C(Nc1cccc2c(=O)cc(-c3nnn[nH]3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+  "coordinate_max_absolute_error_angstrom": 0.0,
+  "bounds_angstrom": {
+    "min": [
+      37.493,
+      22.23,
+      48.544
+    ],
+    "max": [
+      43.516,
+      35.803,
+      63.271
+    ]
+  },
+  "historical_box_provisional": {
+    "center_angstrom": [
+      40.092,
+      28.287,
+      57.099
+    ],
+    "full_lengths_angstrom": [
+      30,
+      30,
+      30
+    ],
+    "all_reference_heavy_atoms_inside": true
+  },
+  "atoms": [
+    {
+      "name": "N1",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.779998779296875
+    },
+    {
+      "name": "N3",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.470001220703125
+    },
+    {
+      "name": "C4",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.54999923706055
+    },
+    {
+      "name": "C5",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.86000061035156
+    },
+    {
+      "name": "C6",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.2400016784668
+    },
+    {
+      "name": "C7",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.150001525878906
+    },
+    {
+      "name": "C8",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.65999984741211
+    },
+    {
+      "name": "C10",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.7400016784668
+    },
+    {
+      "name": "C13",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.290000915527344
+    },
+    {
+      "name": "C15",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 52.790000915527344
+    },
+    {
+      "name": "C17",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 55.369998931884766
+    },
+    {
+      "name": "C20",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 57.97999954223633
+    },
+    {
+      "name": "C21",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 58.45000076293945
+    },
+    {
+      "name": "C22",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 58.79999923706055
+    },
+    {
+      "name": "C24",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 58.7400016784668
+    },
+    {
+      "name": "C26",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.38999938964844
+    },
+    {
+      "name": "O1",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.720001220703125
+    },
+    {
+      "name": "C9",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.08000183105469
+    },
+    {
+      "name": "N4",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.310001373291016
+    },
+    {
+      "name": "N2",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.63999938964844
+    },
+    {
+      "name": "O2",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.93000030517578
+    },
+    {
+      "name": "C3",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.459999084472656
+    },
+    {
+      "name": "C2",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.529998779296875
+    },
+    {
+      "name": "C1",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.650001525878906
+    },
+    {
+      "name": "N",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.91999816894531
+    },
+    {
+      "name": "C",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.31999969482422
+    },
+    {
+      "name": "O",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.20000076293945
+    },
+    {
+      "name": "C11",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.029998779296875
+    },
+    {
+      "name": "C25",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.0099983215332
+    },
+    {
+      "name": "C14",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 48.970001220703125
+    },
+    {
+      "name": "C12",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 47.5099983215332
+    },
+    {
+      "name": "O3",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 50.61000061035156
+    },
+    {
+      "name": "C16",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 54.22999954223633
+    },
+    {
+      "name": "C18",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 56.650001525878906
+    },
+    {
+      "name": "C19",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 57.83000183105469
+    },
+    {
+      "name": "C23",
+      "occupancy": 1.0,
+      "b_iso_angstrom_squared": 58.97999954223633
+    }
+  ],
+  "limitations": [
+    "CCD protonation retained; not a physiological microstate assignment.",
+    "Reference SDF is separate from generated docking starting conformers.",
+    "No receptor preparation or local MolProbity calculation performed."
+  ]
+}

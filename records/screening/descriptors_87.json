@@ -1,0 +1,251 @@
+{
+  "generated_at_utc": "2026-12-04T21:00:38.799329+00:00",
+  "milestone": "M07",
+  "method": {
+    "implementation": "rdkit_descriptors_contrib_sascore_v1",
+    "admet_ml_status": "not_run_locally_pending_optional_tool_approval",
+    "pains_catalog": "FilterCatalogParams.FilterCatalogs.PAINS",
+    "brenk_catalog": "FilterCatalogParams.FilterCatalogs.BRENK",
+    "morgan_fingerprint": {
+      "type": "Morgan",
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "rules": {
+      "lipinski_ro5": "MW<=500, cLogP<=5, HBD<=5, HBA<=10 (pass allows <=1 violation)",
+      "veber": "RotBonds<=10 and TPSA<=140 A^2",
+      "egan": "TPSA<=131.6 A^2 and cLogP<=5.88",
+      "ghose": "160<=MW<=480, -0.4<=cLogP<=5.6, 40<=MR<=130, 20<=NumAtomsWithH<=70",
+      "muegge": "200<=MW<=600, -2<=cLogP<=5, TPSA<=150, Rings<=7, Carbons>4, Heteroatoms>1, RotBonds<=15, HBD<=5, HBA<=10"
+    }
+  },
+  "catalog_sizes": {
+    "pains_entries": 480,
+    "brenk_entries": 105
+  },
+  "inputs": {
+    "compound_library_csv": "records/curation/compound_library.csv",
+    "compound_library_csv_sha256": "1b136b9dc501b77ef84a2b52409aab0c91e1526423ea6cdbade90a67a5369726",
+    "molecular_states_csv": "records/screening/ligand_states_111.csv",
+    "screening_summary_csv": "records/screening/screening_87_vina_dry.csv"
+  },
+  "cohort_summary": {
+    "total_compounds": 87,
+    "plant_documented_compounds": 53,
+    "non_acyclic_murcko_scaffolds_all": 37,
+    "acyclic_compounds_all": 32,
+    "non_acyclic_murcko_scaffolds_plant_documented": 18,
+    "lipinski_pass_all": 85,
+    "lipinski_strict_0_viol_all": 64,
+    "veber_pass_all": 62,
+    "egan_pass_all": 76,
+    "ghose_pass_all": 40,
+    "muegge_pass_all": 24,
+    "pains_flagged_all": 1,
+    "brenk_flagged_all": 57,
+    "medchem_clean_all": 30,
+    "medchem_clean_plant_documented": 21,
+    "qed_median_all": 0.4579,
+    "sa_score_median_all": 2.5643
+  },
+  "top_pains_alerts": [
+    [
+      "anil_di_alk_A(478)",
+      1
+    ],
+    [
+      "azo_A(324)",
+      1
+    ]
+  ],
+  "top_brenk_alerts": [
+    [
+      "Aliphatic_long_chain",
+      35
+    ],
+    [
+      "isolated_alkene",
+      20
+    ],
+    [
+      "Michael_acceptor_1",
+      6
+    ],
+    [
+      "aldehyde",
+      6
+    ],
+    [
+      "Oxygen-nitrogen_single_bond",
+      5
+    ],
+    [
+      "nitro_group",
+      4
+    ],
+    [
+      "beta-keto/anhydride",
+      3
+    ],
+    [
+      "Sulfonic_acid_2",
+      3
+    ],
+    [
+      "phosphor",
+      1
+    ],
+    [
+      "diazo_group",
+      1
+    ],
+    [
+      "Sulfonic_acid_1",
+      1
+    ],
+    [
+      "N-nitroso",
+      1
+    ],
+    [
+      "iodine",
+      1
+    ],
+    [
+      "peroxide",
+      1
+    ],
+    [
+      "polyene",
+      1
+    ],
+    [
+      ">_2_ester_groups",
+      1
+    ],
+    [
+      "Michael_acceptor_4",
+      1
+    ],
+    [
+      "phenol_ester",
+      1
+    ]
+  ],
+  "top_murcko_scaffolds": [
+    {
+      "scaffold_smiles": "c1ccccc1",
+      "compound_count": 12
+    },
+    {
+      "scaffold_smiles": "c1ccoc1",
+      "compound_count": 4
+    },
+    {
+      "scaffold_smiles": "C1CCCCC1",
+      "compound_count": 3
+    },
+    {
+      "scaffold_smiles": "C1=C2CCCCC2[C@H]2CCC3CCC[C@H]3[C@@H]2C1",
+      "compound_count": 2
+    },
+    {
+      "scaffold_smiles": "C1CCCC1",
+      "compound_count": 2
+    },
+    {
+      "scaffold_smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[nH]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "C1CC[C@H]2CC[C@H]3[C@@H]4CCCC4CC[C@@H]3C2C1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "c1ccc2c(c1)CCCO2",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "C1=CC2(Cc3ccccc3N2)Oc2ccccc21",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "O=C1C[C@@H]2CC[C@H]3[C@@H]4CCCC4CC[C@@H]3C2CO1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "c1ccc(C[C@H]2CO[C@H](c3ccc(O[C@H]4CCCCO4)cc3)C2)cc1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "c1ccc(OCc2cc3ccccc3o2)cc1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "c1ccc(N=Nc2ccccc2)cc1",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "C=C1C(=O)OCCOC(=O)C(=C)C(=O)OCCOC1=O",
+      "compound_count": 1
+    },
+    {
+      "scaffold_smiles": "O=C(NCCOC12CC3CC(CC(C3)C1)C2)c1ccccc1",
+      "compound_count": 1
+    }
+  ],
+  "reference_pra": {
+    "code": "PRA",
+    "appendix_b_code": "PRA",
+    "source_name": "Pranlukast",
+    "pubchem_cid": "4887",
+    "documented_in_plants": "Reference",
+    "cid_name_match_flag": "matched_token",
+    "refined_state_id": "PRA_deprot",
+    "refined_formal_charge": "-1",
+    "refined_branch_rank": "1.0",
+    "refined_plant_documented_rank": "1.0",
+    "refined_median_top1_score_kcal_mol": -12.552,
+    "ligand_efficiency_kcal_mol_per_ha": 0.3487,
+    "lipophilic_ligand_efficiency_vina": 4.5752,
+    "canonical_smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[nH]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+    "formal_charge_parent": 0,
+    "mw_rdkit_da": 481.512,
+    "exact_mass_da": 481.175,
+    "clogp": 4.6271,
+    "tpsa_angstrom2": 123.0,
+    "hbd": 2,
+    "hba": 7,
+    "rotatable_bonds": 9,
+    "heavy_atoms": 36,
+    "total_atoms_with_h": 59,
+    "carbon_count": 27,
+    "heteroatom_count": 9,
+    "aromatic_rings": 5,
+    "aliphatic_rings": 0,
+    "ring_count": 5,
+    "fsp3": 0.1481,
+    "molar_refractivity": 134.9259,
+    "qed": 0.2944,
+    "sa_score": 2.4685,
+    "murcko_scaffold_smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[nH]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+    "murcko_generic_scaffold_smiles": "CC(CC1CCCC2C(C)CC(C3CCCC3)CC12)C1CCC(CCCCCC2CCCCC2)CC1",
+    "pains_alert_count": 0,
+    "pains_alerts": "",
+    "brenk_alert_count": 1,
+    "brenk_alerts": "Aliphatic_long_chain",
+    "medchem_clean_no_pains_brenk": false,
+    "lipinski_violations": 0,
+    "lipinski_pass": true,
+    "lipinski_strict_pass": true,
+    "veber_pass": true,
+    "egan_pass": true,
+    "ghose_pass": false,
+    "muegge_pass": true,
+    "morgan_tanimoto_to_pra": 1.0
+  },
+  "output_files": {
+    "csv": "records/screening/descriptors_87.csv",
+    "csv_sha256": "0d78e9a7ce02d35dfb7df0af45f8696e773d7c6003c829378ec5841de98d9c6b"
+  }
+}

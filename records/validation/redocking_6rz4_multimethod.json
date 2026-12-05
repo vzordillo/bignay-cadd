@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-04T15:35:06.058545+09:00",
+  "milestone": "Stage2_M04_Crystal_Redocking_Gate",
+  "reference_crystal_sdf": "inputs/reference/6rz4/knt_crystal.sdf",
+  "reference_crystal_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+  "posebusters_version": "0.6.5",
+  "acceptance_criteria": {
+    "median_top1_crystal_rmsd_angstrom_max": 2.0,
+    "all_seeds_basic_qc_pass": true,
+    "posebusters_pass_required_min_seeds": 4
+  },
+  "vina_baseline_reference": {
+    "median_top1_rmsd_angstrom": 0.7285,
+    "median_top1_score_kcal_mol": -12.012,
+    "posebusters_pass_count": 5,
+    "source_record": "records/redocking-6rz4-dry-summary.json"
+  },
+  "engines": {
+    "ad4": {
+      "protocol": "vina 1.2.7 --scoring ad4 --maps (exhaustiveness=32, num_modes=20, 5 seeds)",
+      "median_top1_score_kcal_mol": -12.946,
+      "median_top1_rmsd_angstrom": 1.8415,
+      "min_top1_rmsd_angstrom": 1.7993,
+      "max_top1_rmsd_angstrom": 3.8878,
+      "median_knt_phys_tanimoto": 0.4643,
+      "basic_qc_pass_count": 5,
+      "posebusters_pass_count": 5,
+      "gate_passed": true,
+      "seeds": [
+        {
+          "seed": 101,
+          "top1_score_kcal_mol": -12.946,
+          "top1_rmsd_angstrom": 1.8249,
+          "best_of_modes_rmsd_angstrom": 1.2148,
+          "best_of_modes_rank": 16,
+          "basic_qc_pass": true,
+          "knt_phys_tanimoto": 0.4444,
+          "key_anchor_residues": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253"
+          ],
+          "posebusters_pass": true,
+          "posebusters_failed_checks": [],
+          "posebusters_energy_ratio": 1.9483,
+          "elapsed_seconds": 694.973
+        },
+        {
+          "seed": 202,
+          "top1_score_kcal_mol": -13.002,
+          "top1_rmsd_angstrom": 1.7993,
+          "best_of_modes_rmsd_angstrom": 1.3937,
+          "best_of_modes_rank": 9,
+          "basic_qc_pass": true,
+          "knt_phys_tanimoto": 0.4643,
+          "key_anchor_residues": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253"
+          ],
+          "posebusters_pass": true,
+          "posebusters_failed_checks": [],
+          "posebusters_energy_ratio": 2.2198,
+          "elapsed_seconds": 674.628
+        },
+        {
+          "seed": 303,
+          "top1_score_kcal_mol": -12.911,
+          "top1_rmsd_angstrom": 3.8878,
+          "best_of_modes_rmsd_angstrom": 1.648,
+          "best_of_modes_rank": 5,
+          "basic_qc_pass": true,
+          "knt_phys_tanimoto": 0.5,
+          "key_anchor_residues": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:HIS256"
+          ],
+          "posebusters_pass": true,
+          "posebusters_failed_checks": [],
+          "posebusters_energy_ratio": 6.0725,
+          "elapsed_seconds": 697.354
+        },
+        {
+          "seed": 404,
+          "top1_score_kcal_mol": -12.938,
+          "top1_rmsd_angstrom": 1.8415,
+          "best_of_modes_rmsd_angstrom": 1.7047,
+          "best_of_modes_rank": 2,
+          "basic_qc_pass": true,
+          "knt_phys_tanimoto": 0.4815,
+          "key_anchor_residues": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253"
+          ],
+          "posebusters_pass": true,
+          "posebusters_failed_checks": [],
+          "posebusters_energy_ratio": 1.861,
+          "elapsed_seconds": 680.46
+        },
+        {
+          "seed": 505,
+          "top1_score_kcal_mol": -12.947,
+          "top1_rmsd_angstrom": 3.8837,
+          "best_of_modes_rmsd_angstrom": 1.7183,
+          "best_of_modes_rank": 3,
+          "basic_qc_pass": true,
+          "knt_phys_tanimoto": 0.4643,
+          "key_anchor_residues": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:HIS256"
+          ],
+          "posebusters_pass": true,
+          "posebusters_failed_checks": [],
+          "posebusters_energy_ratio": 2.0609,
+          "elapsed_seconds": 227.053
+        }
+      ]
+    },
+    "rxdock": {
+      "protocol": "rbdock 2013.1.1 (dock.prm, n_runs=50, legacy-V2000 charge encoding, 5 seeds)",
+      "score_inter_ranking": {
+        "median_top1_score_inter": -39.3577,
+        "median_top1_rmsd_angstrom": 4.5555,
+        "min_top1_rmsd_angstrom": 3.3067,
+        "max_top1_rmsd_angstrom": 4.8776,
+        "median_knt_phys_tanimoto": 0.4516,
+        "posebusters_pass_count": 5,
+        "gate_passed": false
+      },
+      "score_total_ranking": {
+        "median_top1_score_total": -54.6352,
+        "median_top1_rmsd_angstrom": 1.822,
+        "min_top1_rmsd_angstrom": 0.9789,
+        "max_top1_rmsd_angstrom": 4.2467,
+        "median_knt_phys_tanimoto": 0.5185,
+        "posebusters_pass_count": 5,
+        "gate_passed": true
+      },
+      "seeds": [
+        {
+          "seed": 101,
+          "top1_score_inter": -39.3577,
+          "top1_score_inter_total_score": -48.0077,
+          "top1_score_inter_rmsd_angstrom": 4.4676,
+          "top1_score_inter_basic_qc_pass": true,
+          "top1_score_inter_knt_phys_tanimoto": 0.4667,
+          "top1_score_inter_key_anchors": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:HIS256"
+          ],
+          "top1_score_inter_posebusters_pass": true,
+          "top1_score_inter_posebusters_failed": [],
+          "top1_score_total_value": -54.1441,
+          "top1_score_total_inter_value": -35.4123,
+          "top1_score_total_rmsd_angstrom": 1.822,
+          "top1_score_total_knt_phys_tanimoto": 0.5926,
+          "top1_score_total_posebusters_pass": true,
+          "top1_score_total_posebusters_failed": [],
+          "best_of_saved_modes_rmsd_angstrom": 1.4902,
+          "best_of_saved_modes_rank": 17,
+          "elapsed_seconds": 159.936,
+          "rxdock_warnings": []
+        },
+        {
+          "seed": 202,
+          "top1_score_inter": -39.1819,
+          "top1_score_inter_total_score": -44.2141,
+          "top1_score_inter_rmsd_angstrom": 4.8776,
+          "top1_score_inter_basic_qc_pass": true,
+          "top1_score_inter_knt_phys_tanimoto": 0.4828,
+          "top1_score_inter_key_anchors": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108"
+          ],
+          "top1_score_inter_posebusters_pass": true,
+          "top1_score_inter_posebusters_failed": [],
+          "top1_score_total_value": -54.6392,
+          "top1_score_total_inter_value": -36.9713,
+          "top1_score_total_rmsd_angstrom": 4.2467,
+          "top1_score_total_knt_phys_tanimoto": 0.4667,
+          "top1_score_total_posebusters_pass": true,
+          "top1_score_total_posebusters_failed": [],
+          "best_of_saved_modes_rmsd_angstrom": 1.4526,
+          "best_of_saved_modes_rank": 16,
+          "elapsed_seconds": 154.559,
+          "rxdock_warnings": []
+        },
+        {
+          "seed": 303,
+          "top1_score_inter": -37.4116,
+          "top1_score_inter_total_score": -42.3664,
+          "top1_score_inter_rmsd_angstrom": 3.3067,
+          "top1_score_inter_basic_qc_pass": true,
+          "top1_score_inter_knt_phys_tanimoto": 0.4444,
+          "top1_score_inter_key_anchors": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253",
+            "B:HIS256"
+          ],
+          "top1_score_inter_posebusters_pass": true,
+          "top1_score_inter_posebusters_failed": [],
+          "top1_score_total_value": -54.6352,
+          "top1_score_total_inter_value": -35.3252,
+          "top1_score_total_rmsd_angstrom": 2.1002,
+          "top1_score_total_knt_phys_tanimoto": 0.5185,
+          "top1_score_total_posebusters_pass": true,
+          "top1_score_total_posebusters_failed": [],
+          "best_of_saved_modes_rmsd_angstrom": 0.9661,
+          "best_of_saved_modes_rank": 16,
+          "elapsed_seconds": 152.429,
+          "rxdock_warnings": []
+        },
+        {
+          "seed": 404,
+          "top1_score_inter": -41.1384,
+          "top1_score_inter_total_score": -45.0058,
+          "top1_score_inter_rmsd_angstrom": 4.5555,
+          "top1_score_inter_basic_qc_pass": true,
+          "top1_score_inter_knt_phys_tanimoto": 0.4516,
+          "top1_score_inter_key_anchors": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253",
+            "B:HIS256"
+          ],
+          "top1_score_inter_posebusters_pass": true,
+          "top1_score_inter_posebusters_failed": [],
+          "top1_score_total_value": -54.8943,
+          "top1_score_total_inter_value": -34.4684,
+          "top1_score_total_rmsd_angstrom": 0.9789,
+          "top1_score_total_knt_phys_tanimoto": 0.6667,
+          "top1_score_total_posebusters_pass": true,
+          "top1_score_total_posebusters_failed": [],
+          "best_of_saved_modes_rmsd_angstrom": 0.9789,
+          "best_of_saved_modes_rank": 11,
+          "elapsed_seconds": 156.692,
+          "rxdock_warnings": []
+        },
+        {
+          "seed": 505,
+          "top1_score_inter": -39.7511,
+          "top1_score_inter_total_score": -51.2922,
+          "top1_score_inter_rmsd_angstrom": 4.6788,
+          "top1_score_inter_basic_qc_pass": true,
+          "top1_score_inter_knt_phys_tanimoto": 0.4194,
+          "top1_score_inter_key_anchors": [
+            "A:ARG79",
+            "A:TYR104",
+            "A:TYR108",
+            "B:ARG253",
+            "B:HIS256"
+          ],
+          "top1_score_inter_posebusters_pass": true,
+          "top1_score_inter_posebusters_failed": [],
+          "top1_score_total_value": -53.3603,
+          "top1_score_total_inter_value": -33.6391,
+          "top1_score_total_rmsd_angstrom": 1.5751,
+          "top1_score_total_knt_phys_tanimoto": 0.5185,
+          "top1_score_total_posebusters_pass": true,
+          "top1_score_total_posebusters_failed": [],
+          "best_of_saved_modes_rmsd_angstrom": 1.4924,
+          "best_of_saved_modes_rank": 16,
+          "elapsed_seconds": 107.111,
+          "rxdock_warnings": []
+        }
+      ]
+    }
+  }
+}

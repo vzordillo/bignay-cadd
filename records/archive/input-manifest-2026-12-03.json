@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-03T21:23:02.376949+09:00",
+  "retrieval_date": "2026-12-03",
+  "retrieval_timezone": "Asia/Tokyo",
+  "method": "curl --fail --location --max-time 45 URL -o PATH",
+  "files": [
+    {
+      "path": "inputs/raw/6rz4/6RZ4.cif",
+      "url": "https://files.rcsb.org/download/6RZ4.cif",
+      "sha256": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+      "bytes": 412929
+    },
+    {
+      "path": "inputs/raw/6rz4/KNT.cif",
+      "url": "https://files.rcsb.org/ligands/download/KNT.cif",
+      "sha256": "7e742b79582987eed2af1e39690da36746801d5419ffe787dd7f6dddb0cc38ba",
+      "bytes": 11371
+    },
+    {
+      "path": "inputs/raw/6rz4/6rz4_full_validation.pdf",
+      "url": "https://files.rcsb.org/validation/view/6rz4_full_validation.pdf",
+      "sha256": "7a39126197e497c44c6aec204151766ce3be8960d296332adbf71ca5d125dca6",
+      "bytes": 1996716
+    },
+    {
+      "path": "inputs/raw/pubchem/pilot-properties.json",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/4887,10140,5280794/property/IUPACName,MolecularFormula,MolecularWeight,InChIKey,SMILES/JSON",
+      "sha256": "1c3f4e7ac54ff8f45acca1fd98761a64dda870cb92149be52faf77aa0818cf8a",
+      "bytes": 1383
+    }
+  ],
+  "failed_requests": [
+    {
+      "url": "https://files.rcsb.org/pub/pdb/validation_reports/rz/6rz4/6rz4_full_validation.pdf",
+      "http_status": 404,
+      "resolution": "Used current report URL linked by RCSB entry page."
+    }
+  ],
+  "local_source": {
+    "filename": "Baylon-Dingil-Turla-2022-In-Silico-Structure-Based-Drug-Screening-of-Bignay-Phytochemicals-as-Potential-Inhibitors-of-Asthma-Related-Protein-CysLT1[3044].pdf",
+    "sha256": "24b311964f95620a0af703e86aca5e712a5c4a4d11c6a9484d85cf2a0dc9a9f5",
+    "source": "user-supplied local thesis",
+    "uploaded": false
+  }
+}

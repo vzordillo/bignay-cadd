@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-12-04T10:19:31.025754+09:00",
+  "milestone": "M04b_prep",
+  "target_accession": "Q9Y271",
+  "receptor_uniprot_match": "CLTR1_HUMAN (PDB: 6RZ4)",
+  "source": "PubChem BioAssay strict single-protein Q9Y271 (CysLT1R) + fastsubstructure monoacid decoys",
+  "pubchem_manifest": "records/pubchem-benchmark-manifest.json",
+  "cohort_property_matching": {
+    "active_diverse": {
+      "count": 25,
+      "mw_median": 490.56,
+      "clogp_median": 5.7,
+      "hbd_median": 2.0,
+      "hba_median": 5.0,
+      "rot_bonds_median": 8.0,
+      "formal_charge_set": [
+        -1
+      ],
+      "max_morgan_to_actives_max": 1.0
+    },
+    "matched_decoy": {
+      "count": 125,
+      "mw_median": 484.54,
+      "clogp_median": 5.66,
+      "hbd_median": 2.0,
+      "hba_median": 5.0,
+      "rot_bonds_median": 8.0,
+      "formal_charge_set": [
+        -1
+      ],
+      "max_morgan_to_actives_max": 0.3289
+    },
+    "confirmed_inactive": {
+      "count": 37,
+      "mw_median": 409.41,
+      "clogp_median": 4.35,
+      "hbd_median": 1.0,
+      "hba_median": 4.0,
+      "rot_bonds_median": 6.0,
+      "formal_charge_set": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "max_morgan_to_actives_max": 0.6567
+    }
+  },
+  "zafirlukast_cid_5717_in_actives": true,
+  "montelukast_cid_5281040_in_actives": true,
+  "fallback_uff_count": 0,
+  "max_roundtrip_drift_angstrom": 0.000866,
+  "library_csv": "records/enrichment_benchmark_library.csv",
+  "library_csv_sha256": "16342e75d9eaba359a6c5a51773fe288d31faf677206e856a7064628dc02d53e"
+}

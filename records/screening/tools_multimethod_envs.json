@@ -1,0 +1,40 @@
+{
+  "recorded_at": "2026-12-04T14:54:15.235056+09:00",
+  "milestone": "Stage2_Tools_Installation",
+  "core_bignay_unchanged": {
+    "numpy": "1.26.4",
+    "rdkit": "2026.09.3",
+    "meeko": "0.8.0"
+  },
+  "engines": {
+    "autodock4_via_vina_ad4": {
+      "autogrid_env": "tools/ad4-env",
+      "platform": "osx-arm64",
+      "autogrid_binary": "tools/ad4-env/bin/autogrid4",
+      "autogrid_version": "AutoGrid 4.2.7.x ",
+      "autogrid_sha256": "d59f3701954390e50195915ca8b43b8abfbbc568000d01acaf5145f4fa8f6430",
+      "vina_binary": "tools/vina/1.2.7/vina",
+      "vina_version": "AutoDock Vina v1.2.7",
+      "vina_sha256": "823c2bbacf26d72183861322345f0a89736aca66c8e81054c66f93af5ad623f1",
+      "conda_snapshot": "environment/ad4-env-conda-list.txt",
+      "conda_snapshot_sha256": "7212c3d7209f8019ddb115455842078fc9d4acfff385072035d005238334c10a",
+      "scoring_mode": "ad4 (AutoDock4.2 force field with precomputed AutoGrid4 affinity/electrostatic/desolvation maps)"
+    },
+    "rxdock": {
+      "rxdock_env": "tools/rxdock-env",
+      "platform": "osx-64 (via macOS Rosetta 2)",
+      "rbcavity_wrapper": "tools/rxdock-env/bin/rbcavity",
+      "rbdock_wrapper": "tools/rxdock-env/bin/rbdock",
+      "rbdock_real_binary": "tools/rxdock-env/share/rxdock-2013.1.1_148c5bd1-1/bin/rbdock",
+      "rbdock_real_sha256": "6286d299e8058117f2542f86b296939149ca761bb652ff2b679b7344d1f17bfc",
+      "rbcavity_real_sha256": "0bcf60feddf35a6b4b4f04ccaf22436ef899ac4c14914a114ddffa3419b941e4",
+      "rxdock_version": "Executable:\trbdock/0.1.0",
+      "openbabel_binary": "tools/rxdock-env/bin/obabel",
+      "openbabel_version": "Open Babel 2.3.90 -- May 10 2017 -- 09:45:52",
+      "openbabel_sha256": "096864a45fc8af9c5b8650f665c87a0770f53576367e99c47381f7751d1d3b79",
+      "conda_snapshot": "environment/rxdock-env-conda-list.txt",
+      "conda_snapshot_sha256": "844e3fa10d972c80af2f886a2c78871722cb18787c2c810f6d39583b7c92e232",
+      "scoring_mode": "RbtMasterSF (empirical vdW + polar H-bond/electrostatic + desolvation/cavity + rotational entropy; independent GA+MC+Simplex search)"
+    }
+  }
+}

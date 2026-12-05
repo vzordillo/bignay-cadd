@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-03T22:17:13.784185+09:00",
+  "status": "rejected_pending_correction",
+  "structure": "inputs/prepared/6rz4/refined-sidechains-draft.pdb",
+  "structure_sha256": "9197cd934314ada69fc1ff82ea0f6b3c19d1725c2fa53bd8798723b3f026477f",
+  "evidence_source": "User-executed marimo checks and outputs supplied in this conversation; contact and connectivity calculations were not rerun when saving this record.",
+  "integrity_checks": {
+    "missing_original_atoms": [],
+    "maximum_original_atom_displacement_angstrom": 0.0,
+    "cross_chain_backbone_bonds": [],
+    "all_coordinates_finite": true
+  },
+  "sidechain_connectivity_checks": [
+    {
+      "working_residue": "A:16",
+      "missing_expected_bonds": []
+    },
+    {
+      "working_residue": "A:20",
+      "missing_expected_bonds": []
+    },
+    {
+      "working_residue": "B:265",
+      "missing_expected_bonds": []
+    }
+  ],
+  "short_contact_screen": {
+    "cutoff_angstrom": 2.0,
+    "excluded_covalent_separation_bonds": 3,
+    "scope": "protein pairs involving at least one added atom",
+    "contacts": [
+      {
+        "atom_1": "A:ASP16:OD1",
+        "atom_2": "A:ALA12:O",
+        "distance_angstrom": 1.41
+      },
+      {
+        "atom_1": "B:LYS265:NZ",
+        "atom_2": "B:PHE259:CE2",
+        "distance_angstrom": 1.61
+      },
+      {
+        "atom_1": "A:ASP20:OD2",
+        "atom_2": "A:THR17:O",
+        "distance_angstrom": 1.867
+      }
+    ],
+    "is_molprobity": false
+  },
+  "reason": "Three short nonbonded contacts require correction.",
+  "next_step": "Targeted side-chain correction followed by independent geometry and clash assessment; do not use this draft for docking."
+}

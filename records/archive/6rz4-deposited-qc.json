@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source": "downloaded wwPDB validation report; not locally calculated",
+  "report_date": "2026-03-10",
+  "report_pdf": "inputs/raw/6rz4/6rz4_full_validation.pdf",
+  "molprobity_version_as_reported": "4-5-2 with Phenix2.0",
+  "clashscore": 2,
+  "clashscore_pdf_page": 9,
+  "ramachandran": {
+    "analyzed": 393,
+    "favored": 387,
+    "allowed": 6,
+    "outliers": 0,
+    "pdf_page": 10
+  },
+  "rotamers": {
+    "analyzed": 307,
+    "rotameric": 297,
+    "outliers": 10,
+    "pdf_page": 10
+  },
+  "KNT": {
+    "chain": "A",
+    "residue": 2001,
+    "heavy_atoms_modeled": 36,
+    "heavy_atoms_expected": 36,
+    "RSCC": 0.91,
+    "RSR": 0.12,
+    "b_factor_min_median_p95_max_angstrom_squared": [
+      47,
+      48,
+      58,
+      58
+    ],
+    "atoms_occupancy_below_0_9": 0,
+    "density_pdf_page": 21,
+    "geometry_outliers": {
+      "bond_lengths": 1,
+      "bond_angles": 9,
+      "torsions": 2,
+      "geometry_pdf_pages": [
+        12,
+        13,
+        14
+      ]
+    }
+  },
+  "local_molprobity_status": "not_run",
+  "post_preparation_qc_status": "not_run; receptor not prepared"
+}

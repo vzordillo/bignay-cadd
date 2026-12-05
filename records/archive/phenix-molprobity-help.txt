@@ -1,0 +1,426 @@
+
+**Starting phenix.molprobity **
+
+Usage: phenix.molprobity model.pdb [data.mtz] [options ...]
+
+Run comprehensive MolProbity validation plus R-factor calculation (if data
+supplied).
+
+
+Full parameters:
+  input {
+    xray_data {
+      file_name = None
+      labels = None
+      high_resolution = None
+      low_resolution = None
+      twin_law = None
+      outliers_rejection = True
+      french_wilson_scale = True
+      french_wilson {
+        max_bins = 60
+        min_bin_size = 40
+      }
+      sigma_fobs_rejection_criterion = None
+      sigma_iobs_rejection_criterion = None
+      ignore_all_zeros = True
+      force_anomalous_flag_to_be_equal_to = None
+      convert_to_non_anomalous_if_ratio_pairs_lone_less_than_threshold = 0.5
+      r_free_flags {
+        file_name = None
+        label = None
+        required = True
+        test_flag_value = None
+        ignore_r_free_flags = False
+        disable_suitability_test = False
+        ignore_pdb_hexdigest = False
+        generate = False
+        fraction = 0.1
+        max_free = 2000
+        lattice_symmetry_max_delta = 5
+        use_lattice_symmetry = True
+        use_dataman_shells = False
+        n_shells = 20
+      }
+    }
+    unmerged_data {
+      file_name = None
+      labels = None
+      use_internal_variance = True
+    }
+    pdb {
+      file_name = None
+    }
+    monomers {
+      file_name = None
+    }
+    maps {
+      map_file_name = None
+      d_min = None
+      map_coefficients_file_name = None
+      map_coefficients_label = None
+    }
+    sequence = None
+    scattering_table = wk1995 it1992 *n_gaussian neutron electron
+    wavelength = None
+    energy = None
+    use_experimental_phases = False
+    skip_twin_detection = False
+    twin_law = Auto
+  }
+  pdb_interpretation {
+    restraints_library {
+      cdl = Auto
+      include_modified_amino_acid_in_cdl = False
+      mcl = True
+      cis_pro_eh99 = True
+      omega_cdl = False
+      cdl_nucleotides {
+        enable = False
+        esd = *phenix csd
+        factor = 2
+      }
+      cdl_svl = False
+      rdl = False
+      rdl_selection = *all TRP
+      hpdl = False
+      ddw {
+        enable = False
+        bond_weighting = True
+        angle_weighting = False
+      }
+      user_supplied {
+        path = None
+        action = *pre post
+      }
+    }
+    sort_atoms = True
+    use_ncs_to_build_restraints = True
+    show_restraints_histograms = True
+    flip_symmetric_amino_acids = True
+    superpose_ideal_ligand = *None all SF4 F3S DVT
+    disable_uc_volume_vs_n_atoms_check = False
+    allow_polymer_cross_special_position = False
+    correct_hydrogens = True
+    secondary_structure {
+      protein {
+        enabled = True
+        search_method = *ksdssp from_ca cablam
+        distance_ideal_n_o = 2.9
+        distance_cut_n_o = 3.5
+        remove_outliers = True
+        restrain_hbond_angles = True
+        helix {
+          serial_number = None
+          helix_identifier = None
+          enabled = True
+          selection = None
+          helix_type = *alpha pi 3_10 unknown
+          sigma = 0.05
+          slack = 0
+          top_out = False
+          angle_sigma_scale = 1
+          angle_sigma_set = None
+          hbond {
+            donor = None
+            acceptor = None
+          }
+        }
+        sheet {
+          enabled = True
+          first_strand = None
+          sheet_id = None
+          strand {
+            selection = None
+            sense = parallel antiparallel *unknown
+            bond_start_current = None
+            bond_start_previous = None
+          }
+          sigma = 0.05
+          slack = 0
+          top_out = False
+          angle_sigma_scale = 1
+          angle_sigma_set = None
+          hbond {
+            donor = None
+            acceptor = None
+          }
+        }
+      }
+      nucleic_acid {
+        enabled = True
+        hbond_distance_cutoff = 3.4
+        scale_bonds_sigma = 1
+        base_pair {
+          enabled = True
+          base1 = None
+          base2 = None
+          saenger_class = 0
+          restrain_planarity = False
+          planarity_sigma = 0.176
+          restrain_hbonds = True
+          restrain_hb_angles = True
+          restrain_parallelity = True
+          parallelity_target = 0
+          parallelity_sigma = 0.0335
+        }
+        stacking_pair {
+          enabled = True
+          base1 = None
+          base2 = None
+          angle = 0
+          sigma = 0.027
+        }
+      }
+      ss_by_chain = True
+      from_ca_conservative = False
+      max_rmsd = 1
+      use_representative_chains = True
+      max_representative_chains = 100
+      enabled = False
+    }
+    c_beta_restraints = True
+    reference_coordinate_restraints {
+      enabled = False
+      exclude_outliers = True
+      selection = all
+      sigma = 0.2
+      limit = 1
+      top_out = False
+      reference_is_average_alt_confs = False
+    }
+    automatic_restraints {
+      side_chain_parallelity = False
+    }
+    automatic_linking {
+      link_all = False
+      link_none = False
+      link_metals = Auto
+      link_residues = True
+      link_amino_acid_rna_dna = False
+      link_carbohydrates = True
+      link_ligands = True
+      link_small_molecules = False
+      metal_coordination_cutoff = 3
+      amino_acid_bond_cutoff = 1.9
+      inter_residue_bond_cutoff = 2.2
+      buffer_for_second_row_elements = 0.5
+      carbohydrate_bond_cutoff = 1.99
+      ligand_bond_cutoff = 1.99
+      small_molecule_bond_cutoff = 1.98
+      exclude_hydrogens_from_bonding_decisions = False
+    }
+    include_in_automatic_linking {
+      selection_1 = None
+      selection_2 = None
+      bond_cutoff = 4.5
+    }
+    exclude_from_automatic_linking {
+      selection_1 = None
+      selection_2 = None
+    }
+    use_neutron_distances = False
+    recognize_capping_h = True
+    apply_cis_trans_specification {
+      cis_trans_mod = cis *trans
+      residue_selection = None
+    }
+    apply_cif_restraints {
+      restraints_file_name = None
+      residue_selection = None
+    }
+    apply_cif_modification {
+      data_mod = None
+      residue_selection = None
+    }
+    apply_cif_link {
+      data_link = None
+      residue_selection_1 = None
+      residue_selection_2 = None
+    }
+    disulfide_bond_exclusions_selection_string = None
+    exclusion_distance_cutoff = 3
+    link_distance_cutoff = 3
+    disulfide_distance_cutoff = 3
+    add_angle_and_dihedral_restraints_for_disulfides = True
+    dihedral_function_type = *determined_by_sign_of_periodicity \
+                             all_sinusoidal all_harmonic
+    chir_volume_esd = 0.2
+    peptide_link {
+      ramachandran_restraints = False
+      cis_threshold = 45
+      apply_all_trans = False
+      discard_omega = False
+      discard_psi_phi = True
+      apply_peptide_plane = False
+      omega_esd_override_value = None
+      rama_weight = 1
+      scale_allowed = 1
+      rama_potential = *oldfield emsley
+      oldfield {
+        esd = 10
+        weight_scale = 1
+        dist_weight_max = 10
+        weight = None
+        plot_cutoff = 0.027
+      }
+      rama_selection = None
+      restrain_rama_outliers = True
+      restrain_rama_allowed = True
+      restrain_allowed_outliers_with_emsley = False
+    }
+    ramachandran_plot_restraints {
+      enabled = False
+      favored = *oldfield emsley emsley8k phi_psi_2
+      allowed = *oldfield emsley emsley8k phi_psi_2
+      outlier = *oldfield emsley emsley8k phi_psi_2
+      selection = None
+      inject_emsley8k_into_oldfield_favored = True
+      oldfield {
+        weight = 0
+        weight_scale = 0.01
+        distance_weight_min = 2
+        distance_weight_max = 10
+        plot_cutoff = 0.027
+      }
+      emsley {
+        weight = 1
+        scale_allowed = 1
+      }
+      emsley8k {
+        weight_favored = 5
+        weight_allowed = 10
+        weight_outlier = 10
+      }
+      phi_psi_2 {
+        favored_strategy = *closest highest_probability random \
+                           weighted_random
+        allowed_strategy = *closest highest_probability random \
+                           weighted_random
+        outlier_strategy = *closest highest_probability random \
+                           weighted_random
+      }
+    }
+    max_reasonable_bond_distance = 50
+    nonbonded_distance_cutoff = None
+    default_vdw_distance = 1
+    min_vdw_distance = 1
+    nonbonded_buffer = 1
+    nonbonded_weight = None
+    const_shrink_donor_acceptor = 0
+    const_shrink_hydrogen_acceptor = 0.6
+    vdw_1_4_factor = 0.8
+    min_distance_sym_equiv = 0.5
+    custom_nonbonded_symmetry_exclusions = None
+    translate_cns_dna_rna_residue_names = None
+    proceed_with_excessive_length_bonds = False
+    rna_sugar_pucker_analysis {
+      bond_min_distance = 1.2
+      bond_max_distance = 1.8
+      epsilon_range_min = 155
+      epsilon_range_max = 310
+      delta_range_2p_min = 129
+      delta_range_2p_max = 162
+      delta_range_3p_min = 65
+      delta_range_3p_max = 104
+      p_distance_c1p_outbound_line_2p_max = 2.9
+      o3p_distance_c1p_outbound_line_2p_max = 2.4
+      bond_detection_distance_tolerance = 0.5
+      enable = True
+    }
+    show_histogram_slots {
+      bond_lengths = 5
+      nonbonded_interaction_distances = 5
+      bond_angle_deviations_from_ideal = 5
+      dihedral_angle_deviations_from_ideal = 5
+      chiral_volume_deviations_from_ideal = 5
+    }
+    show_max_items {
+      not_linked = 5
+      bond_restraints_sorted_by_residual = 5
+      nonbonded_interactions_sorted_by_model_distance = 5
+      bond_angle_restraints_sorted_by_residual = 5
+      dihedral_angle_restraints_sorted_by_residual = 3
+      chirality_restraints_sorted_by_residual = 3
+      planarity_restraints_sorted_by_residual = 3
+      residues_with_excluded_nonbonded_symmetry_interactions = 12
+      fatal_problem_max_lines = 10
+    }
+    ncs_group {
+      reference = None
+      selection = None
+    }
+    ncs_search {
+      enabled = False
+      exclude_selection = element H or element D or water
+      chain_similarity_threshold = 0.85
+      chain_max_rmsd = 2
+      residue_match_radius = 4
+      try_shortcuts = False
+      minimum_number_of_atoms_in_copy = 3
+      validate_user_supplied_groups = True
+    }
+    clash_guard {
+      nonbonded_distance_threshold = None
+      max_number_of_distances_below_threshold = 100
+      max_fraction_of_distances_below_threshold = 0.1
+    }
+    stop_for_unknowns = False
+  }
+  molprobity {
+    outliers_only = True
+    keep_hydrogens = Auto
+    min_cc_two_fofc = 0.8
+    n_bins = 10
+    use_pdb_header_resolution_cutoffs = False
+    count_anomalous_pairs_separately = False
+    rotamer_library = 500 *8000
+    flags {
+      clashscore = True
+      ramalyze = True
+      omegalyze = True
+      rotalyze = True
+      cbetadev = True
+      nqh = True
+      rna = True
+      model_stats = True
+      restraints = True
+      rfactors = True
+      real_space = True
+      waters = True
+      seq = True
+      xtriage = False
+    }
+    ligand_selection = None
+  }
+  polygon {
+    database_file_name = None
+    keys_to_show = *r_work *r_free pdb_header_r_work pdb_header_r_free \
+                   r_work_cutoffs r_free_cutoffs completeness_in_range \
+                   completeness_d_min_inf completeness_6A_inf *adp_mean_all \
+                   adp_min_all adp_max_all wilson_b solvent_content_via_mask \
+                   *bond_rmsd bond_max_deviation *angle_rmsd \
+                   angle_max_deviation dihedral_rmsd dihedral_max_deviation \
+                   planarity_rmsd planarity_max_deviation chirality_rmsd \
+                   chirality_max_deviation rama_favored rama_allowed \
+                   rama_outliers rotamer_outliers *clashscore
+    number_of_histogram_slots = 10
+  }
+  output {
+    quiet = False
+    probe_dots = True
+    kinemage = False
+    percentiles = False
+    coot = True
+    maps = Auto
+    map_options {
+      fill_missing_f_obs = True
+      exclude_free_r_reflections = False
+    }
+    prefix = None
+    pickle = False
+    wxplots = False
+    gui_dir = None
+    job_title = None
+  }
+

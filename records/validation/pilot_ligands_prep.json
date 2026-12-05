@@ -1,0 +1,900 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:52:03.485148+09:00",
+  "status": "pilot_ligands_prepared_and_roundtrip_verified",
+  "source_csv": "records/curation/pilot_compounds.csv",
+  "source_csv_sha256": "1777947918ce06d664d12818f993268d4802046cabb46a81ff394fe00c0a04f8",
+  "reference_crystal_sdf": "inputs/reference/6rz4/knt_crystal.sdf",
+  "reference_crystal_sha256_verified": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+  "crystal_coordinates_used_for_prep": false,
+  "tool_versions": {
+    "rdkit": "2026.09.3",
+    "meeko": "0.8.0"
+  },
+  "states": [
+    {
+      "parent_code": "PRA",
+      "parent_name": "Pranlukast",
+      "pubchem_cid": 4887,
+      "state_id": "PRA_deprot",
+      "role": "primary_refined_physiological_pH7_4",
+      "target_ph": 7.4,
+      "expected_formal_charge": -1,
+      "smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[n-]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+      "rationale": "Pranlukast 5-substituted tetrazole has reported pKa ~4.9 and is predominantly anionic tetrazolate (-1) at physiological pH 7.4.",
+      "input_validation": {
+        "heavy_atom_count": 36,
+        "formal_charge": -1,
+        "fragment_count": 1,
+        "canonical_isomeric_smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[n-]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+        "assigned_chiral_center_count": 0
+      },
+      "conformer_generation": {
+        "method": "RDKit ETKDGv3",
+        "seed": 20261204,
+        "num_confs_requested": 20,
+        "force_field": "MMFF94",
+        "fallback_used": false,
+        "max_iters": 1000,
+        "converged_count": 20,
+        "selected_conf_id": 18,
+        "selected_energy_kcal_mol": 68.414757,
+        "conformer_table": [
+          {
+            "conf_id": 0,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 72.072031
+          },
+          {
+            "conf_id": 1,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 72.472452
+          },
+          {
+            "conf_id": 2,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 70.358811
+          },
+          {
+            "conf_id": 3,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 90.041469
+          },
+          {
+            "conf_id": 4,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 73.214917
+          },
+          {
+            "conf_id": 5,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 94.872208
+          },
+          {
+            "conf_id": 6,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 72.96805
+          },
+          {
+            "conf_id": 7,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 68.563116
+          },
+          {
+            "conf_id": 8,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 68.883088
+          },
+          {
+            "conf_id": 9,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 69.948182
+          },
+          {
+            "conf_id": 10,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 68.762754
+          },
+          {
+            "conf_id": 11,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 70.70572
+          },
+          {
+            "conf_id": 12,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 72.626367
+          },
+          {
+            "conf_id": 13,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 70.063733
+          },
+          {
+            "conf_id": 14,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 68.608536
+          },
+          {
+            "conf_id": 15,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 70.669726
+          },
+          {
+            "conf_id": 16,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 71.035977
+          },
+          {
+            "conf_id": 17,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 70.439208
+          },
+          {
+            "conf_id": 18,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 68.414757
+          },
+          {
+            "conf_id": 19,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 91.955937
+          }
+        ]
+      },
+      "artifacts": {
+        "sdf": "inputs/prepared/ligands/pilot_5/PRA_deprot.sdf",
+        "sdf_sha256": "7e137ae18d90f25bd609769be451727ebe4957d1785b524dc769bc4be6321db8",
+        "pdbqt": "inputs/prepared/ligands/pilot_5/PRA_deprot.pdbqt",
+        "pdbqt_sha256": "73066fadbc8ab62c1baf2d5e928406eac45fc1edbc251b17ed450799e6993a66"
+      },
+      "roundtrip_verification": {
+        "smiles_preserved": true,
+        "formal_charge_preserved": -1,
+        "heavy_atom_count": 36,
+        "rmsd_heavy_angstrom": 0.000498,
+        "max_heavy_atom_drift_angstrom": 0.000768
+      },
+      "initial_rmsd_vs_knt_crystal_before_docking": {
+        "rmsd_heavy_symmetry_angstrom": 75.240654,
+        "rmsd_strict_graph_angstrom": null,
+        "max_heavy_atom_displacement_angstrom": 79.708385,
+        "mapping_mode": "protonation_normalized_topology",
+        "protonation_mismatch": true,
+        "strict_match_count": 0,
+        "topology_match_count": 8,
+        "numpy_max_discrepancy_angstrom": 0.0,
+        "best_mapping_first5": [
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            4,
+            22
+          ]
+        ]
+      }
+    },
+    {
+      "parent_code": "PRA",
+      "parent_name": "Pranlukast",
+      "pubchem_cid": 4887,
+      "state_id": "PRA_neutral",
+      "role": "historical_sensitivity_neutral_state",
+      "target_ph": null,
+      "expected_formal_charge": 0,
+      "smiles": "C1=CC=C(C=C1)CCCCOC2=CC=C(C=C2)C(=O)NC3=CC=CC4=C3OC(=CC4=O)C5=NNN=N5",
+      "rationale": "Neutral 1H-tetrazole cached PubChem structure retained explicitly for historical-branch sensitivity against neutral docking inputs.",
+      "input_validation": {
+        "heavy_atom_count": 36,
+        "formal_charge": 0,
+        "fragment_count": 1,
+        "canonical_isomeric_smiles": "O=C(Nc1cccc2c(=O)cc(-c3nn[nH]n3)oc12)c1ccc(OCCCCc2ccccc2)cc1",
+        "assigned_chiral_center_count": 0
+      },
+      "conformer_generation": {
+        "method": "RDKit ETKDGv3",
+        "seed": 20261204,
+        "num_confs_requested": 20,
+        "force_field": "MMFF94",
+        "fallback_used": false,
+        "max_iters": 1000,
+        "converged_count": 20,
+        "selected_conf_id": 9,
+        "selected_energy_kcal_mol": 83.504481,
+        "conformer_table": [
+          {
+            "conf_id": 0,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.741059
+          },
+          {
+            "conf_id": 1,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 86.571068
+          },
+          {
+            "conf_id": 2,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.484674
+          },
+          {
+            "conf_id": 3,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.10914
+          },
+          {
+            "conf_id": 4,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 98.456646
+          },
+          {
+            "conf_id": 5,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.540095
+          },
+          {
+            "conf_id": 6,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 85.965025
+          },
+          {
+            "conf_id": 7,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 85.902769
+          },
+          {
+            "conf_id": 8,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 85.125086
+          },
+          {
+            "conf_id": 9,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 83.504481
+          },
+          {
+            "conf_id": 10,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 94.534763
+          },
+          {
+            "conf_id": 11,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 85.620076
+          },
+          {
+            "conf_id": 12,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.103249
+          },
+          {
+            "conf_id": 13,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 86.117248
+          },
+          {
+            "conf_id": 14,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 85.901956
+          },
+          {
+            "conf_id": 15,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 94.965423
+          },
+          {
+            "conf_id": 16,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 92.968549
+          },
+          {
+            "conf_id": 17,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 96.357171
+          },
+          {
+            "conf_id": 18,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 95.432535
+          },
+          {
+            "conf_id": 19,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 84.922244
+          }
+        ]
+      },
+      "artifacts": {
+        "sdf": "inputs/prepared/ligands/pilot_5/PRA_neutral.sdf",
+        "sdf_sha256": "79fbaf56ac201ed05833fee93e6e642f71210f04944da869c09c43c4374b0590",
+        "pdbqt": "inputs/prepared/ligands/pilot_5/PRA_neutral.pdbqt",
+        "pdbqt_sha256": "3afee0e4c023920b1146bb76c262d20c5c9c390cf5fd0391f22729848a4f9fac"
+      },
+      "roundtrip_verification": {
+        "smiles_preserved": true,
+        "formal_charge_preserved": 0,
+        "heavy_atom_count": 36,
+        "rmsd_heavy_angstrom": 0.000525,
+        "max_heavy_atom_drift_angstrom": 0.000735
+      },
+      "initial_rmsd_vs_knt_crystal_before_docking": {
+        "rmsd_heavy_symmetry_angstrom": 76.540425,
+        "rmsd_strict_graph_angstrom": 76.540425,
+        "max_heavy_atom_displacement_angstrom": 84.012787,
+        "mapping_mode": "strict_and_topology",
+        "protonation_mismatch": false,
+        "strict_match_count": 8,
+        "topology_match_count": 8,
+        "numpy_max_discrepancy_angstrom": 0.0,
+        "best_mapping_first5": [
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            35
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            34
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "parent_code": "GLC",
+      "parent_name": "Glycocholic acid",
+      "pubchem_cid": 10140,
+      "state_id": "GLC_deprot",
+      "role": "primary_refined_physiological_pH7_4",
+      "target_ph": 7.4,
+      "expected_formal_charge": -1,
+      "smiles": "C[C@H](CCC(=O)NCC(=O)[O-])[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C",
+      "rationale": "Glycocholic acid glycine terminal carboxylic acid (pKa ~3.8-4.4) is predominantly deprotonated carboxylate (-1) at physiological pH 7.4, preserving all 11 chiral centers.",
+      "input_validation": {
+        "heavy_atom_count": 33,
+        "formal_charge": -1,
+        "fragment_count": 1,
+        "canonical_isomeric_smiles": "C[C@H](CCC(=O)NCC(=O)[O-])[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C",
+        "assigned_chiral_center_count": 11
+      },
+      "conformer_generation": {
+        "method": "RDKit ETKDGv3",
+        "seed": 20261204,
+        "num_confs_requested": 20,
+        "force_field": "MMFF94",
+        "fallback_used": false,
+        "max_iters": 1000,
+        "converged_count": 20,
+        "selected_conf_id": 4,
+        "selected_energy_kcal_mol": 115.47055,
+        "conformer_table": [
+          {
+            "conf_id": 0,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 138.156607
+          },
+          {
+            "conf_id": 1,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 132.653394
+          },
+          {
+            "conf_id": 2,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 139.433594
+          },
+          {
+            "conf_id": 3,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 143.700227
+          },
+          {
+            "conf_id": 4,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 115.47055
+          },
+          {
+            "conf_id": 5,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 123.215464
+          },
+          {
+            "conf_id": 6,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 139.522658
+          },
+          {
+            "conf_id": 7,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 134.749949
+          },
+          {
+            "conf_id": 8,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 138.270733
+          },
+          {
+            "conf_id": 9,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 133.225287
+          },
+          {
+            "conf_id": 10,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 140.862819
+          },
+          {
+            "conf_id": 11,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 133.440084
+          },
+          {
+            "conf_id": 12,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 132.748531
+          },
+          {
+            "conf_id": 13,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 127.949688
+          },
+          {
+            "conf_id": 14,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 157.235216
+          },
+          {
+            "conf_id": 15,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 136.847989
+          },
+          {
+            "conf_id": 16,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 133.233189
+          },
+          {
+            "conf_id": 17,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 138.463667
+          },
+          {
+            "conf_id": 18,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 140.811914
+          },
+          {
+            "conf_id": 19,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 133.22105
+          }
+        ]
+      },
+      "artifacts": {
+        "sdf": "inputs/prepared/ligands/pilot_5/GLC_deprot.sdf",
+        "sdf_sha256": "22cf1133ac56d2e117c90c7749a9744bab84752bc57469bd48158bbf61135b39",
+        "pdbqt": "inputs/prepared/ligands/pilot_5/GLC_deprot.pdbqt",
+        "pdbqt_sha256": "59c6a46ef9d31802da4d997ae0371436ff6f007b9a308da11b1a62671c672a09"
+      },
+      "roundtrip_verification": {
+        "smiles_preserved": true,
+        "formal_charge_preserved": -1,
+        "heavy_atom_count": 33,
+        "rmsd_heavy_angstrom": 0.000491,
+        "max_heavy_atom_drift_angstrom": 0.000735
+      }
+    },
+    {
+      "parent_code": "GLC",
+      "parent_name": "Glycocholic acid",
+      "pubchem_cid": 10140,
+      "state_id": "GLC_neutral",
+      "role": "historical_sensitivity_neutral_state",
+      "target_ph": null,
+      "expected_formal_charge": 0,
+      "smiles": "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C",
+      "rationale": "Neutral carboxylic acid cached PubChem structure retained explicitly for historical sensitivity comparison.",
+      "input_validation": {
+        "heavy_atom_count": 33,
+        "formal_charge": 0,
+        "fragment_count": 1,
+        "canonical_isomeric_smiles": "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C",
+        "assigned_chiral_center_count": 11
+      },
+      "conformer_generation": {
+        "method": "RDKit ETKDGv3",
+        "seed": 20261204,
+        "num_confs_requested": 20,
+        "force_field": "MMFF94",
+        "fallback_used": false,
+        "max_iters": 1000,
+        "converged_count": 20,
+        "selected_conf_id": 4,
+        "selected_energy_kcal_mol": 78.99505,
+        "conformer_table": [
+          {
+            "conf_id": 0,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 100.182556
+          },
+          {
+            "conf_id": 1,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 100.545081
+          },
+          {
+            "conf_id": 2,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 90.615422
+          },
+          {
+            "conf_id": 3,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 99.17761
+          },
+          {
+            "conf_id": 4,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 78.99505
+          },
+          {
+            "conf_id": 5,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 90.816667
+          },
+          {
+            "conf_id": 6,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 107.406401
+          },
+          {
+            "conf_id": 7,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 90.638396
+          },
+          {
+            "conf_id": 8,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 92.119267
+          },
+          {
+            "conf_id": 9,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 101.882853
+          },
+          {
+            "conf_id": 10,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 86.081436
+          },
+          {
+            "conf_id": 11,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 91.599332
+          },
+          {
+            "conf_id": 12,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 96.12337
+          },
+          {
+            "conf_id": 13,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 87.587709
+          },
+          {
+            "conf_id": 14,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 97.139697
+          },
+          {
+            "conf_id": 15,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 91.156603
+          },
+          {
+            "conf_id": 16,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 94.113994
+          },
+          {
+            "conf_id": 17,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 101.193462
+          },
+          {
+            "conf_id": 18,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 90.719454
+          },
+          {
+            "conf_id": 19,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 101.083603
+          }
+        ]
+      },
+      "artifacts": {
+        "sdf": "inputs/prepared/ligands/pilot_5/GLC_neutral.sdf",
+        "sdf_sha256": "c50006ba192df9164db42f07d9e4070764c57088a001d3179ec855140544b726",
+        "pdbqt": "inputs/prepared/ligands/pilot_5/GLC_neutral.pdbqt",
+        "pdbqt_sha256": "a6b66597dace178b3854449ad8f8178e4a89976b64d68f86900e72908f193b35"
+      },
+      "roundtrip_verification": {
+        "smiles_preserved": true,
+        "formal_charge_preserved": 0,
+        "heavy_atom_count": 33,
+        "rmsd_heavy_angstrom": 0.000511,
+        "max_heavy_atom_drift_angstrom": 0.000755
+      }
+    },
+    {
+      "parent_code": "STI",
+      "parent_name": "Stigmasterol",
+      "pubchem_cid": 5280794,
+      "state_id": "STI_neutral",
+      "role": "primary_and_historical_neutral_state",
+      "target_ph": 7.4,
+      "expected_formal_charge": 0,
+      "smiles": "CC[C@H](/C=C/[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C",
+      "rationale": "Stigmasterol contains only an aliphatic secondary alcohol (pKa > 15) and remains neutral at pH 7.4.",
+      "input_validation": {
+        "heavy_atom_count": 30,
+        "formal_charge": 0,
+        "fragment_count": 1,
+        "canonical_isomeric_smiles": "CC[C@H](/C=C/[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC=C4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C)C(C)C",
+        "assigned_chiral_center_count": 9
+      },
+      "conformer_generation": {
+        "method": "RDKit ETKDGv3",
+        "seed": 20261204,
+        "num_confs_requested": 20,
+        "force_field": "MMFF94",
+        "fallback_used": false,
+        "max_iters": 1000,
+        "converged_count": 20,
+        "selected_conf_id": 2,
+        "selected_energy_kcal_mol": 105.926403,
+        "conformer_table": [
+          {
+            "conf_id": 0,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 108.314307
+          },
+          {
+            "conf_id": 1,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 112.862904
+          },
+          {
+            "conf_id": 2,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 105.926403
+          },
+          {
+            "conf_id": 3,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 120.331431
+          },
+          {
+            "conf_id": 4,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 109.704035
+          },
+          {
+            "conf_id": 5,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 110.815705
+          },
+          {
+            "conf_id": 6,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 112.710091
+          },
+          {
+            "conf_id": 7,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 113.455726
+          },
+          {
+            "conf_id": 8,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 117.476366
+          },
+          {
+            "conf_id": 9,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 115.377095
+          },
+          {
+            "conf_id": 10,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 110.068316
+          },
+          {
+            "conf_id": 11,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 114.596652
+          },
+          {
+            "conf_id": 12,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 111.402105
+          },
+          {
+            "conf_id": 13,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 113.376557
+          },
+          {
+            "conf_id": 14,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 118.968449
+          },
+          {
+            "conf_id": 15,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 117.443852
+          },
+          {
+            "conf_id": 16,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 115.541828
+          },
+          {
+            "conf_id": 17,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 115.12535
+          },
+          {
+            "conf_id": 18,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 118.526363
+          },
+          {
+            "conf_id": 19,
+            "converged": true,
+            "opt_status_code": 0,
+            "energy_kcal_mol": 114.540395
+          }
+        ]
+      },
+      "artifacts": {
+        "sdf": "inputs/prepared/ligands/pilot_5/STI_neutral.sdf",
+        "sdf_sha256": "2128fbf71627aa43a45f66b8356987ec9645bd1174a64bcdd51c1de0b8c7cd53",
+        "pdbqt": "inputs/prepared/ligands/pilot_5/STI_neutral.pdbqt",
+        "pdbqt_sha256": "f99932f02f8cbbcaa80ff7abfd06ee8f5bc853474059171ef25ac79f64850b2a"
+      },
+      "roundtrip_verification": {
+        "smiles_preserved": true,
+        "formal_charge_preserved": 0,
+        "heavy_atom_count": 30,
+        "rmsd_heavy_angstrom": 0.000515,
+        "max_heavy_atom_drift_angstrom": 0.000707
+      }
+    }
+  ]
+}

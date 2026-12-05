@@ -1,0 +1,74 @@
+{
+  "generated_at_utc": "2026-12-04T14:53:10.676032+09:00",
+  "milestone": "Stage2_AD4_Maps",
+  "autogrid_executable": "tools/ad4-env/bin/autogrid4",
+  "autogrid_sha256": "d59f3701954390e50195915ca8b43b8abfbbc568000d01acaf5145f4fa8f6430",
+  "receptor_pdbqt": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdbqt",
+  "receptor_pdbqt_sha256": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+  "grid_settings": {
+    "center_angstrom": [
+      40.092,
+      28.287,
+      57.099
+    ],
+    "npts": [
+      80,
+      80,
+      80
+    ],
+    "spacing_angstrom": 0.375,
+    "box_size_angstrom": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "smooth_angstrom": 0.5,
+    "dielectric": -0.1465,
+    "receptor_types": [
+      "A",
+      "C",
+      "HD",
+      "N",
+      "NA",
+      "OA",
+      "SA"
+    ],
+    "ligand_types": [
+      "A",
+      "Br",
+      "C",
+      "Cl",
+      "F",
+      "HD",
+      "I",
+      "N",
+      "NA",
+      "OA",
+      "P",
+      "S",
+      "SA"
+    ]
+  },
+  "maps_prefix": "inputs/prepared/receptor_6rz4/ad4_maps_dry/receptor_6rz4_dry",
+  "gpf_sha256": "22f9b5210da0c48ec97ec0a148d3cced57b29397543eb06ccb1a29987cfe456f",
+  "glg_sha256": "53105c66502507e185f6426924795c2b0f23be4b70590a115e5b82c4618c00a8",
+  "map_files_sha256": {
+    "receptor_6rz4_dry.A.map": "bd2717c2d5a3b67f31cb43c2d03b3e354b13e737a81c8826b93547fc1eddaedc",
+    "receptor_6rz4_dry.Br.map": "7f4b2c582bcd3fa806c8c90aa717e271e57e4c1e41a9a5607bc01b137264bcdf",
+    "receptor_6rz4_dry.C.map": "cfd88d6bbcd501e9d25b059589a6865735623e15d06670d94f01176e8efc719f",
+    "receptor_6rz4_dry.Cl.map": "a5ddf9be9651b831167f60a5e3cfb39cf6caf1e34f9239433ac6833470d57ee1",
+    "receptor_6rz4_dry.F.map": "ad261427651033e268e6fdcbb0439d39e61015075ada4f4ac02245244a53afe2",
+    "receptor_6rz4_dry.HD.map": "1195ddbdff88544ea1fa21eeb556579e4cb94c342d1503e83122a1a607bf6e1c",
+    "receptor_6rz4_dry.I.map": "7a40ff2b096e87ae9f0b191c2114f4edc95348b2d1747555c755eeae8a4dc363",
+    "receptor_6rz4_dry.N.map": "94f9d55e0c56aa83233b48855da0394b5efb5ab92e65b904e52d7b8b621a2a33",
+    "receptor_6rz4_dry.NA.map": "757aab569faf453bba03516c0c8c0f5f0a643c13a522b4e4ea22940756e01cde",
+    "receptor_6rz4_dry.OA.map": "1bd5c96bb0bcd1840e6e1a72dc5efea3585c6e5d10f378a527d39d6d7bbcb0fa",
+    "receptor_6rz4_dry.P.map": "9af631a51bc667c6b1c1f57c82e0e36cbdfdf6ef2391c53b5307d22b8fa1af04",
+    "receptor_6rz4_dry.S.map": "9b5c8ba09e07596e815b353a0c661cc07f011e29dc65dc8f2363ed92413b9adb",
+    "receptor_6rz4_dry.SA.map": "71d1d20ccf61d0b4114c7f9e365c67cbadc5ef95d22c64d3855f93ae3ce4e428",
+    "receptor_6rz4_dry.e.map": "b3a0e5ae2cb31a18abcfa6e46a136aa773799bdb773c81a73c890c6edf074725",
+    "receptor_6rz4_dry.d.map": "520ca83e49e0f7d129a64a8957c657ae9c0a6c2b72a6a2feccf3561dcf67ab0d",
+    "receptor_6rz4_dry.maps.fld": "457be6dab17aa5a7ace58c15048268f2c1f35bc98fa2852709687249140ebcd2",
+    "receptor_6rz4_dry.maps.xyz": "75c9bb3cffe95d695495f657c323eab50a67afb2edd9d5a0f5d6d2079bf86bfe"
+  }
+}

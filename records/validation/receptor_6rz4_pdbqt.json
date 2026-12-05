@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:49:33.978456+09:00",
+  "status": "accepted_receptor_pdbqt_exports_ready_for_redocking",
+  "meeko_version": "0.8.0",
+  "meeko_method": "Polymer.from_pdb_string + ResidueChemTemplates.create_from_defaults + MoleculePreparation() + PDBQTWriterLegacy.write_from_polymer (ProDy-free)",
+  "raw_cif": "inputs/raw/6rz4/6RZ4.cif",
+  "raw_cif_sha256": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+  "decisions_record": "records/validation/receptor_6rz4_protonation_policy.json",
+  "decisions_sha256": "f40902738fa2a050ddaf0e1d3bee74a2009d9e7959b5e0a3cf14363d81750fe6",
+  "notes": [
+    "Meeko 0.8.0 assigns AD4 atom type SA to all divalent [SX2] sulfurs (including CYX disulfides at A:14, A:96, A:173, B:267, free CYS thiols, and MET thioethers) per meeko/data/params/ad4_types.json.",
+    "C-terminal carboxylate oxygens O/OXT on A:LYS222 and B:GLY300 are graph-equivalent in Meeko CLYS/CGLY templates; exact coordinate multisets match with 0.000 A drift.",
+    "Bridging waters HOH W:2106 and W:2111 use Meeko HOH template atom names OW/HW1/HW2 with exact coordinate parity (<= 0.001 A) against 6RZ4.cif O and QC PDB TIP3P hydrogens."
+  ],
+  "models": {
+    "dry": {
+      "label": "dry",
+      "input_qc_pdb": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdb",
+      "input_qc_pdb_sha256": "99340bce6e9663b6973209e10d94617ecdeef61fa772a72addf74c10e6c573a5",
+      "output_pdbqt": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdbqt",
+      "output_pdbqt_sha256": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+      "valid_residue_count": 288,
+      "ignored_monomer_count": 0,
+      "total_pdbqt_atoms": 2802,
+      "heavy_atom_count": 2317,
+      "polar_hydrogen_count": 485,
+      "ad4_type_counts": {
+        "A": 280,
+        "C": 1258,
+        "HD": 485,
+        "N": 360,
+        "NA": 10,
+        "OA": 386,
+        "SA": 23
+      },
+      "net_gasteiger_template_charge": 14.0,
+      "template_assignments": {
+        "A:11": "NSER",
+        "A:222": "CLYS",
+        "B:225": "NLEU",
+        "B:300": "CGLY",
+        "A:14": "CYX",
+        "A:15": "HID",
+        "A:173": "CYX",
+        "A:185": "HID",
+        "A:190": "HIE",
+        "A:53": "HIE",
+        "A:69": "ASH",
+        "A:85": "HIE",
+        "A:96": "CYX",
+        "B:228": "HIE",
+        "B:250": "HID",
+        "B:256": "HIE",
+        "B:258": "HIE",
+        "B:261": "HID",
+        "B:267": "CYX"
+      },
+      "max_heavy_coord_drift_vs_qc_pdb_angstrom": 0.0,
+      "max_exp_coord_drift_vs_6rz4_cif_angstrom": 0.0,
+      "ash69_hd2_coord_drift_vs_qc_pdb_angstrom": 0.0,
+      "symmetric_carboxylate_name_swaps_with_identical_coords": [
+        "A:222.O",
+        "B:300.O"
+      ],
+      "water_checks": {
+        "applicable": false
+      },
+      "checks": {
+        "zero_ignored_monomers": true,
+        "rigid_only_zero_flex_blocks": true,
+        "valid_residue_count_exact": true,
+        "heavy_atom_count_exact": true,
+        "zero_nonpolar_unmerged_hydrogens": true,
+        "max_heavy_drift_vs_qc_le_0_001": true,
+        "max_exp_drift_vs_cif_le_0_001": true,
+        "cyx_disulfides_sa_no_hg": true,
+        "free_cys_thiol_sa_plus_hd": true,
+        "ash69_hd2_preserved": true,
+        "hid_4_tautomers_verified": true,
+        "hie_6_tautomers_verified": true,
+        "termini_nh3_and_coo_verified": true,
+        "bridging_waters_verified": true
+      }
+    },
+    "waters": {
+      "label": "waters",
+      "input_qc_pdb": "inputs/prepared/receptor_6rz4/receptor_6rz4_waters.pdb",
+      "input_qc_pdb_sha256": "023fcd7989a4be56dc2f2657ae6a45ac5f6d196350e769ea2571d446591c4a55",
+      "output_pdbqt": "inputs/prepared/receptor_6rz4/receptor_6rz4_waters.pdbqt",
+      "output_pdbqt_sha256": "46ed4b6d2267a297c1de33ba73d997f3e45bc674579405eea5c281a9e34ea55f",
+      "valid_residue_count": 290,
+      "ignored_monomer_count": 0,
+      "total_pdbqt_atoms": 2808,
+      "heavy_atom_count": 2319,
+      "polar_hydrogen_count": 489,
+      "ad4_type_counts": {
+        "A": 280,
+        "C": 1258,
+        "HD": 489,
+        "N": 360,
+        "NA": 10,
+        "OA": 388,
+        "SA": 23
+      },
+      "net_gasteiger_template_charge": 14.0,
+      "template_assignments": {
+        "A:11": "NSER",
+        "A:222": "CLYS",
+        "B:225": "NLEU",
+        "B:300": "CGLY",
+        "A:14": "CYX",
+        "A:15": "HID",
+        "A:173": "CYX",
+        "A:185": "HID",
+        "A:190": "HIE",
+        "A:53": "HIE",
+        "A:69": "ASH",
+        "A:85": "HIE",
+        "A:96": "CYX",
+        "B:228": "HIE",
+        "B:250": "HID",
+        "B:256": "HIE",
+        "B:258": "HIE",
+        "B:261": "HID",
+        "B:267": "CYX"
+      },
+      "max_heavy_coord_drift_vs_qc_pdb_angstrom": 0.0,
+      "max_exp_coord_drift_vs_6rz4_cif_angstrom": 0.0,
+      "ash69_hd2_coord_drift_vs_qc_pdb_angstrom": 0.0,
+      "symmetric_carboxylate_name_swaps_with_identical_coords": [
+        "A:222.O",
+        "B:300.O"
+      ],
+      "water_checks": {
+        "applicable": true,
+        "water_types_ok": true,
+        "max_water_o_drift_vs_cif_angstrom": 0.0,
+        "max_water_h_drift_vs_qc_angstrom": 0.0
+      },
+      "checks": {
+        "zero_ignored_monomers": true,
+        "rigid_only_zero_flex_blocks": true,
+        "valid_residue_count_exact": true,
+        "heavy_atom_count_exact": true,
+        "zero_nonpolar_unmerged_hydrogens": true,
+        "max_heavy_drift_vs_qc_le_0_001": true,
+        "max_exp_drift_vs_cif_le_0_001": true,
+        "cyx_disulfides_sa_no_hg": true,
+        "free_cys_thiol_sa_plus_hd": true,
+        "ash69_hd2_preserved": true,
+        "hid_4_tautomers_verified": true,
+        "hie_6_tautomers_verified": true,
+        "termini_nh3_and_coo_verified": true,
+        "bridging_waters_verified": true
+      }
+    }
+  }
+}

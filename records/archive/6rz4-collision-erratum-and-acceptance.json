@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T01:34:03+09:00",
+  "scope": "Erratum retracting the first heavy-atom QC pass and predeclaring tightened acceptance criteria for fixing three colliding reconstructed side chains; does not establish docking readiness.",
+  "defined_before_rebuilding": true,
+  "retracted_artifact": "inputs/prepared/6rz4/refined-heavy-atoms-qc.pdb",
+  "retracted_artifact_sha256": "9f065ecd72ebe3e096c24679ed81cba3700dc3f564aa7b261465b475d0685574",
+  "retracted_qc_record": "records/6rz4-rebuilt-candidate-qc.json",
+  "retracted_qc_record_sha256": "b7b8ed96761eeab6d0fe8f2176446f6159974178a8e321f237335553c1bb6eb4",
+  "erratum_findings": {
+    "colliding_residues": [
+      {
+        "chain": "B",
+        "residue": 265,
+        "resname": "LYS",
+        "nearest_knt_distance_angstrom": 10.41,
+        "summary": "Reconstructed B:LYS265.NZ interpenetrates B:PHE259 aromatic ring (CD1 1.097 A, CE1 1.251 A, CG 1.426 A, CZ 1.646 A; CE-CE2 1.624 A); Reduce added 0 HZ atoms (10/13 hydrogens)."
+      },
+      {
+        "chain": "A",
+        "residue": 59,
+        "resname": "GLN",
+        "nearest_knt_distance_angstrom": 22.145,
+        "summary": "Reconstructed A:GLN59.OE1 collides with A:SER56.CB at 1.535 A (A:SER56.CA at 2.203 A)."
+      },
+      {
+        "chain": "A",
+        "residue": 183,
+        "resname": "LYS",
+        "nearest_knt_distance_angstrom": 6.288,
+        "summary": "Reconstructed pocket-adjacent A:LYS183.NZ collides with B:LEU260.CB at 1.536 A; Reduce added only 1 HZ atom (11/13 hydrogens)."
+      }
+    ],
+    "phenix_warning_signs": {
+      "molprobity_out": "outputs/qc/phenix-2.3-6249/rotamer-rebuild-coupled-001/molprobity.out",
+      "molprobity_out_sha256": "9eef62a8b2a2f314ac7b8990b5b38dbd95fea5e51945044d0e9d8d4bc975b0e8",
+      "molprobity_log": "outputs/qc/phenix-2.3-6249/rotamer-rebuild-coupled-001/molprobity.log",
+      "molprobity_log_sha256": "f90500b22f2aa370c61649ff0c029278f8c65eca8af3aa71481fb15acfbe66e7",
+      "min_nonbonded_distance_angstrom": 1.535,
+      "misc_bond_rmsd_angstrom": 0.2472,
+      "misc_bond_z": 11.89,
+      "misc_bond_count": 2,
+      "additional_bonds_simple": 2,
+      "custom_bonds_simple": 2
+    },
+    "root_cause": "scripts/rebuild_sidechains_hydrogen_aware.py omitted heavy-atom prescreen metrics from candidate ranking, allowing Reduce/Probe distance-based covalent bonding (<1.6-1.8 A) to suppress clash reporting and report 0 local clashes; scripts/assess_rebuilt_candidate.py lacked independent chemical-graph heavy-atom distance/overlap, Phenix Misc. bond, Min Nonbonded Distance, and Reduce hydrogen-completeness checks."
+  },
+  "starting_model": "outputs/receptor_preparation/rotamer-rebuild-coupled-001/candidate.pdb",
+  "starting_model_sha256": "9f065ecd72ebe3e096c24679ed81cba3700dc3f564aa7b261465b475d0685574",
+  "prior_acceptance_record": "records/6rz4-coupled-rebuilding.json",
+  "targets": [
+    {
+      "chain": "A",
+      "residue": 59,
+      "resname": "GLN",
+      "moving_atoms": [
+        "CG",
+        "CD",
+        "OE1",
+        "NE2"
+      ],
+      "anchors": [
+        "N",
+        "CA",
+        "CB"
+      ]
+    },
+    {
+      "chain": "A",
+      "residue": 183,
+      "resname": "LYS",
+      "moving_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "anchors": [
+        "CB",
+        "CG",
+        "CD"
+      ]
+    },
+    {
+      "chain": "B",
+      "residue": 265,
+      "resname": "LYS",
+      "moving_atoms": [
+        "CG",
+        "CD",
+        "CE",
+        "NZ"
+      ],
+      "anchors": [
+        "N",
+        "CA",
+        "CB"
+      ]
+    }
+  ],
+  "requirements": {
+    "experimental_atoms": "All 2217 coordinates unchanged (0.0 A max displacement vs both refined-sidechains-draft.pdb and raw 6RZ4.cif); identical source atom identities and two chain segments.",
+    "new_atom_geometry": "No reported bond/angle/dihedral/chirality/planarity outliers involving reconstructed atoms above 4 sigma.",
+    "rebuilt_rotamers": "No rotamer outlier among any of the 29 reconstructed residues using installed Phenix Top8000 classification; favored preferred, allowed documented.",
+    "clashes": "No unresolved serious all-atom overlap >0.4 angstrom involving reconstructed atoms or QC-generated hydrogens in reconstructed residues; preserve and identify inherited fixed-region contacts.",
+    "no_chemical_graph_heavy_atom_collisions": "Zero non-1-2/1-3/1-4 heavy-atom pairs involving reconstructed atoms (against all protein heavy atoms and crystal KNT heavy atoms) with vdw_overlap > 0.4 A or distance < 2.5 A.",
+    "no_spurious_phenix_misc_bonds": "misc_bond_count == 0 in molprobity.out, and additional_bonds_simple == 0 and custom_bonds_simple == 0 in molprobity.log (only genuine Cys disulfides allowed).",
+    "min_nonbonded_distance_acceptable": "Min Nonbonded Distance >= 2.2 A in molprobity.out.",
+    "complete_reduce_hydrogens": "Zero missing or anomalous Reduce hydrogens across all 288 residues (accounting for chain N-termini and disulfide cysteines).",
+    "global_metrics": "Report all metrics; clashscore must not worsen from all98 baseline 9.58; zero Ramachandran outliers.",
+    "scope_limits": "No loop rebuilding, terminal OXT additions, changes to experimental atoms, or affinity claims."
+  },
+  "inherited_findings_policy": "Seven rotamer outliers in entirely fixed residues and fixed-coordinate backbone geometry outliers are not automatically corrected. Retain explicit exceptions and inspect pocket relevance.",
+  "candidate_generation": "Ideal Phenix residue geometry anchored strictly on fixed parent atoms; library rotamers with local torsion offsets for A:GLN59 and B:LYS265; full 5-degree (chi3, chi4) scan for A:LYS183; hard chemical-graph heavy-atom collision filter before H-inclusive prescreen and exact Reduce/Probe + hydrogen-completeness verification."
+}

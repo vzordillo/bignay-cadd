@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-04T15:02:30.117598+09:00",
+  "milestone": "Stage2_RxDock_Receptor_And_Cavity",
+  "source_qc_pdb": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdb",
+  "source_qc_pdb_sha256": "99340bce6e9663b6973209e10d94617ecdeef61fa772a72addf74c10e6c573a5",
+  "reference_crystal_sdf": "inputs/reference/6rz4/knt_crystal.sdf",
+  "reference_crystal_sdf_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+  "receptor_mol2": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.mol2",
+  "receptor_mol2_sha256": "647dff4dfdc9081dba18bd7d49b5ef2fbbc1eae3d1e4c5712e0e935288e1447d",
+  "rxdock_prm": "inputs/prepared/receptor_6rz4/rxdock_cavity_dry.prm",
+  "rxdock_prm_sha256": "34639c20c1f5198c6c9de3a22c3b27107d841c926a14193ef4548b3e5d3a73d6",
+  "rxdock_cavity_as": "inputs/prepared/receptor_6rz4/rxdock_cavity_dry.as",
+  "rxdock_cavity_as_sha256": "7f25e3c30521561debe84356424c72264ba70583d20f7f85b37bd707a1e2abeb",
+  "rbcavity_log": "inputs/prepared/receptor_6rz4/rxdock_cavity_dry.log",
+  "mol2_summary": {
+    "num_atoms": 4705,
+    "num_heavy_atoms": 2317,
+    "num_hydrogens": 2388,
+    "num_bonds": 4768,
+    "num_residues": 288,
+    "net_amber14_charge": 14.0,
+    "disulfide_bridges": [
+      "A:CYS173-A:CYS96",
+      "B:CYS267-A:CYS14"
+    ],
+    "asp69_protonated_neutral": true,
+    "sybyl_atom_type_counts": {
+      "C.2": 321,
+      "C.3": 930,
+      "C.ar": 280,
+      "C.cat": 7,
+      "H": 2388,
+      "N.2": 10,
+      "N.4": 20,
+      "N.am": 307,
+      "N.pl3": 33,
+      "O.2": 308,
+      "O.3": 52,
+      "O.co2": 26,
+      "S.3": 23
+    },
+    "sybyl_bond_type_counts": {
+      "1": 3802,
+      "2": 308,
+      "am": 307,
+      "ar": 351
+    },
+    "max_exp_heavy_coord_drift_vs_6rz4_cif_angstrom": 0.0
+  },
+  "cavity_summary": {
+    "mapper": "RbtLigandSiteMapper",
+    "radius_angstrom": 6.0,
+    "small_sphere_angstrom": 1.0,
+    "min_volume_angstrom3": 100,
+    "max_cavities": 1,
+    "gridstep_angstrom": 0.5,
+    "receptor_flex_angstrom": 3.0,
+    "total_cavity_volume_angstrom3": 1490.75,
+    "site_descriptor_line": null
+  }
+}

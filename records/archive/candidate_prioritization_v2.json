@@ -1,0 +1,257 @@
+{
+  "generated_at_utc": "2026-12-04T14:35:55.559272+09:00",
+  "milestone": "M08b_ConsolidatedRankingV2",
+  "pose_qc_summary_clarified": {
+    "m06_basic_geometric_steric_qc": "555/555 top-1 poses across 111 states (valence, bond/angle vs conformer, aromatic flatness, heavy-atom clash)",
+    "posebusters_0_6_5_dock_strict_qc": "112/135 evaluated poses (92/111 on seed-101; 74/87 refined pH 7.4 states pass seed-101; PRA_deprot and EBC_neutral pass 5/5 seeds)",
+    "refined_states_failing_posebusters_seed101_count": 13,
+    "top20_refined_states_failing_posebusters_seed101": [
+      {
+        "code": "DBA",
+        "state_id": "DBA_deprot",
+        "refined_branch_rank": 15.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 183.7593
+      },
+      {
+        "code": "STI",
+        "state_id": "STI_neutral",
+        "refined_branch_rank": 4.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 2152.0537
+      },
+      {
+        "code": "UBS",
+        "state_id": "UBS_deprot",
+        "refined_branch_rank": 16.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 213.3626
+      }
+    ],
+    "all_refined_states_failing_posebusters_seed101": [
+      {
+        "code": "DBA",
+        "state_id": "DBA_deprot",
+        "refined_branch_rank": 15.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 183.7593
+      },
+      {
+        "code": "STI",
+        "state_id": "STI_neutral",
+        "refined_branch_rank": 4.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 2152.0537
+      },
+      {
+        "code": "EDC",
+        "state_id": "EDC_neutral",
+        "refined_branch_rank": 58.0,
+        "pb_failed_checks_seed101": [
+          "internal_steric_clash"
+        ],
+        "pb_energy_ratio_seed101": 4.97
+      },
+      {
+        "code": "UBS",
+        "state_id": "UBS_deprot",
+        "refined_branch_rank": 16.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 213.3626
+      },
+      {
+        "code": "AHP",
+        "state_id": "AHP_zwitter",
+        "refined_branch_rank": 25.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 125.5588
+      },
+      {
+        "code": "HPL",
+        "state_id": "HPL_deprot",
+        "refined_branch_rank": 30.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 107.9261
+      },
+      {
+        "code": "MHD",
+        "state_id": "MHD_neutral",
+        "refined_branch_rank": 43.0,
+        "pb_failed_checks_seed101": [
+          "internal_steric_clash",
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 395.5833
+      },
+      {
+        "code": "HAD",
+        "state_id": "HAD_deprot",
+        "refined_branch_rank": 44.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 210.5279
+      },
+      {
+        "code": "DEC",
+        "state_id": "DEC_deprot",
+        "refined_branch_rank": 56.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 1757.7097
+      },
+      {
+        "code": "MLN",
+        "state_id": "MLN_neutral",
+        "refined_branch_rank": 27.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 130.2884
+      },
+      {
+        "code": "MLE",
+        "state_id": "MLE_neutral",
+        "refined_branch_rank": 37.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 337.9368
+      },
+      {
+        "code": "DDS",
+        "state_id": "DDS_deprot",
+        "refined_branch_rank": 46.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 202.5493
+      },
+      {
+        "code": "HXO",
+        "state_id": "HXO_neutral",
+        "refined_branch_rank": 86.0,
+        "pb_failed_checks_seed101": [
+          "internal_energy"
+        ],
+        "pb_energy_ratio_seed101": 111.9631
+      }
+    ]
+  },
+  "provisional_shortlist_summary": {
+    "label": "provisional_unauthenticated_shortlist (requires authentic-standard LC-MS/MS botanical confirmation and experimental CysLT1R assay)",
+    "count": 1,
+    "entries": [
+      {
+        "code": "EBC",
+        "source_name": "Ethyl 5-methoxy-2-[(4-methoxyphenoxy)methyl]-1-benzofuran-3-carboxylate",
+        "refined_state_id": "EBC_neutral",
+        "refined_branch_rank": 9.0,
+        "literature_source_paper": "Yelliantty_2022_Table2_HPLC_DAD_ESI_MS",
+        "literature_source_row": "27",
+        "literature_analytical_method": "HPLC-DAD-ESI-MS (tentative MS library match; no authentic standard)",
+        "literature_source_metric": "reported_MW=356.126",
+        "literature_had_similar_to_qualifier": "False",
+        "literature_provenance_tier": "tentative_ms_library_match_unauthenticated",
+        "legacy_keyword_flag": "phytochemical_or_volatile_or_lipid_candidate",
+        "median_top1_score_kcal_mol": -8.772,
+        "waters_median_top1_kcal_mol": -8.998,
+        "delta_waters_minus_dry_kcal_mol": -0.226,
+        "w2111_hbond_seeds": 5,
+        "m06_basic_qc_pass_seeds": 5,
+        "posebusters_seed101_pass": true,
+        "posebusters_pass_ratio": "5/5",
+        "posebusters_seed101_failed_checks": "",
+        "posebusters_seed101_energy_ratio": 1.9846,
+        "posebusters_seed101_vol_overlap": 0.003722,
+        "consensus_tanimoto_all_vs_knt": 0.4615,
+        "prolif_consensus_tanimoto_vs_knt": "0.4",
+        "knt_polar_anchor_overlap_count": 4,
+        "top1_cluster1_occupancy": 1.0,
+        "qed": 0.591,
+        "sa_score": 2.0735,
+        "medchem_clean_no_pains_brenk": "True",
+        "pareto_layer_all86": "1",
+        "pareto_layer_unexcluded67": "1",
+        "admet_hia": 1.0,
+        "admet_bioavail": 0.7874,
+        "admet_cyp3a4": 0.8428,
+        "admet_herg": 0.5921,
+        "admet_ames": 0.1289,
+        "admet_dili": 0.8634,
+        "admet_clintox": 0.0224,
+        "m04b_v2_matched_vina_kcal_mol": -8.752,
+        "m04b_v2_pct_beating_human_actives": 0.0,
+        "m04b_v2_pct_beating_monoacid_decoys": 7.3,
+        "m04b_v2_pct_beating_neutral_ebc_decoys": 48.0,
+        "provisional_unauthenticated_shortlist_pass": true
+      }
+    ],
+    "reference_pra": {
+      "code": "PRA",
+      "source_name": "Pranlukast",
+      "refined_state_id": "PRA_deprot",
+      "refined_branch_rank": 1.0,
+      "literature_source_paper": "reference_clinical_control",
+      "literature_source_row": "",
+      "literature_analytical_method": "FDA/PMDA-approved CysLT1R antagonist (6RZ4 co-crystal KNT)",
+      "literature_source_metric": "",
+      "literature_had_similar_to_qualifier": "False",
+      "literature_provenance_tier": "clinical_reference_control",
+      "legacy_keyword_flag": "reference_drug",
+      "median_top1_score_kcal_mol": -12.552,
+      "waters_median_top1_kcal_mol": -13.248,
+      "delta_waters_minus_dry_kcal_mol": -0.696,
+      "w2111_hbond_seeds": 5,
+      "m06_basic_qc_pass_seeds": 5,
+      "posebusters_seed101_pass": true,
+      "posebusters_pass_ratio": "5/5",
+      "posebusters_seed101_failed_checks": "",
+      "posebusters_seed101_energy_ratio": 1.9456,
+      "posebusters_seed101_vol_overlap": 0.003329,
+      "consensus_tanimoto_all_vs_knt": 0.9167,
+      "prolif_consensus_tanimoto_vs_knt": "0.8571",
+      "knt_polar_anchor_overlap_count": 7,
+      "top1_cluster1_occupancy": 1.0,
+      "qed": 0.2944,
+      "sa_score": 2.4685,
+      "medchem_clean_no_pains_brenk": "False",
+      "pareto_layer_all86": "",
+      "pareto_layer_unexcluded67": "",
+      "admet_hia": 0.9989,
+      "admet_bioavail": 0.742,
+      "admet_cyp3a4": 0.5891,
+      "admet_herg": 0.7052,
+      "admet_ames": 0.2017,
+      "admet_dili": 0.9911,
+      "admet_clintox": 0.1385,
+      "m04b_v2_matched_vina_kcal_mol": -12.552,
+      "m04b_v2_pct_beating_human_actives": 77.3,
+      "m04b_v2_pct_beating_monoacid_decoys": 99.1,
+      "m04b_v2_pct_beating_neutral_ebc_decoys": 100.0,
+      "provisional_unauthenticated_shortlist_pass": false
+    },
+    "honest_evidence_assessment": "EBC (Yelliantty_2022_Table2_HPLC_DAD_ESI_MS row 27, tentative MS match without authentic standard) passes 5/5 PoseBusters checks and strengthens slightly in hydrated docking (-8.772 -> -8.998 kcal/mol). However, under exact matched M04b v2 settings (-8.752 kcal/mol), EBC beats only 0.0% of human CysLT1R -1 antagonists, 7.3% of matched -1 decoys, and 48.0% of neutral property-matched decoys, while carrying ADMET-AI predicted hERG (0.5921), DILI (0.8634), and CYP3A4 (0.8428) flags (hypothesis-generating model predictions, not demonstrated toxicity). No thesis compound rivals clinical CysLT1R antagonists."
+  },
+  "output_files": {
+    "csv": "records/candidate_prioritization_v2.csv",
+    "csv_sha256": "b3a06256166e2d6d7ba30d8962ce3d77a56e0a8bae277183e9d06908aa54aeb1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "status": "in-memory feasibility trial; not accepted or saved as prepared receptor",
+  "input": "inputs/prepared/6rz4/refined-sidechains-draft.pdb",
+  "method": "MODELLER 10.8 ConjugateGradients with stereo restraints and dynamic sphere repulsion; only ten reconstructed atoms selected; terminal patches disabled",
+  "settings": {
+    "max_iterations": 500,
+    "min_atom_shift_angstrom": 0.001,
+    "dynamic_sphere": true,
+    "nonbonded_sel_atoms": 1,
+    "patch_default": false
+  },
+  "maximum_unselected_atom_displacement_angstrom": 0.0,
+  "all_coordinates_finite": true,
+  "previous_flagged_contacts_after_angstrom": {
+    "A:ASP16:OD1--A:ALA12:O": 3.283214202951422,
+    "B:LYS265:NZ--B:PHE259:CE2": 3.5291228845315104,
+    "A:ASP20:OD2--A:THR17:O": 2.5370362242226214
+  },
+  "limitations": [
+    "Local minimization only; no discrete rotamer sampling.",
+    "Full added-atom contact screen and geometry/rotamer QC remain outstanding.",
+    "Terminal chemistry and disulfide topology require review before any full-system physical interpretation."
+  ],
+  "trial_source": "import modeller\nfrom modeller.scripts import complete_pdb\nfrom modeller.optimizers import ConjugateGradients\nimport numpy as np\nmodeller.log.none()\ne=modeller.Environ()\ne.libs.topology.read(file='$(LIB)/top_heav.lib')\ne.libs.parameters.read(file='$(LIB)/par.lib')\nm=complete_pdb(e,'inputs/prepared/6rz4/refined-sidechains-draft.pdb',transfer_res_num=True,patch_default=False)\ntargets={('A','16'):{'CG','OD1','OD2'},('A','20'):{'CG','OD1','OD2'},('B','265'):{'CG','CD','CE','NZ'}}\na=[a for a in m.atoms if a.name in targets.get((a.residue.chain.name,a.residue.num),set())]\nm.env.edat.dynamic_sphere=True\nm.env.edat.nonbonded_sel_atoms=1\nm.restraints.make(modeller.Selection(m),restraint_type='stereo',spline_on_site=False)\nbefore=np.array([[x.x,x.y,x.z] for x in m.atoms])\nConjugateGradients().optimize(modeller.Selection(a),max_iterations=500,min_atom_shift=0.001)\nafter=np.array([[x.x,x.y,x.z] for x in m.atoms])\nmobile={(x.residue.chain.name,x.residue.num,x.name) for x in a}\nfixed=[i for i,x in enumerate(m.atoms) if (x.residue.chain.name,x.residue.num,x.name) not in mobile]\nprint('Fixed max displacement:',np.linalg.norm(after[fixed]-before[fixed],axis=1).max())\nfor c,r,n,c2,r2,n2 in [('A','16','OD1','A','12','O'),('B','265','NZ','B','259','CE2'),('A','20','OD2','A','17','O')]:\n x=m.atoms[f'{n}:{r}:{c}'];y=m.atoms[f'{n2}:{r2}:{c2}']\n print(c,r,n,'to',c2,r2,n2, np.linalg.norm(np.array([x.x,x.y,x.z])-np.array([y.x,y.y,y.z])))\nprint('Finite:',np.isfinite(after).all())\n"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:48:00+09:00",
+  "environment": "bignay",
+  "platform": "osx-arm64",
+  "meeko_version": "0.8.0",
+  "meeko_build": "pyhd8ed1ab_0",
+  "command": "conda install -n bignay -c conda-forge meeko=0.8.0 --yes",
+  "package_changes": {
+    "installed": [
+      "biopython 1.88 (py311h3f1b5d2_3)",
+      "prody 2.4.1 (pyh5e1b82b_2)"
+    ],
+    "updated": [
+      "meeko 0.6.0-pyhd8ed1ab_0 -> 0.8.0-pyhd8ed1ab_0"
+    ],
+    "downgraded": [
+      "numpy 2.4.6-py311hbd1492f_0 -> 1.26.4-py311h7125741_0",
+      "pandas 3.1.2-np2py311h827a36c_0 -> 3.0.6-np2py311h0e7d951_0",
+      "pyparsing 3.3.3-pyh5ded981_0 -> 3.1.1-pyhd8ed1ab_0"
+    ]
+  },
+  "checks": {
+    "core_11_imports": "passed (records/environment-2026-12-04-after-meeko.json)",
+    "additional_scientific_imports": "passed (pdbfixer, openmm 8.6.1, modeller 10.8, propka 3.5.1, Bio 1.88)",
+    "meeko_params_directory": "present (9 files including ad4_types.json, vina_params.json)",
+    "meeko_molecule_preparation_init": "passed",
+    "tests_bignay_pytest": "3 passed, 1 Phenix-only skipped (tests/test_structure_qc.py)",
+    "tests_phenix_unittest": "8 passed, 0 skipped",
+    "pip_check": "failed (returncode 1): prody 2.4.1 requires biopython<=1.79 and numpy<1.24,>=1.10; ProDy 2.4.1 unsupported on this platform; import prody raises ModuleNotFoundError: No module named 'pkg_resources'"
+  },
+  "policy": "Accept conda-forge meeko=0.8.0 because all 16 used packages import cleanly, all tests pass, and Meeko supports ProDy-free PDB parsing via Polymer.from_pdb_string and mk_prepare_receptor.py --read_pdb. Document prody 2.4.1 pip check artifact explicitly; do not use ProDy.",
+  "log": "records/meeko-upgrade.log",
+  "environment_snapshots": [
+    "environment/bignay-osx-arm64-after-meeko.txt",
+    "environment/bignay-packages-after-meeko.json",
+    "records/environment-2026-12-04-after-meeko.json"
+  ]
+}

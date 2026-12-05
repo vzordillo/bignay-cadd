@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-05T05:14:15.552077+09:00",
+  "status": "completed_all_555_jobs_zero_failures",
+  "receptor": "inputs/prepared/receptor_6rz4/receptor_6rz4_dry.pdbqt",
+  "receptor_sha256": "d155a6374d5accfd25fd36f6afd9d7d38db8bb11ec11fd153e298ac91d5da757",
+  "states_csv": "records/screening/ligand_states_111.csv",
+  "states_csv_sha256": "42148aeb4aa3ccc6116dbf6cdd73d8370ffca7b88473ead230ea6801669f35d3",
+  "reference_crystal_sdf": "inputs/reference/6rz4/knt_crystal.sdf",
+  "reference_crystal_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+  "output_dir": "outputs/docking/screening_87_vina_dry",
+  "summary_csv": "records/screening/screening_87_vina_dry.csv",
+  "summary_csv_sha256": "6554e96e4a2fb45b1b5f897afa15e0bc172001a4de407376c07464a63dba661c",
+  "docking_settings": {
+    "scoring": "vina",
+    "center_angstrom": [
+      40.092,
+      28.287,
+      57.099
+    ],
+    "size_angstrom": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "exhaustiveness": 32,
+    "num_modes": 20,
+    "energy_range_kcal_mol": 3.0,
+    "cpu_per_job": 2,
+    "workers": 2,
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "execution_summary": {
+    "total_states": 111,
+    "total_jobs": 555,
+    "completed_jobs": 555,
+    "failed_jobs": 0,
+    "wall_clock_minutes": 8.84,
+    "pra_deprot_crystal_median_top1_rmsd_angstrom": 0.7494,
+    "pra_deprot_crystal_top1_success_le_2_0A": 5,
+    "states_with_any_severe_receptor_clash": 0,
+    "states_with_any_internal_clash": 0,
+    "refined_compounds_beating_pra_deprot": [],
+    "historical_compounds_beating_pra_neutral": []
+  },
+  "correlations": {
+    "historical_neutral_vs_thesis_vina_all87": {
+      "n": 87,
+      "spearman_rho": 0.9503,
+      "spearman_pvalue": 7.406632904577383e-45,
+      "kendall_tau": 0.8297,
+      "kendall_pvalue": 1.9690071964614523e-29
+    },
+    "historical_neutral_vs_thesis_vina_excl_pyr86": {
+      "n": 86,
+      "spearman_rho": 0.9565,
+      "spearman_pvalue": 1.0839181953807397e-46,
+      "kendall_tau": 0.8411,
+      "kendall_pvalue": 7.535588774821078e-30
+    },
+    "refined_ph7_4_vs_historical_neutral_all87": {
+      "n": 87,
+      "spearman_rho": 0.9972,
+      "spearman_pvalue": 1.3598256271751138e-97,
+      "kendall_tau": 0.9738,
+      "kendall_pvalue": 1.1002126281951455e-40
+    },
+    "refined_ph7_4_vs_thesis_vina_all87": {
+      "n": 87,
+      "spearman_rho": 0.9497,
+      "spearman_pvalue": 1.2576918333894703e-44,
+      "kendall_tau": 0.8275,
+      "kendall_pvalue": 2.746457785977352e-29
+    },
+    "refined_ph7_4_vs_thesis_rank_sum_all87": {
+      "n": 87,
+      "spearman_rho": 0.9327,
+      "spearman_pvalue": 2.0294995445066323e-39,
+      "kendall_tau": 0.787,
+      "kendall_pvalue": 4.162166606360243e-27
+    }
+  },
+  "table4_reassessment_comparison": [
+    {
+      "code": "PRA",
+      "name": "Pranlukast",
+      "documented_in_plants": "Reference",
+      "thesis_ad4": -12.41,
+      "thesis_vina": -11.4,
+      "thesis_rank_sum": 5.0,
+      "historical_neutral_vina_median": -12.707,
+      "historical_neutral_rank": 1.0,
+      "refined_ph7_4_state": "PRA_deprot",
+      "refined_ph7_4_charge": -1,
+      "refined_ph7_4_vina_median": -12.552,
+      "refined_ph7_4_rank": 1.0,
+      "refined_plant_documented_rank": 1.0,
+      "delta_vs_pra_deprot_kcal_mol": 0.0,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "GLC",
+      "name": "Glycocholic acid",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -14.1,
+      "thesis_vina": -9.2,
+      "thesis_rank_sum": 8.0,
+      "historical_neutral_vina_median": -8.641,
+      "historical_neutral_rank": 12.0,
+      "refined_ph7_4_state": "GLC_deprot",
+      "refined_ph7_4_charge": -1,
+      "refined_ph7_4_vina_median": -10.461,
+      "refined_ph7_4_rank": 2.0,
+      "refined_plant_documented_rank": 2.0,
+      "delta_vs_pra_deprot_kcal_mol": 2.091,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "STI",
+      "name": "Stigmasterol",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -12.72,
+      "thesis_vina": -9.9,
+      "thesis_rank_sum": 8.0,
+      "historical_neutral_vina_median": -9.985,
+      "historical_neutral_rank": 3.0,
+      "refined_ph7_4_state": "STI_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -9.985,
+      "refined_ph7_4_rank": 4.0,
+      "refined_plant_documented_rank": 4.0,
+      "delta_vs_pra_deprot_kcal_mol": 2.567,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "SQU",
+      "name": "Squalene",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -12.07,
+      "thesis_vina": -10.8,
+      "thesis_rank_sum": 10.0,
+      "historical_neutral_vina_median": -9.907,
+      "historical_neutral_rank": 4.0,
+      "refined_ph7_4_state": "SQU_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -9.907,
+      "refined_ph7_4_rank": 5.0,
+      "refined_plant_documented_rank": 5.0,
+      "delta_vs_pra_deprot_kcal_mol": 2.645,
+      "cluster1_occupancy": 0.6
+    },
+    {
+      "code": "VTE",
+      "name": "Vitamin E",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -12.48,
+      "thesis_vina": -8.8,
+      "thesis_rank_sum": 14.5,
+      "historical_neutral_vina_median": -10.024,
+      "historical_neutral_rank": 2.0,
+      "refined_ph7_4_state": "VTE_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -10.024,
+      "refined_ph7_4_rank": 3.0,
+      "refined_plant_documented_rank": 3.0,
+      "delta_vs_pra_deprot_kcal_mol": 2.528,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "TNP",
+      "name": "1,3,3-trimethylindolino-6\u2019-nitrobenzopyrylospiran",
+      "documented_in_plants": "No",
+      "thesis_ad4": -11.65,
+      "thesis_vina": -10.2,
+      "thesis_rank_sum": 16.0,
+      "historical_neutral_vina_median": -9.259,
+      "historical_neutral_rank": 6.0,
+      "refined_ph7_4_state": "TNP_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -9.259,
+      "refined_ph7_4_rank": 7.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 3.293,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "DBA",
+      "name": "4-Dodecylbenzenesulfonic acid",
+      "documented_in_plants": "No",
+      "thesis_ad4": -11.16,
+      "thesis_vina": -10.4,
+      "thesis_rank_sum": 17.0,
+      "historical_neutral_vina_median": -8.38,
+      "historical_neutral_rank": 15.0,
+      "refined_ph7_4_state": "DBA_deprot",
+      "refined_ph7_4_charge": -1,
+      "refined_ph7_4_vina_median": -8.448,
+      "refined_ph7_4_rank": 15.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 4.104,
+      "cluster1_occupancy": 0.8
+    },
+    {
+      "code": "RHA",
+      "name": "Rhamnol",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -11.83,
+      "thesis_vina": -9.0,
+      "thesis_rank_sum": 17.5,
+      "historical_neutral_vina_median": -9.635,
+      "historical_neutral_rank": 5.0,
+      "refined_ph7_4_state": "RHA_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -9.635,
+      "refined_ph7_4_rank": 6.0,
+      "refined_plant_documented_rank": 6.0,
+      "delta_vs_pra_deprot_kcal_mol": 2.917,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "UBS",
+      "name": "4-Undecylbenzenesulfonic acid",
+      "documented_in_plants": "No",
+      "thesis_ad4": -9.4,
+      "thesis_vina": -11.0,
+      "thesis_rank_sum": 32.0,
+      "historical_neutral_vina_median": -8.336,
+      "historical_neutral_rank": 16.0,
+      "refined_ph7_4_state": "UBS_deprot",
+      "refined_ph7_4_charge": -1,
+      "refined_ph7_4_vina_median": -8.382,
+      "refined_ph7_4_rank": 16.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 4.17,
+      "cluster1_occupancy": 0.8
+    },
+    {
+      "code": "LIN",
+      "name": "Linolenic acid",
+      "documented_in_plants": "Yes",
+      "thesis_ad4": -12.24,
+      "thesis_vina": -7.6,
+      "thesis_rank_sum": 35.0,
+      "historical_neutral_vina_median": -7.621,
+      "historical_neutral_rank": 28.0,
+      "refined_ph7_4_state": "LIN_deprot",
+      "refined_ph7_4_charge": -1,
+      "refined_ph7_4_vina_median": -7.697,
+      "refined_ph7_4_rank": 28.0,
+      "refined_plant_documented_rank": 10.0,
+      "delta_vs_pra_deprot_kcal_mol": 4.855,
+      "cluster1_occupancy": 0.2
+    },
+    {
+      "code": "EPI",
+      "name": "17-EPIOXANDROLONE",
+      "documented_in_plants": "No",
+      "thesis_ad4": -9.79,
+      "thesis_vina": -8.7,
+      "thesis_rank_sum": 40.5,
+      "historical_neutral_vina_median": -9.061,
+      "historical_neutral_rank": 7.0,
+      "refined_ph7_4_state": "EPI_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -9.061,
+      "refined_ph7_4_rank": 8.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 3.491,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "DPR",
+      "name": "Disperse red 17",
+      "documented_in_plants": "No",
+      "thesis_ad4": -10.18,
+      "thesis_vina": -8.4,
+      "thesis_rank_sum": 42.0,
+      "historical_neutral_vina_median": -8.742,
+      "historical_neutral_rank": 10.0,
+      "refined_ph7_4_state": "DPR_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -8.742,
+      "refined_ph7_4_rank": 11.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 3.81,
+      "cluster1_occupancy": 1.0
+    },
+    {
+      "code": "THA",
+      "name": "(5alpha)-3,5,6-Trihydroxyandrostan-17-one",
+      "documented_in_plants": "No",
+      "thesis_ad4": -9.2,
+      "thesis_vina": -8.8,
+      "thesis_rank_sum": 43.5,
+      "historical_neutral_vina_median": -7.126,
+      "historical_neutral_rank": 40.0,
+      "refined_ph7_4_state": "THA_neutral",
+      "refined_ph7_4_charge": 0,
+      "refined_ph7_4_vina_median": -7.126,
+      "refined_ph7_4_rank": 39.0,
+      "refined_plant_documented_rank": "",
+      "delta_vs_pra_deprot_kcal_mol": 5.426,
+      "cluster1_occupancy": 1.0
+    }
+  ],
+  "top15_refined_all87": [
+    {
+      "rank": 1.0,
+      "code": "PRA",
+      "state_id": "PRA_deprot",
+      "name": "Pranlukast",
+      "score": -12.552,
+      "delta_vs_pra": 0.0,
+      "documented_in_plants": "Reference"
+    },
+    {
+      "rank": 2.0,
+      "code": "GLC",
+      "state_id": "GLC_deprot",
+      "name": "Glycocholic acid",
+      "score": -10.461,
+      "delta_vs_pra": 2.091,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 3.0,
+      "code": "VTE",
+      "state_id": "VTE_neutral",
+      "name": "Vitamin E",
+      "score": -10.024,
+      "delta_vs_pra": 2.528,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 4.0,
+      "code": "STI",
+      "state_id": "STI_neutral",
+      "name": "Stigmasterol",
+      "score": -9.985,
+      "delta_vs_pra": 2.567,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 5.0,
+      "code": "SQU",
+      "state_id": "SQU_neutral",
+      "name": "Squalene",
+      "score": -9.907,
+      "delta_vs_pra": 2.645,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 6.0,
+      "code": "RHA",
+      "state_id": "RHA_neutral",
+      "name": "Rhamnol",
+      "score": -9.635,
+      "delta_vs_pra": 2.917,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 7.0,
+      "code": "TNP",
+      "state_id": "TNP_neutral",
+      "name": "1,3,3-trimethylindolino-6\u2019-nitrobenzopyrylospiran",
+      "score": -9.259,
+      "delta_vs_pra": 3.293,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 8.0,
+      "code": "EPI",
+      "state_id": "EPI_neutral",
+      "name": "17-EPIOXANDROLONE",
+      "score": -9.061,
+      "delta_vs_pra": 3.491,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 9.0,
+      "code": "LRG",
+      "state_id": "LRG_neutral",
+      "name": "Lariciresinol 4-O-glucoside",
+      "score": -8.944,
+      "delta_vs_pra": 3.608,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 10.0,
+      "code": "EBC",
+      "state_id": "EBC_neutral",
+      "name": "Ethyl 5-methoxy-2-[(4-methoxyphenoxy)methyl]-1-benzofuran-3-carboxylate",
+      "score": -8.772,
+      "delta_vs_pra": 3.78,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 11.0,
+      "code": "DPR",
+      "state_id": "DPR_neutral",
+      "name": "Disperse red 17",
+      "score": -8.742,
+      "delta_vs_pra": 3.81,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 12.0,
+      "code": "MLA",
+      "state_id": "MLA_neutral",
+      "name": "Malonic acid,isobutylidene-,bimol. cyclic ethylene ester",
+      "score": -8.652,
+      "delta_vs_pra": 3.9,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 13.0,
+      "code": "ADB",
+      "state_id": "ADB_neutral",
+      "name": "N-[2-(Adamantan-1-yloxy)ethyl]-3,5-Dimethoxybenzamide",
+      "score": -8.522,
+      "delta_vs_pra": 4.03,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 14.0,
+      "code": "TET",
+      "state_id": "TET_neutral",
+      "name": "Tetraprenol",
+      "score": -8.464,
+      "delta_vs_pra": 4.088,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 15.0,
+      "code": "DBA",
+      "state_id": "DBA_deprot",
+      "name": "4-Dodecylbenzenesulfonic acid",
+      "score": -8.448,
+      "delta_vs_pra": 4.104,
+      "documented_in_plants": "No"
+    }
+  ],
+  "top15_refined_plant_yeschemical_only": [
+    {
+      "plant_rank": 1.0,
+      "all_rank": 1.0,
+      "code": "PRA",
+      "state_id": "PRA_deprot",
+      "name": "Pranlukast",
+      "score": -12.552,
+      "delta_vs_pra": 0.0,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 2.0,
+      "all_rank": 2.0,
+      "code": "GLC",
+      "state_id": "GLC_deprot",
+      "name": "Glycocholic acid",
+      "score": -10.461,
+      "delta_vs_pra": 2.091,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 3.0,
+      "all_rank": 3.0,
+      "code": "VTE",
+      "state_id": "VTE_neutral",
+      "name": "Vitamin E",
+      "score": -10.024,
+      "delta_vs_pra": 2.528,
+      "cid_name_match_flag": "review_name_vs_cid"
+    },
+    {
+      "plant_rank": 4.0,
+      "all_rank": 4.0,
+      "code": "STI",
+      "state_id": "STI_neutral",
+      "name": "Stigmasterol",
+      "score": -9.985,
+      "delta_vs_pra": 2.567,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 5.0,
+      "all_rank": 5.0,
+      "code": "SQU",
+      "state_id": "SQU_neutral",
+      "name": "Squalene",
+      "score": -9.907,
+      "delta_vs_pra": 2.645,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 6.0,
+      "all_rank": 6.0,
+      "code": "RHA",
+      "state_id": "RHA_neutral",
+      "name": "Rhamnol",
+      "score": -9.635,
+      "delta_vs_pra": 2.917,
+      "cid_name_match_flag": "review_name_vs_cid"
+    },
+    {
+      "plant_rank": 7.0,
+      "all_rank": 9.0,
+      "code": "LRG",
+      "state_id": "LRG_neutral",
+      "name": "Lariciresinol 4-O-glucoside",
+      "score": -8.944,
+      "delta_vs_pra": 3.608,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 8.0,
+      "all_rank": 14.0,
+      "code": "TET",
+      "state_id": "TET_neutral",
+      "name": "Tetraprenol",
+      "score": -8.464,
+      "delta_vs_pra": 4.088,
+      "cid_name_match_flag": "review_name_vs_cid"
+    },
+    {
+      "plant_rank": 9.0,
+      "all_rank": 27.0,
+      "code": "MLN",
+      "state_id": "MLN_neutral",
+      "name": "Methyl Linolenate",
+      "score": -7.78,
+      "delta_vs_pra": 4.772,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 10.0,
+      "all_rank": 28.0,
+      "code": "LIN",
+      "state_id": "LIN_deprot",
+      "name": "Linolenic acid",
+      "score": -7.697,
+      "delta_vs_pra": 4.855,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 11.0,
+      "all_rank": 30.0,
+      "code": "HPL",
+      "state_id": "HPL_deprot",
+      "name": "13(S)-Hydroperoxylinolenic acid",
+      "score": -7.645,
+      "delta_vs_pra": 4.907,
+      "cid_name_match_flag": "review_name_vs_cid"
+    },
+    {
+      "plant_rank": 12.0,
+      "all_rank": 31.0,
+      "code": "DDA",
+      "state_id": "DDA_deprot",
+      "name": "(+/-)12(13)-DiHOME /(Z)-12,13-dihydroxyoctadec-9-enoic acid",
+      "score": -7.6,
+      "delta_vs_pra": 4.952,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 13.0,
+      "all_rank": 32.0,
+      "code": "FAR",
+      "state_id": "FAR_neutral",
+      "name": "Farnesol",
+      "score": -7.515,
+      "delta_vs_pra": 5.037,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 14.0,
+      "all_rank": 34.0,
+      "code": "GER",
+      "state_id": "GER_neutral",
+      "name": "Geranylacetone",
+      "score": -7.469,
+      "delta_vs_pra": 5.083,
+      "cid_name_match_flag": "matched_token"
+    },
+    {
+      "plant_rank": 15.0,
+      "all_rank": 35.0,
+      "code": "AMB",
+      "state_id": "AMB_neutral",
+      "name": "Ambrettolide",
+      "score": -7.42,
+      "delta_vs_pra": 5.132,
+      "cid_name_match_flag": "review_name_vs_cid"
+    }
+  ],
+  "top15_historical_neutral": [
+    {
+      "rank": 1.0,
+      "code": "PRA",
+      "state_id": "PRA_neutral",
+      "name": "Pranlukast",
+      "score": -12.707,
+      "delta_vs_pra": 0.0,
+      "documented_in_plants": "Reference"
+    },
+    {
+      "rank": 2.0,
+      "code": "VTE",
+      "state_id": "VTE_neutral",
+      "name": "Vitamin E",
+      "score": -10.024,
+      "delta_vs_pra": 2.683,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 3.0,
+      "code": "STI",
+      "state_id": "STI_neutral",
+      "name": "Stigmasterol",
+      "score": -9.985,
+      "delta_vs_pra": 2.722,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 4.0,
+      "code": "SQU",
+      "state_id": "SQU_neutral",
+      "name": "Squalene",
+      "score": -9.907,
+      "delta_vs_pra": 2.8,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 5.0,
+      "code": "RHA",
+      "state_id": "RHA_neutral",
+      "name": "Rhamnol",
+      "score": -9.635,
+      "delta_vs_pra": 3.072,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 6.0,
+      "code": "TNP",
+      "state_id": "TNP_neutral",
+      "name": "1,3,3-trimethylindolino-6\u2019-nitrobenzopyrylospiran",
+      "score": -9.259,
+      "delta_vs_pra": 3.448,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 7.0,
+      "code": "EPI",
+      "state_id": "EPI_neutral",
+      "name": "17-EPIOXANDROLONE",
+      "score": -9.061,
+      "delta_vs_pra": 3.646,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 8.0,
+      "code": "LRG",
+      "state_id": "LRG_neutral",
+      "name": "Lariciresinol 4-O-glucoside",
+      "score": -8.944,
+      "delta_vs_pra": 3.763,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 9.0,
+      "code": "EBC",
+      "state_id": "EBC_neutral",
+      "name": "Ethyl 5-methoxy-2-[(4-methoxyphenoxy)methyl]-1-benzofuran-3-carboxylate",
+      "score": -8.772,
+      "delta_vs_pra": 3.935,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 10.0,
+      "code": "DPR",
+      "state_id": "DPR_neutral",
+      "name": "Disperse red 17",
+      "score": -8.742,
+      "delta_vs_pra": 3.965,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 11.0,
+      "code": "MLA",
+      "state_id": "MLA_neutral",
+      "name": "Malonic acid,isobutylidene-,bimol. cyclic ethylene ester",
+      "score": -8.652,
+      "delta_vs_pra": 4.055,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 12.0,
+      "code": "GLC",
+      "state_id": "GLC_neutral",
+      "name": "Glycocholic acid",
+      "score": -8.641,
+      "delta_vs_pra": 4.066,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 13.0,
+      "code": "ADB",
+      "state_id": "ADB_neutral",
+      "name": "N-[2-(Adamantan-1-yloxy)ethyl]-3,5-Dimethoxybenzamide",
+      "score": -8.522,
+      "delta_vs_pra": 4.185,
+      "documented_in_plants": "No"
+    },
+    {
+      "rank": 14.0,
+      "code": "TET",
+      "state_id": "TET_neutral",
+      "name": "Tetraprenol",
+      "score": -8.464,
+      "delta_vs_pra": 4.243,
+      "documented_in_plants": "Yes"
+    },
+    {
+      "rank": 15.0,
+      "code": "DBA",
+      "state_id": "DBA_neutral",
+      "name": "4-Dodecylbenzenesulfonic acid",
+      "score": -8.38,
+      "delta_vs_pra": 4.327,
+      "documented_in_plants": "No"
+    }
+  ]
+}

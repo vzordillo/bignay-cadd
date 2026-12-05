@@ -1,0 +1,50 @@
+Channels:
+ - conda-forge
+ - defaults
+ - salilab
+Platform: osx-arm64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /opt/miniconda3/envs/bignay
+
+  added / updated specs:
+    - meeko=0.8.0
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    biopython-1.88             |  py311h3f1b5d2_3         3.2 MB  conda-forge
+    meeko-0.8.0                |     pyhd8ed1ab_0         896 KB  conda-forge
+    numpy-1.26.4               |  py311h7125741_0         6.3 MB  conda-forge
+    pandas-3.0.6               |np2py311h0e7d951_0        13.7 MB  conda-forge
+    prody-2.4.1                |     pyh5e1b82b_2        13.8 MB  conda-forge
+    pyparsing-3.1.1            |     pyhd8ed1ab_0          87 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        38.0 MB
+
+The following NEW packages will be INSTALLED:
+
+  biopython          conda-forge/osx-arm64::biopython-1.88-py311h3f1b5d2_3 
+  prody              conda-forge/noarch::prody-2.4.1-pyh5e1b82b_2 
+
+The following packages will be UPDATED:
+
+  meeko                                  0.6.0-pyhd8ed1ab_0 --> 0.8.0-pyhd8ed1ab_0 
+
+The following packages will be DOWNGRADED:
+
+  numpy                               2.4.6-py311hbd1492f_0 --> 1.26.4-py311h7125741_0 
+  pandas                           3.1.2-np2py311h827a36c_0 --> 3.0.6-np2py311h0e7d951_0 
+  pyparsing                              3.3.3-pyh5ded981_0 --> 3.1.1-pyhd8ed1ab_0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done

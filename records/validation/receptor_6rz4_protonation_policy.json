@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:27:40+09:00",
+  "scope": "Revised physiological protonation, A:GLN130 Favored rotamer, analytical sp2 OXT, and water policy superseding rejected protonated-001 trial.",
+  "superseded_trial": {
+    "record": "records/6rz4-protonation-decisions.json",
+    "preparation_dir": "outputs/receptor_prep/protonated-001",
+    "qc_dirs": [
+      "outputs/molprobity_qc/protonated-dry-001",
+      "outputs/molprobity_qc/protonated-waters-001"
+    ],
+    "rejection_reasons": [
+      "PDBFixer addMissingAtoms placed terminal OXT at distorted angles (78.8/161.6 deg on A:222, 14.5 sigma).",
+      "180-deg CG-CD flip on A:GLN130 caused A:127 PHE CB -- A:130 GLN HE22 clash (0.481 A overlap).",
+      "B:291 ASH HD2 dihedral (25.3 deg, 5.2 sigma) and vacuum AMBER14 H minimization pulled sp2 NH2/guanidinium/HIS hydrogens out of plane (4.1-12.9 sigma)."
+    ]
+  },
+  "inputs": {
+    "receptor_heavy_atoms_v2": "inputs/prepared/receptor_6rz4/archive/refined_heavy_atoms_v2.pdb",
+    "receptor_heavy_atoms_v2_sha256": "5a4de6faa41b2f0e21bcaeced8e739ae0e88c62eaadadb894c47d7d2ac2f54e6",
+    "raw_cif": "inputs/raw/6rz4/6RZ4.cif",
+    "raw_cif_sha256": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+    "reference_sdf": "inputs/reference/6rz4/knt_crystal.sdf",
+    "reference_sdf_sha256": "73ce4a507d9bfa1251bae653c46a317aa3bb1fdcc2692f0bcdcb7a90bcf694cc",
+    "propka_summary": "outputs/receptor_prep/propka-audit-001/propka_summary.json",
+    "propka_summary_sha256": "899b060af34c23866e43919873c53b6eb416f11caf12efb307fbdef7adc9213e"
+  },
+  "pocket_exception_review": {
+    "A:LEU103": {
+      "decision": "retain_deposited_coordinates_unchanged",
+      "nearest_knt_angstrom": 4.486,
+      "validation_report_evidence": "inputs/raw/6rz4/6rz4_wwpdb_validation.pdf p. 20: not an RSRZ outlier (RSRZ <= 2.0); occupancy 1.0, B-factors 43.95-50.85 A^2 in 6RZ4.cif.",
+      "policy": "Inherited fixed-coordinate rotamer outlier retained explicitly without remodeling."
+    }
+  },
+  "gln130_policy": {
+    "decision": "rebuild_reconstructed_atoms_to_phenix_ideal_mt0",
+    "chain": "A",
+    "residue": 130,
+    "resname": "GLN",
+    "nearest_knt_angstrom": 28.409,
+    "moving_atoms": [
+      "CG",
+      "CD",
+      "OE1",
+      "NE2"
+    ],
+    "anchors": [
+      "N",
+      "CA",
+      "CB"
+    ],
+    "rationale": "A:GLN130 side-chain distal atoms (CG,CD,OE1,NE2) were reconstructed rather than experimentally observed. Rebuilding from Phenix ideal GLN mt0 anchored on fixed (N,CA,CB) gives Favored (87.3%), min heavy distance 4.16 A, 0 clashes, and Reduce KEEP (0 Asn/Gln/His flip warnings)."
+  },
+  "terminal_chemistry": {
+    "policy": "analytical_sp2_OXT_and_NH3_plus",
+    "oxt_geometry": {
+      "c_oxt_bond_angstrom": 1.25,
+      "ca_c_oxt_angle_degrees": 120.0,
+      "plane": "CA-C-O (opposite O across C-CA)"
+    },
+    "residues_modified": [
+      {
+        "chain": "A",
+        "residue": 11,
+        "resname": "SER",
+        "terminus": "N-terminus",
+        "distance_to_knt_angstrom": 15.36,
+        "inside_30A_box": false
+      },
+      {
+        "chain": "A",
+        "residue": 222,
+        "resname": "LYS",
+        "terminus": "C-terminus (excised BRIL break)",
+        "added_heavy_atom": "OXT",
+        "distance_to_knt_angstrom": 39.54,
+        "inside_30A_box": false
+      },
+      {
+        "chain": "B",
+        "residue": 225,
+        "resname": "LEU",
+        "terminus": "N-terminus (excised BRIL break)",
+        "distance_to_knt_angstrom": 35.07,
+        "inside_30A_box": false
+      },
+      {
+        "chain": "B",
+        "residue": 300,
+        "resname": "GLY",
+        "terminus": "C-terminus",
+        "added_heavy_atom": "OXT",
+        "distance_to_knt_angstrom": 29.01,
+        "inside_30A_box": false
+      }
+    ],
+    "md_caveat": "All four termini lie outside the 30x30x30 A historical docking box; ACE/NME neutral caps would be needed at the excised A:222/B:225 fusion break if explicit MD (M09) is later run."
+  },
+  "protonation_policy_ph_7_4": {
+    "target_ph": 7.4,
+    "forcefield_for_h_placement_and_minimization": "amber14-all.xml + amber14/tip3pfb.xml + implicit/gbn2.xml (heavy atoms frozen at mass=0.0, max 1000 iterations) followed by exact sp2-plane hydrogen projection",
+    "openmm_variants": {
+      "A:14": "CYX",
+      "A:96": "CYX",
+      "A:173": "CYX",
+      "B:267": "CYX",
+      "A:15": "HID",
+      "A:53": "HIE",
+      "A:85": "HIE",
+      "A:185": "HID",
+      "A:190": "HIE",
+      "B:228": "HIE",
+      "B:250": "HID",
+      "B:256": "HIE",
+      "B:258": "HIE",
+      "B:261": "HID",
+      "A:69": "ASH"
+    },
+    "rationale": {
+      "disulfides": "A:CYS14-B:CYS267 and A:CYS96-A:CYS173 modeled as CYX (PROPKA pKa 99.99).",
+      "histidines": "All 10 HIS residues have PROPKA pKa <= 7.10 across apo/waters_na/holo (pocket A:HIS190 pKa 3.45 holo, B:HIS256 pKa 3.93 holo), favoring neutral states; tautomers follow identical apo/holo Reduce H-bond assignments.",
+      "pocket_ionizables": "A:GLU175 (pKa 5.23) deprotonated; A:ARG79 (12.93-13.09) and B:ARG253 (14.38-15.19) protonated; all pocket TYR (11.01-16.07) neutral protonated.",
+      "sodium_site": "At the buried allosteric sodium site (14.78-16.16 A from KNT), A:ASP69 is protonated (ASH) in its planar syn conformation (CB-CG-OD2-HD2 = 180 deg, r=0.974 A, CG-OD2-HD2=109.5 deg) forming a 1.887 A H-bond to deprotonated B:ASP291.OD2, matching holo PROPKA (A:ASP69=9.69, B:ASP291=5.23) without introducing carboxylate-orientation torsion strain.",
+      "cys288_289": "B:CYS288 and B:CYS289 retained as standard neutral CYS."
+    },
+    "documented_phenix_conventions": [
+      "Eight non-disulfide CYS SG-HG bonds have physical AMBER14/neutron distance ~1.34 A whereas Phenix mon_lib stores CYS SG-HG value_dist_neutron=1.20 A (esd=0.02), flagging ~7 sigma.",
+      "Fixed experimental A:ASP69 CG-OD2 = 1.242 A (deposited carboxylate) vs Phenix ASH -C-OH target 1.33 A (~4.4 sigma) reflects strictly frozen experimental heavy-atom coordinates (0.0 A displacement)."
+    ],
+    "pdb_naming": "Standard wwPDB 3-letter residue names (ASP, HIS, CYS) preserved in serialized PDBs."
+  },
+  "water_and_heteroatom_policy": {
+    "excluded": [
+      "OLC A:2009 (crystallization monoolein fragment, 6/25 atoms, RSCC 0.71)",
+      "NA A:2002 (allosteric sodium 14.32 A from KNT, non-parameterized in primary Vina branch)",
+      "HOH A:2102 (no protein heavy-atom contact <= 3.5 A)"
+    ],
+    "primary_model": {
+      "label": "dry",
+      "description": "Protein-only physiological protonated receptor matching historical dry-receptor branch (288 residues, 2317 heavy atoms including 2 OXT)."
+    },
+    "sensitivity_model": {
+      "label": "waters",
+      "description": "Identical dry protein coordinates plus crystallographic bridging waters HOH W:2106 (B=14.75 A^2) and HOH W:2111 (B=20.37 A^2) with ideal TIP3P hydrogens (0.9572 A, 104.52 deg) oriented toward crystallographic acceptors.",
+      "water_orientations": [
+        {
+          "chain": "W",
+          "residue": 2106,
+          "source_chain": "A",
+          "source_residue": 2106,
+          "acceptors": [
+            "A:THR100.O",
+            "KNT.N2"
+          ]
+        },
+        {
+          "chain": "W",
+          "residue": 2111,
+          "source_chain": "A",
+          "source_residue": 2111,
+          "acceptors": [
+            "KNT.O2",
+            "KNT.N1"
+          ]
+        }
+      ]
+    }
+  },
+  "qc_policy": {
+    "molprobity_keep_hydrogens": true,
+    "use_neutron_distances": true,
+    "clashscore_nuclear": true
+  }
+}

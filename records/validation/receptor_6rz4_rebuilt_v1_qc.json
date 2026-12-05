@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T00:52:00.633711+09:00",
+  "status": "acceptable_heavy_atom_draft_for_next_preparation_stage_with_inherited_findings",
+  "not_docking_ready": true,
+  "acceptance_record": "records/6rz4-coupled-rebuilding.json",
+  "acceptance_sha256": "6d61ac7b40052bb64f5e990014942972372830c7549acd38cf0192e38e652950",
+  "candidate": "/Users/zielle/Desktop/md_bignay/outputs/receptor_prep/rotamer-rebuild-coupled-001/candidate.pdb",
+  "candidate_sha256": "9f065ecd72ebe3e096c24679ed81cba3700dc3f564aa7b261465b475d0685574",
+  "rebuilding_manifest": "outputs/receptor_prep/rotamer-rebuild-coupled-001/run.json",
+  "rebuilding_manifest_sha256": "46b01af9d27b1d4a8cf1edcf0c0007a1a24fb0b9248b9801230c1c7ff40f2420",
+  "qc_manifest": "outputs/molprobity_qc/rotamer-rebuild-coupled-001/run.json",
+  "qc_manifest_sha256": "138ab09f97bde088651e29ee80421f5f8f71ad610942e997784471eb0fa2f62e",
+  "metrics": {
+    "clashscore": 1.71,
+    "rotamer_outliers_percent": 2.65,
+    "ramachandran_outliers_percent": 0.0,
+    "ramachandran_favored_percent": 98.59,
+    "bond_rmsd_angstrom": 0.0145,
+    "angle_rmsd_degrees": 1.51,
+    "molprobity_score": 1.25
+  },
+  "checks": {
+    "experimental_coordinates_unchanged": true,
+    "same_atom_identities_and_segments": true,
+    "finite_coordinates": true,
+    "no_reconstructed_bond_length_outliers": true,
+    "no_reconstructed_bond_angle_outliers": true,
+    "no_reconstructed_dihedral_outliers": true,
+    "no_reported_chirality_outliers": true,
+    "no_reported_planarity_outliers": true,
+    "no_reconstructed_rotamer_outliers": true,
+    "unchanged_inherited_rotamer_outlier_set": true,
+    "no_serious_clashes_involving_reconstructed_atoms_or_hydrogens": true,
+    "clashscore_not_worse_than_all98_baseline": true,
+    "no_ramachandran_outliers": true
+  },
+  "experimental_atom_count": 2217,
+  "maximum_experimental_atom_displacement_angstrom": 0.0,
+  "reconstructed_geometry_outliers": {
+    "bond_lengths": [],
+    "bond_angles": [],
+    "dihedrals": []
+  },
+  "inherited_geometry_outliers": {
+    "bond_lengths": [],
+    "bond_angles": [
+      {
+        "atoms": [
+          {
+            "chain": "B",
+            "residue": "291",
+            "resname": "ASP",
+            "atom": "CA"
+          },
+          {
+            "chain": "B",
+            "residue": "291",
+            "resname": "ASP",
+            "atom": "C"
+          },
+          {
+            "chain": "B",
+            "residue": "292",
+            "resname": "PRO",
+            "atom": "N"
+          }
+        ],
+        "ideal": 116.9,
+        "model": 123.89,
+        "deviation_sigma": 4.7,
+        "involves_reconstructed_atom": false,
+        "nearest_crystal_KNT_heavy_atom_angstrom": 19.444
+      },
+      {
+        "atoms": [
+          {
+            "chain": "A",
+            "residue": "156",
+            "resname": "SER",
+            "atom": "CA"
+          },
+          {
+            "chain": "A",
+            "residue": "156",
+            "resname": "SER",
+            "atom": "C"
+          },
+          {
+            "chain": "A",
+            "residue": "157",
+            "resname": "PRO",
+            "atom": "N"
+          }
+        ],
+        "ideal": 116.9,
+        "model": 123.79,
+        "deviation_sigma": 4.6,
+        "involves_reconstructed_atom": false,
+        "nearest_crystal_KNT_heavy_atom_angstrom": 7.337
+      },
+      {
+        "atoms": [
+          {
+            "chain": "A",
+            "residue": "76",
+            "resname": "LEU",
+            "atom": "CA"
+          },
+          {
+            "chain": "A",
+            "residue": "76",
+            "resname": "LEU",
+            "atom": "C"
+          },
+          {
+            "chain": "A",
+            "residue": "77",
+            "resname": "PRO",
+            "atom": "N"
+          }
+        ],
+        "ideal": 116.9,
+        "model": 123.34,
+        "deviation_sigma": 4.3,
+        "involves_reconstructed_atom": false,
+        "nearest_crystal_KNT_heavy_atom_angstrom": 10.587
+      }
+    ],
+    "dihedrals": []
+  },
+  "rotamer_outliers": [
+    {
+      "chain": "A",
+      "residue": "18",
+      "resname": "ILE",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 10.024
+    },
+    {
+      "chain": "A",
+      "residue": "45",
+      "resname": "LEU",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 22.12
+    },
+    {
+      "chain": "A",
+      "residue": "71",
+      "resname": "LEU",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 13.496
+    },
+    {
+      "chain": "A",
+      "residue": "103",
+      "resname": "LEU",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 4.486
+    },
+    {
+      "chain": "A",
+      "residue": "134",
+      "resname": "LEU",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 27.826
+    },
+    {
+      "chain": "A",
+      "residue": "205",
+      "resname": "ILE",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 13.804
+    },
+    {
+      "chain": "B",
+      "residue": "294",
+      "resname": "LEU",
+      "contains_reconstructed_atoms": false,
+      "nearest_crystal_KNT_heavy_atom_angstrom": 18.945
+    }
+  ],
+  "reconstruction_related_clashes": [],
+  "fixed_region_clashes": [
+    {
+      "atom_1": [
+        "A",
+        "76",
+        "HD23"
+      ],
+      "atom_2": [
+        "A",
+        "79",
+        "HD2"
+      ],
+      "overlap_angstrom": 0.584
+    },
+    {
+      "atom_1": [
+        "A",
+        "73",
+        "HA"
+      ],
+      "atom_2": [
+        "A",
+        "76",
+        "HD12"
+      ],
+      "overlap_angstrom": 0.527
+    },
+    {
+      "atom_1": [
+        "B",
+        "255",
+        "HG22"
+      ],
+      "atom_2": [
+        "B",
+        "273",
+        "HE1"
+      ],
+      "overlap_angstrom": 0.475
+    },
+    {
+      "atom_1": [
+        "A",
+        "70",
+        "HA"
+      ],
+      "atom_2": [
+        "A",
+        "73",
+        "HG22"
+      ],
+      "overlap_angstrom": 0.436
+    },
+    {
+      "atom_1": [
+        "B",
+        "242",
+        "O"
+      ],
+      "atom_2": [
+        "B",
+        "247",
+        "HB2"
+      ],
+      "overlap_angstrom": 0.425
+    },
+    {
+      "atom_1": [
+        "A",
+        "177",
+        "HG2"
+      ],
+      "atom_2": [
+        "A",
+        "186",
+        "HG21"
+      ],
+      "overlap_angstrom": 0.418
+    },
+    {
+      "atom_1": [
+        "A",
+        "44",
+        "HG21"
+      ],
+      "atom_2": [
+        "B",
+        "292",
+        "HA"
+      ],
+      "overlap_angstrom": 0.412
+    },
+    {
+      "atom_1": [
+        "A",
+        "73",
+        "O"
+      ],
+      "atom_2": [
+        "A",
+        "77",
+        "HD3"
+      ],
+      "overlap_angstrom": 0.402
+    }
+  ],
+  "clash_classification": "Any added heavy atom or any QC-generated H/D in a partially reconstructed residue is classified as reconstruction-related; conservative rule.",
+  "limitations": [
+    "No new experimental support for modeled side chains is created by passing geometry checks.",
+    "Inherited experimental conformation outliers require contextual review, especially in the pocket.",
+    "Final protonation, artificial termini, water/sodium policy and docking validation remain unresolved.",
+    "QC hydrogens are generated for validation and are not the final prepared protonation model."
+  ],
+  "raw_deposition_integrity": {
+    "input": "inputs/raw/6rz4/6RZ4.cif",
+    "sha256": "bbeb984eb96ff94edc42a0447f1b382aad91795c414c126d1bf3067740a4511f",
+    "modeled_experimental_atoms_compared": 2217,
+    "maximum_displacement_angstrom": 0.0,
+    "lys50_altloc": "A"
+  },
+  "verification": {
+    "anchoring_and_torsion_unit_tests": "4 passed",
+    "independent_molprobity_rotalyze_clashscore": "passed",
+    "compared_directly_with_raw_deposition": true,
+    "overwrite_guard": "passed; repeated coupled run refused before writes; candidate and manifest unchanged",
+    "script_compilation": "passed",
+    "whitespace_check": "passed",
+    "geometry_test_source_sha256": "9d77a6d93a3a276cf73939e6cc6f7adcf14e002036e899d8e02d2b39f34748b7"
+  },
+  "reconstructed_residue_rotamers": [
+    {
+      "chain": "A",
+      "residue": "11",
+      "resname": "SER",
+      "evaluation": "Favored",
+      "score_percent": 30.7205023345897
+    },
+    {
+      "chain": "A",
+      "residue": "13",
+      "resname": "THR",
+      "evaluation": "Favored",
+      "score_percent": 83.18484711242229
+    },
+    {
+      "chain": "A",
+      "residue": "16",
+      "resname": "ASP",
+      "evaluation": "Favored",
+      "score_percent": 81.45091132715817
+    },
+    {
+      "chain": "A",
+      "residue": "20",
+      "resname": "ASP",
+      "evaluation": "Favored",
+      "score_percent": 81.44327349480986
+    },
+    {
+      "chain": "A",
+      "residue": "24",
+      "resname": "GLN",
+      "evaluation": "Favored",
+      "score_percent": 91.91196894342437
+    },
+    {
+      "chain": "A",
+      "residue": "50",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 43.75284336798345
+    },
+    {
+      "chain": "A",
+      "residue": "52",
+      "resname": "TYR",
+      "evaluation": "Favored",
+      "score_percent": 84.36936667112386
+    },
+    {
+      "chain": "A",
+      "residue": "53",
+      "resname": "HIS",
+      "evaluation": "Favored",
+      "score_percent": 96.85417298584133
+    },
+    {
+      "chain": "A",
+      "residue": "54",
+      "resname": "LYS",
+      "evaluation": "Allowed",
+      "score_percent": 1.50572917991394
+    },
+    {
+      "chain": "A",
+      "residue": "59",
+      "resname": "GLN",
+      "evaluation": "Favored",
+      "score_percent": 21.90998405456864
+    },
+    {
+      "chain": "A",
+      "residue": "86",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 4.382507961259791
+    },
+    {
+      "chain": "A",
+      "residue": "90",
+      "resname": "LEU",
+      "evaluation": "Favored",
+      "score_percent": 56.42690718912198
+    },
+    {
+      "chain": "A",
+      "residue": "121",
+      "resname": "ARG",
+      "evaluation": "Favored",
+      "score_percent": 7.978574477760496
+    },
+    {
+      "chain": "A",
+      "residue": "130",
+      "resname": "GLN",
+      "evaluation": "Allowed",
+      "score_percent": 1.211954975860961
+    },
+    {
+      "chain": "A",
+      "residue": "132",
+      "resname": "ILE",
+      "evaluation": "Favored",
+      "score_percent": 46.53267919286668
+    },
+    {
+      "chain": "A",
+      "residue": "135",
+      "resname": "VAL",
+      "evaluation": "Favored",
+      "score_percent": 95.89652688685797
+    },
+    {
+      "chain": "A",
+      "residue": "138",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 20.717789848652497
+    },
+    {
+      "chain": "A",
+      "residue": "139",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 3.6895478096509002
+    },
+    {
+      "chain": "A",
+      "residue": "168",
+      "resname": "LYS",
+      "evaluation": "Allowed",
+      "score_percent": 1.1137192315091815
+    },
+    {
+      "chain": "A",
+      "residue": "172",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 40.69065953169193
+    },
+    {
+      "chain": "A",
+      "residue": "183",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 10.970364505369114
+    },
+    {
+      "chain": "A",
+      "residue": "188",
+      "resname": "VAL",
+      "evaluation": "Favored",
+      "score_percent": 96.63246705814309
+    },
+    {
+      "chain": "A",
+      "residue": "218",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 35.55933850114882
+    },
+    {
+      "chain": "A",
+      "residue": "222",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 20.32271548122623
+    },
+    {
+      "chain": "B",
+      "residue": "263",
+      "resname": "GLU",
+      "evaluation": "Favored",
+      "score_percent": 10.58369957225652
+    },
+    {
+      "chain": "B",
+      "residue": "264",
+      "resname": "THR",
+      "evaluation": "Favored",
+      "score_percent": 64.88465717590188
+    },
+    {
+      "chain": "B",
+      "residue": "265",
+      "resname": "LYS",
+      "evaluation": "Favored",
+      "score_percent": 31.43965796524162
+    },
+    {
+      "chain": "B",
+      "residue": "274",
+      "resname": "GLN",
+      "evaluation": "Favored",
+      "score_percent": 91.86309030924787
+    },
+    {
+      "chain": "B",
+      "residue": "296",
+      "resname": "PHE",
+      "evaluation": "Favored",
+      "score_percent": 84.35040127851757
+    }
+  ],
+  "prepared_artifact": "inputs/prepared/receptor_6rz4/archive/refined_heavy_atoms_v1.pdb",
+  "prepared_artifact_sha256": "9f065ecd72ebe3e096c24679ed81cba3700dc3f564aa7b261465b475d0685574",
+  "remaining_review_before_docking": [
+    "Inherited Leu103 rotamer outlier is 4.486 angstrom from crystal KNT; review experimental context/density before docking-model acceptance.",
+    "Phenix suggests an Asn/Gln/His flip for Gln130; assess during hydrogen/protonation review rather than apply automatically.",
+    "Define artificial terminal chemistry at the two chain segments and final protonation; assess sodium/water policy.",
+    "Run post-preparation QC and reference redocking; current acceptance is for heavy-atom reconstruction only."
+  ],
+  "stage_scope": "Heavy-atom reconstruction checks passed with explicit inherited findings; final receptor acceptance for docking has not occurred."
+}

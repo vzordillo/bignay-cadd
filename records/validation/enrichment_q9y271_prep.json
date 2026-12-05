@@ -1,0 +1,92 @@
+{
+  "recorded_at": "2026-12-04T14:11:06.604538+09:00",
+  "milestone": "M04b_v2_prep",
+  "target_accession": "Q9Y271",
+  "receptor_uniprot_match": "CLTR1_HUMAN (PDB: 6RZ4)",
+  "curation_policy": "Explicitly curated human-only CysLT1R binding/antagonism PubChem BioAssays (zero non-human, zero release-assay, zero agonist, zero unknown-origin, zero mismatched-subtype AIDs)",
+  "pubchem_manifest_v2": "records/validation/enrichment_q9y271_pubchem_manifest.json",
+  "reused_bit_identical_v1_ligands": 144,
+  "newly_prepared_ligands": 37,
+  "cohort_property_matching": {
+    "active_diverse": {
+      "count": 22,
+      "mw_median": 489.55,
+      "clogp_median": 5.63,
+      "hbd_median": 2.0,
+      "hba_median": 5.5,
+      "rot_bonds_median": 8.5,
+      "formal_charge_set": [
+        -1
+      ],
+      "max_morgan_to_actives_max": 1.0
+    },
+    "matched_decoy": {
+      "count": 110,
+      "mw_median": 483.99,
+      "clogp_median": 5.65,
+      "hbd_median": 2.0,
+      "hba_median": 5.0,
+      "rot_bonds_median": 8.0,
+      "formal_charge_set": [
+        -1
+      ],
+      "max_morgan_to_actives_max": 0.3289
+    },
+    "confirmed_inactive": {
+      "count": 24,
+      "mw_median": 448.64,
+      "clogp_median": 3.6,
+      "hbd_median": 1.0,
+      "hba_median": 5.0,
+      "rot_bonds_median": 5.5,
+      "formal_charge_set": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "max_morgan_to_actives_max": 0.5775
+    },
+    "neutral_ebc_matched_decoy": {
+      "count": 25,
+      "mw_median": 358.43,
+      "clogp_median": 4.02,
+      "hbd_median": 0.0,
+      "hba_median": 6.0,
+      "rot_bonds_median": 6.0,
+      "formal_charge_set": [
+        0
+      ],
+      "max_morgan_to_actives_max": 0.3235
+    }
+  },
+  "qualifying_active_aids_used": [
+    "55231",
+    "102799",
+    "102800",
+    "497575",
+    "1171359",
+    "1333945",
+    "1410776"
+  ],
+  "qualifying_inactive_aids_used": [
+    "497575",
+    "625145",
+    "1171359",
+    "1789972",
+    "1790475",
+    "1790546",
+    "1791410",
+    "1794488",
+    "2201787",
+    "2281933",
+    "2282042"
+  ],
+  "zafirlukast_cid_5717_in_actives": true,
+  "montelukast_cid_5281040_in_actives": true,
+  "fallback_uff_count": 0,
+  "max_roundtrip_drift_angstrom_newly_prepared": 0.000866,
+  "library_csv": "records/validation/enrichment_q9y271_library.csv",
+  "library_csv_sha256": "6a59f1e7531ac431d4a527df63ad0b5cd4a2098eb3751e17c6c1d3bf6252a971"
+}

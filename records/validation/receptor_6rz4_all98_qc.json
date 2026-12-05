@@ -1,0 +1,3720 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T00:14:09.832225+09:00",
+  "status": "not_accepted_for_docking; residual reconstructed-sidechain geometry and rotamer outliers",
+  "optimization_manifest": "outputs/receptor_prep/modeller-all98-001/run.json",
+  "optimization_manifest_sha256": "a6a750961047352fe263b73246538226350819485f563ebe782183dabcca44b0",
+  "optimization_integrity": {
+    "mobile_atom_count": 98,
+    "frozen_atom_count": 2217,
+    "residue_count": 288,
+    "chain_segments": [
+      {
+        "chain": "A",
+        "residue_count": 212,
+        "first": "11",
+        "last": "222"
+      },
+      {
+        "chain": "B",
+        "residue_count": 76,
+        "first": "225",
+        "last": "300"
+      }
+    ],
+    "maximum_frozen_atom_displacement_angstrom": 0.0,
+    "maximum_serialized_frozen_atom_displacement_angstrom": 0.0,
+    "all_coordinates_finite": true,
+    "input_unchanged": true
+  },
+  "runs": {
+    "rejected-draft": {
+      "metrics": {
+        "clashscore": 19.17,
+        "rotamer_outliers_percent": 5.68,
+        "ramachandran_outliers_percent": 0.0,
+        "ramachandran_favored_percent": 98.59,
+        "bond_rmsd_angstrom": 0.0142,
+        "angle_rmsd_degrees": 3.23,
+        "molprobity_score": 2.35
+      },
+      "rotamer_outliers": [
+        {
+          "chain": "A",
+          "residue": "13",
+          "resname": "THR",
+          "score": 0.15573257568827095,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "16",
+          "resname": "ASP",
+          "score": 0.02476270877228101,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "18",
+          "resname": "ILE",
+          "score": 0.01786984740051359,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "45",
+          "resname": "LEU",
+          "score": 0.05146702408029586,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "54",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "71",
+          "resname": "LEU",
+          "score": 0.057055069338302955,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "86",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "103",
+          "resname": "LEU",
+          "score": 0.22142531718030797,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "GLN",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "134",
+          "resname": "LEU",
+          "score": 0.2564229158250037,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "135",
+          "resname": "VAL",
+          "score": 0.029172384006539757,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "LYS",
+          "score": 0.22853966214249258,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "205",
+          "resname": "ILE",
+          "score": 0.014432320151821408,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "B",
+          "residue": "264",
+          "resname": "THR",
+          "score": 0.15528695231908027,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "B",
+          "residue": "294",
+          "resname": "LEU",
+          "score": 0.08678679789377355,
+          "contains_reconstructed_atoms": false
+        }
+      ],
+      "bond_length_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NH2"
+            }
+          ],
+          "ideal": 1.33,
+          "model": 1.41,
+          "deviation_sigma": 6.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 1.32,
+          "model": 1.36,
+          "deviation_sigma": 4.0,
+          "involves_reconstructed_atom": true
+        }
+      ],
+      "bond_angle_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 136.0,
+          "deviation_sigma": 23.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 160.58,
+          "deviation_sigma": 23.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD1"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 110.8,
+          "model": 60.84,
+          "deviation_sigma": 22.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 162.94,
+          "deviation_sigma": 22.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 113.8,
+          "model": 136.04,
+          "deviation_sigma": 22.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "OD1"
+            }
+          ],
+          "ideal": 118.4,
+          "model": 72.25,
+          "deviation_sigma": 20.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "OD1"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "OD2"
+            }
+          ],
+          "ideal": 122.9,
+          "model": 80.33,
+          "deviation_sigma": 17.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 144.64,
+          "deviation_sigma": 15.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 87.21,
+          "deviation_sigma": 14.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "OD2"
+            }
+          ],
+          "ideal": 118.4,
+          "model": 152.56,
+          "deviation_sigma": 14.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD1"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 69.4,
+          "deviation_sigma": 13.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 81.93,
+          "deviation_sigma": 12.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 89.17,
+          "deviation_sigma": 12.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 94.47,
+          "deviation_sigma": 10.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 87.89,
+          "deviation_sigma": 10.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NE"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            }
+          ],
+          "ideal": 124.4,
+          "model": 138.1,
+          "deviation_sigma": 9.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 102.85,
+          "deviation_sigma": 9.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "OG1"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 109.3,
+          "model": 90.92,
+          "deviation_sigma": 9.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 105.47,
+          "deviation_sigma": 9.0,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 96.26,
+          "deviation_sigma": 8.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "OE1"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 122.6,
+          "model": 114.0,
+          "deviation_sigma": 8.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 98.51,
+          "deviation_sigma": 8.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 129.44,
+          "deviation_sigma": 7.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.5,
+          "model": 97.41,
+          "deviation_sigma": 7.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "OG1"
+            }
+          ],
+          "ideal": 109.6,
+          "model": 98.4,
+          "deviation_sigma": 7.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 128.39,
+          "deviation_sigma": 7.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 113.9,
+          "model": 126.76,
+          "deviation_sigma": 7.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CD1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            }
+          ],
+          "ideal": 119.6,
+          "model": 132.35,
+          "deviation_sigma": 7.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 116.3,
+          "model": 139.92,
+          "deviation_sigma": 6.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE2"
+            }
+          ],
+          "ideal": 120.3,
+          "model": 106.9,
+          "deviation_sigma": 6.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD1"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 131.87,
+          "deviation_sigma": 6.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 116.4,
+          "model": 126.02,
+          "deviation_sigma": 6.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 96.73,
+          "deviation_sigma": 6.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 125.5,
+          "deviation_sigma": 6.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NE"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NH2"
+            }
+          ],
+          "ideal": 119.2,
+          "model": 113.72,
+          "deviation_sigma": 6.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 127.88,
+          "deviation_sigma": 5.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "OE1"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 122.6,
+          "model": 128.17,
+          "deviation_sigma": 5.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "OG1"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 109.3,
+          "model": 98.19,
+          "deviation_sigma": 5.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "265",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "265",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "265",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 103.31,
+          "deviation_sigma": 5.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 99.12,
+          "deviation_sigma": 5.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 103.8,
+          "deviation_sigma": 5.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 123.0,
+          "deviation_sigma": 5.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 99.68,
+          "deviation_sigma": 5.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 104.18,
+          "deviation_sigma": 5.0,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.4,
+          "model": 118.47,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 123.58,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CG1"
+            },
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 96.7,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "C"
+            },
+            {
+              "chain": "B",
+              "residue": "292",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.89,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CE"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "NZ"
+            }
+          ],
+          "ideal": 111.9,
+          "model": 126.8,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "157",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.79,
+          "deviation_sigma": 4.6,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 116.4,
+          "model": 109.6,
+          "deviation_sigma": 4.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "77",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.34,
+          "deviation_sigma": 4.3,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE2"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "OH"
+            }
+          ],
+          "ideal": 119.9,
+          "model": 132.31,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CG1"
+            }
+          ],
+          "ideal": 110.4,
+          "model": 117.42,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD1"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CE1"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 113.69,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 119.58,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "OE1"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CD"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "OE2"
+            }
+          ],
+          "ideal": 122.9,
+          "model": 113.13,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        }
+      ],
+      "dihedral_outliers": [],
+      "input_sha256": "9197cd934314ada69fc1ff82ea0f6b3c19d1725c2fa53bd8798723b3f026477f",
+      "execution_manifest": "outputs/molprobity_qc/rejected-draft/run.json",
+      "report": "outputs/molprobity_qc/rejected-draft/molprobity.out",
+      "report_sha256": "8de63d1ebfb061b064d30cd406fe65db1568e79cff251dd9ed5f1c93a102d441",
+      "rotalyze_json": "outputs/molprobity_qc/rejected-draft/rotalyze.json",
+      "rotalyze_sha256": "55f85f231aad52abfc159007ebaab19cc131e20cb600e8e184cc9221dc709dfd"
+    },
+    "modeller-candidate": {
+      "metrics": {
+        "clashscore": 18.53,
+        "rotamer_outliers_percent": 6.44,
+        "ramachandran_outliers_percent": 0.0,
+        "ramachandran_favored_percent": 98.59,
+        "bond_rmsd_angstrom": 0.0137,
+        "angle_rmsd_degrees": 2.94,
+        "molprobity_score": 2.38
+      },
+      "rotamer_outliers": [
+        {
+          "chain": "A",
+          "residue": "13",
+          "resname": "THR",
+          "score": 0.15573257568827095,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "16",
+          "resname": "ASP",
+          "score": 0.01017081434861053,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "18",
+          "resname": "ILE",
+          "score": 0.01786984740051359,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "20",
+          "resname": "ASP",
+          "score": 0.012576869552708106,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "45",
+          "resname": "LEU",
+          "score": 0.05146702408029586,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "54",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "71",
+          "resname": "LEU",
+          "score": 0.057055069338302955,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "86",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "103",
+          "resname": "LEU",
+          "score": 0.22142531718030797,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "130",
+          "resname": "GLN",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "134",
+          "resname": "LEU",
+          "score": 0.2564229158250037,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "135",
+          "resname": "VAL",
+          "score": 0.029172384006539757,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "168",
+          "resname": "LYS",
+          "score": 0.22853966214249258,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "205",
+          "resname": "ILE",
+          "score": 0.014432320151821408,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "B",
+          "residue": "264",
+          "resname": "THR",
+          "score": 0.15528695231908027,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "B",
+          "residue": "265",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "B",
+          "residue": "294",
+          "resname": "LEU",
+          "score": 0.08678679789377355,
+          "contains_reconstructed_atoms": false
+        }
+      ],
+      "bond_length_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NH2"
+            }
+          ],
+          "ideal": 1.33,
+          "model": 1.41,
+          "deviation_sigma": 6.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 1.32,
+          "model": 1.36,
+          "deviation_sigma": 4.0,
+          "involves_reconstructed_atom": true
+        }
+      ],
+      "bond_angle_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 160.58,
+          "deviation_sigma": 23.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD1"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 110.8,
+          "model": 60.84,
+          "deviation_sigma": 22.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 162.94,
+          "deviation_sigma": 22.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 113.8,
+          "model": 136.04,
+          "deviation_sigma": 22.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 144.64,
+          "deviation_sigma": 15.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 127.75,
+          "deviation_sigma": 15.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 87.21,
+          "deviation_sigma": 14.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD1"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 69.4,
+          "deviation_sigma": 13.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 81.93,
+          "deviation_sigma": 12.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 89.17,
+          "deviation_sigma": 12.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 94.47,
+          "deviation_sigma": 10.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "183",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 87.89,
+          "deviation_sigma": 10.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NE"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            }
+          ],
+          "ideal": 124.4,
+          "model": 138.1,
+          "deviation_sigma": 9.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "OG1"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 109.3,
+          "model": 90.92,
+          "deviation_sigma": 9.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 105.47,
+          "deviation_sigma": 9.0,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 96.26,
+          "deviation_sigma": 8.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "OE1"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 122.6,
+          "model": 114.0,
+          "deviation_sigma": 8.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 98.51,
+          "deviation_sigma": 8.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "172",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 129.44,
+          "deviation_sigma": 7.9,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.5,
+          "model": 97.41,
+          "deviation_sigma": 7.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "13",
+              "resname": "THR",
+              "atom": "OG1"
+            }
+          ],
+          "ideal": 109.6,
+          "model": 98.4,
+          "deviation_sigma": 7.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "54",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 128.39,
+          "deviation_sigma": 7.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 113.9,
+          "model": 126.76,
+          "deviation_sigma": 7.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CD1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            }
+          ],
+          "ideal": 119.6,
+          "model": 132.35,
+          "deviation_sigma": 7.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 116.3,
+          "model": 139.92,
+          "deviation_sigma": 6.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE1"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE2"
+            }
+          ],
+          "ideal": 120.3,
+          "model": 106.9,
+          "deviation_sigma": 6.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD1"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 131.87,
+          "deviation_sigma": 6.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "24",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 116.4,
+          "model": 126.02,
+          "deviation_sigma": 6.4,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "139",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 96.73,
+          "deviation_sigma": 6.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "86",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 125.5,
+          "deviation_sigma": 6.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NE"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "121",
+              "resname": "ARG",
+              "atom": "NH2"
+            }
+          ],
+          "ideal": 119.2,
+          "model": 113.72,
+          "deviation_sigma": 6.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "90",
+              "resname": "LEU",
+              "atom": "CD2"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 127.88,
+          "deviation_sigma": 5.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "OE1"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 122.6,
+          "model": 128.17,
+          "deviation_sigma": 5.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "OG1"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "264",
+              "resname": "THR",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 109.3,
+          "model": 98.19,
+          "deviation_sigma": 5.6,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "138",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 99.12,
+          "deviation_sigma": 5.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 103.8,
+          "deviation_sigma": 5.2,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CE"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 123.0,
+          "deviation_sigma": 5.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "222",
+              "resname": "LYS",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 111.3,
+          "model": 99.68,
+          "deviation_sigma": 5.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 104.18,
+          "deviation_sigma": 5.0,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.4,
+          "model": 118.47,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 123.58,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CG1"
+            },
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "132",
+              "resname": "ILE",
+              "atom": "CG2"
+            }
+          ],
+          "ideal": 110.7,
+          "model": 96.7,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "C"
+            },
+            {
+              "chain": "B",
+              "residue": "292",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.89,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "CE"
+            },
+            {
+              "chain": "A",
+              "residue": "168",
+              "resname": "LYS",
+              "atom": "NZ"
+            }
+          ],
+          "ideal": 111.9,
+          "model": 126.8,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "157",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.79,
+          "deviation_sigma": 4.6,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "CD"
+            },
+            {
+              "chain": "A",
+              "residue": "59",
+              "resname": "GLN",
+              "atom": "NE2"
+            }
+          ],
+          "ideal": 116.4,
+          "model": 109.6,
+          "deviation_sigma": 4.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "77",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.34,
+          "deviation_sigma": 4.3,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CE2"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "CZ"
+            },
+            {
+              "chain": "A",
+              "residue": "52",
+              "resname": "TYR",
+              "atom": "OH"
+            }
+          ],
+          "ideal": 119.9,
+          "model": 132.31,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "188",
+              "resname": "VAL",
+              "atom": "CG1"
+            }
+          ],
+          "ideal": 110.4,
+          "model": 117.42,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CD1"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CE1"
+            }
+          ],
+          "ideal": 120.7,
+          "model": 113.69,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "130",
+              "resname": "GLN",
+              "atom": "CD"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 119.58,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "OE1"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "CD"
+            },
+            {
+              "chain": "B",
+              "residue": "263",
+              "resname": "GLU",
+              "atom": "OE2"
+            }
+          ],
+          "ideal": 122.9,
+          "model": 113.13,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        }
+      ],
+      "dihedral_outliers": [],
+      "input_sha256": "26eead161a3d997c0ee5cc9b3314577d802eb959e79aee7b4265f3ade23144e9",
+      "execution_manifest": "outputs/molprobity_qc/modeller-candidate/run.json",
+      "report": "outputs/molprobity_qc/modeller-candidate/molprobity.out",
+      "report_sha256": "82d8e97a63f14fc3830b3c8ab65a083b1aac699b5aa2caaab70ba31fec35924d",
+      "rotalyze_json": "outputs/molprobity_qc/modeller-candidate/rotalyze.json",
+      "rotalyze_sha256": "e409d0771251053ac185f692c6c8db6a911482cc313f82272b1174be6d9cee25"
+    },
+    "modeller-all98-001": {
+      "metrics": {
+        "clashscore": 9.58,
+        "rotamer_outliers_percent": 3.41,
+        "ramachandran_outliers_percent": 0.0,
+        "ramachandran_favored_percent": 98.59,
+        "bond_rmsd_angstrom": 0.0129,
+        "angle_rmsd_degrees": 1.57,
+        "molprobity_score": 1.91
+      },
+      "rotamer_outliers": [
+        {
+          "chain": "A",
+          "residue": "16",
+          "resname": "ASP",
+          "score": 0.1402570928447345,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "A",
+          "residue": "18",
+          "resname": "ILE",
+          "score": 0.01786984740051359,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "45",
+          "resname": "LEU",
+          "score": 0.05146702408029586,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "71",
+          "resname": "LEU",
+          "score": 0.057055069338302955,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "103",
+          "resname": "LEU",
+          "score": 0.22142531718030797,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "134",
+          "resname": "LEU",
+          "score": 0.2564229158250037,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "A",
+          "residue": "205",
+          "resname": "ILE",
+          "score": 0.014432320151821408,
+          "contains_reconstructed_atoms": false
+        },
+        {
+          "chain": "B",
+          "residue": "265",
+          "resname": "LYS",
+          "score": 0.0,
+          "contains_reconstructed_atoms": true
+        },
+        {
+          "chain": "B",
+          "residue": "294",
+          "resname": "LEU",
+          "score": 0.08678679789377355,
+          "contains_reconstructed_atoms": false
+        }
+      ],
+      "bond_length_outliers": [],
+      "bond_angle_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 112.6,
+          "model": 120.57,
+          "deviation_sigma": 8.0,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "274",
+              "resname": "GLN",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 114.1,
+          "model": 100.67,
+          "deviation_sigma": 6.7,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CB"
+            },
+            {
+              "chain": "B",
+              "residue": "296",
+              "resname": "PHE",
+              "atom": "CG"
+            }
+          ],
+          "ideal": 113.8,
+          "model": 108.04,
+          "deviation_sigma": 5.8,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "B",
+              "residue": "291",
+              "resname": "ASP",
+              "atom": "C"
+            },
+            {
+              "chain": "B",
+              "residue": "292",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.89,
+          "deviation_sigma": 4.7,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "156",
+              "resname": "SER",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "157",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.79,
+          "deviation_sigma": 4.6,
+          "involves_reconstructed_atom": false
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "CD2"
+            },
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "NE2"
+            },
+            {
+              "chain": "A",
+              "residue": "53",
+              "resname": "HIS",
+              "atom": "CE1"
+            }
+          ],
+          "ideal": 109.0,
+          "model": 104.52,
+          "deviation_sigma": 4.5,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "76",
+              "resname": "LEU",
+              "atom": "C"
+            },
+            {
+              "chain": "A",
+              "residue": "77",
+              "resname": "PRO",
+              "atom": "N"
+            }
+          ],
+          "ideal": 116.9,
+          "model": 123.34,
+          "deviation_sigma": 4.3,
+          "involves_reconstructed_atom": false
+        }
+      ],
+      "dihedral_outliers": [
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "20",
+              "resname": "ASP",
+              "atom": "OD1"
+            }
+          ],
+          "ideal": 0.0,
+          "model": -135.29,
+          "deviation_sigma": 5.3,
+          "involves_reconstructed_atom": true
+        },
+        {
+          "atoms": [
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CA"
+            },
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CB"
+            },
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "CG"
+            },
+            {
+              "chain": "A",
+              "residue": "16",
+              "resname": "ASP",
+              "atom": "OD1"
+            }
+          ],
+          "ideal": 0.0,
+          "model": -111.12,
+          "deviation_sigma": 4.1,
+          "involves_reconstructed_atom": true
+        }
+      ],
+      "input_sha256": "8a8f9ad79ae235e9179eb1e399d922968509d7b5fc47aa89071b4902bf5a8c04",
+      "execution_manifest": "outputs/molprobity_qc/modeller-all98-001/run.json",
+      "report": "outputs/molprobity_qc/modeller-all98-001/molprobity.out",
+      "report_sha256": "f6cfed78a64f1f2d31aa89e16b273006344b9864e02fbe6b5b43b10d580e7139",
+      "rotalyze_json": "outputs/molprobity_qc/modeller-all98-001/rotalyze.json",
+      "rotalyze_sha256": "90cce61b5481dece02e3778e78424015f1d3d85df2fac73c2ac27ce7f1a3a3e8"
+    }
+  },
+  "rotamer_evaluation_changes": [
+    {
+      "chain": "A",
+      "residue": "121",
+      "resname": "ARG",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "Allowed",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "13",
+      "resname": "THR",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "130",
+      "resname": "GLN",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Allowed"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "132",
+      "resname": "ILE",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "Allowed",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "135",
+      "resname": "VAL",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "138",
+      "resname": "LYS",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "Allowed",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "168",
+      "resname": "LYS",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Allowed"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "20",
+      "resname": "ASP",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "24",
+      "resname": "GLN",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "Allowed",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "52",
+      "resname": "TYR",
+      "evaluations": {
+        "rejected-draft": "Favored",
+        "modeller-candidate": "Favored",
+        "modeller-all98-001": "Allowed"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "54",
+      "resname": "LYS",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Allowed"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "59",
+      "resname": "GLN",
+      "evaluations": {
+        "rejected-draft": "Allowed",
+        "modeller-candidate": "Allowed",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "A",
+      "residue": "86",
+      "resname": "LYS",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "B",
+      "residue": "264",
+      "resname": "THR",
+      "evaluations": {
+        "rejected-draft": "OUTLIER",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "Favored"
+      }
+    },
+    {
+      "chain": "B",
+      "residue": "265",
+      "resname": "LYS",
+      "evaluations": {
+        "rejected-draft": "Favored",
+        "modeller-candidate": "OUTLIER",
+        "modeller-all98-001": "OUTLIER"
+      }
+    }
+  ],
+  "comparison_checks": {
+    "same_rotamer_residue_set": true,
+    "fixed_residue_rotamer_scores_unchanged": true
+  },
+  "interpretation": [
+    "All-98 local minimization improved aggregate geometry and clash metrics.",
+    "Residue-level reconstructed-atom outliers remain, so aggregate improvement is insufficient for acceptance.",
+    "Seven rotamer outliers are in completely frozen residues; do not remodel them solely to improve a global score.",
+    "Predefined 500-iteration local minimization is a candidate-generation trial, not proof of global convergence or discrete rotamer sampling."
+  ],
+  "next_step": "Explicit conformational rebuilding of unresolved reconstructed side chains, followed by the same QC; preserve experimental coordinates or justify any exception.",
+  "verification": {
+    "optimization_and_molprobity_completed": true,
+    "candidate_and_manifest_overwrite_guard": "passed; attempted repeat refused before writes, both hashes unchanged",
+    "python_compile_checks": "passed for optimization, comparison and MolProbity scripts",
+    "git_diff_whitespace_check": "passed"
+  }
+}

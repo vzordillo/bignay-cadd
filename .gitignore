@@ -1,0 +1,32 @@
+# Local reference documents and planning materials
+/docs/
+# Generated scientific inputs and outputs; track provenance in records/
+/inputs/
+/outputs/*
+!/outputs/figures/
+/outputs/figures/*.pse
+/outputs/figures/pymol_panels/
+/outputs/figures/pymol_main_anchors.json
+/outputs/figures/supplementary/*.pse
+/outputs/figures/supplementary/pymol_panels/
+/outputs/figures/supplementary/pymol_anchors.json
+/cache/
+/tools/
+# Downloaded Phenix installers
+/Phenix-*.sh
+/Phenix-*.pkg
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.marimo/
+__marimo__/
+.venv/
+build/
+dist/
+.DS_Store
+.env
+# Local credentials and license keys
+.api_keys
+api_keys

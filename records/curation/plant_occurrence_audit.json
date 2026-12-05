@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-05T04:39:18.406656+09:00",
+  "audit_name": "Natural_Product_Plant_Occurrence_Audit",
+  "citations": {
+    "LOTUS": "Rutz et al., eLife 2022;11:e70780 (DOI: 10.7554/eLife.70780)",
+    "COCONUT": "Sorokina et al., J. Cheminform. 2021;13:2 (DOI: 10.1186/s13321-020-00478-9)",
+    "KNApSAcK": "Afendi et al., Plant Cell Physiol. 2012;53:e1 (DOI: 10.1093/pcp/pcr165)",
+    "NPASS": "Zeng et al., Nucleic Acids Res. 2018;46:D1217-D1222 (DOI: 10.1093/nar/gkx1026)",
+    "Ertl_NP_Likeness": "Ertl et al., J. Chem. Inf. Model. 2008;48:68-74 (DOI: 10.1021/ci700286x)",
+    "NPClassifier": "Kim et al., J. Nat. Prod. 2021;84:2795-2807 (DOI: 10.1021/acs.jnatprod.1c00399)",
+    "MSI_2007": "Sumner et al., Metabolomics 2007;3:211-221 (DOI: 10.1007/s11306-007-0082-2)",
+    "Schymanski_2014": "Schymanski et al., Environ. Sci. Technol. 2014;48:2097-2098 (DOI: 10.1021/es5002105)"
+  },
+  "n_compounds": 87,
+  "primary_classification_scheme": "Binary plant-occurrence tag strictly from peer-reviewed natural-product databases (LOTUS, COCONUT, KNApSAcK, NPASS + NCBI Taxonomy Viridiplantae): Reference (1), Yes (53), No (33). Separates exact modeled-CID Viridiplantae hits (51) from connectivity-isomer-only Viridiplantae hits (2: GLC, DDA). All 86 library compounds remain ranked together without exclusion.",
+  "documented_in_plants_counts": {
+    "Yes": 53,
+    "No": 33,
+    "Reference": 1
+  },
+  "plant_hit_match_scope_counts": {
+    "exact_cid": 51,
+    "none": 33,
+    "connectivity_isomer_only": 2,
+    "reference": 1
+  },
+  "exact_cid_plant_np_hit_count": 51,
+  "connectivity_only_plant_np_entries": [
+    {
+      "code": "DDA",
+      "source_name": "(+/-)12(13)-DiHOME /(Z)-12,13-dihydroxyoctadec-9-enoic acid",
+      "modeled_pubchem_cid": 10236635,
+      "plant_matching_cids": [
+        25320870
+      ],
+      "plant_species_count": 1,
+      "sample_plant_species": [
+        "Ipomoea nil"
+      ]
+    },
+    {
+      "code": "GLC",
+      "source_name": "Glycocholic acid",
+      "modeled_pubchem_cid": 10140,
+      "plant_matching_cids": [
+        45109806
+      ],
+      "plant_species_count": 1,
+      "sample_plant_species": [
+        "Glycine max"
+      ]
+    }
+  ],
+  "taxonomy_query_truncated_at_1000_count": 12,
+  "taxonomy_query_truncated_at_1000_codes": [
+    "CIA",
+    "DCM",
+    "DEC",
+    "DLM",
+    "HAD",
+    "HXA",
+    "LIN",
+    "RHA",
+    "SQU",
+    "STE",
+    "STI",
+    "VTE"
+  ],
+  "tier_counts": {
+    "documented_plant_np_other_species": 41,
+    "not_in_np_databases": 30,
+    "documented_antidesma_or_phyllanthaceae_np": 12,
+    "documented_non_plant_only_np": 2,
+    "clinical_reference_control": 1,
+    "documented_np_unmapped_taxon": 1
+  },
+  "outputs": {
+    "raw_cache_json": "inputs/raw/np_databases/plant_occurrence_cache.json",
+    "raw_cache_sha256": "0275861ba59c93997dd3928996756d9c24d11e0c2412c32dd8e54c063a7d9e7d",
+    "csv": "records/curation/plant_occurrence_audit.csv",
+    "csv_sha256": "9e2b40ee90bf8fc4a483189688b24b79554b8ea0e8a2322f4936e8fe79bdf1e3"
+  }
+}

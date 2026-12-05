@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T02:09:20+09:00",
+  "environment": "bignay",
+  "platform": "osx-arm64",
+  "propka_version": "3.5.1",
+  "propka_build": "pyhecae5ae_2",
+  "command": "conda install -n bignay -c conda-forge propka=3.5.1 --yes",
+  "existing_packages_changed": 0,
+  "checks": {
+    "propka_import": "passed (3.5.1)",
+    "propka3_version": "propka3 3.5.1",
+    "pip_check": "No broken requirements found"
+  },
+  "log": "records/propka-installation.log",
+  "environment_snapshots": [
+    "environment/bignay-osx-arm64-after-propka.txt",
+    "environment/bignay-packages-after-propka.json"
+  ]
+}

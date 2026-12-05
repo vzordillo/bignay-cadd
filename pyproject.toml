@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bignay-cadd"
+version = "0.3.0"
+description = "Structure-based screening and exploratory candidate triage of the 87-compound Antidesma bunius (bignay) library against human CysLT1R (PDB: 6RZ4, UniProt Q9Y271)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gemmi",
+    "matplotlib",
+    "meeko>=0.8.0",
+    "numpy>=1.26,<2.0",
+    "pillow",
+    "rdkit",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "D", "UP", "B"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"

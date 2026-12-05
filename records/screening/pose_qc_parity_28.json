@@ -1,0 +1,274 @@
+{
+  "generated_at_utc": "2026-12-04T21:08:12.162457+00:00",
+  "milestone": "M06b",
+  "tools": {
+    "posebusters": "0.6.5",
+    "prolif": "2.2.3",
+    "runtime_environment": "tools/eval-venv"
+  },
+  "posebusters_summary": {
+    "config": "dock",
+    "total_poses_evaluated": 135,
+    "all_poses_strict_pass_count": 112,
+    "seed101_all111_strict_pass_count": 92,
+    "per_check_pass_counts": {
+      "sanitization": 135,
+      "inchi_convertible": 135,
+      "all_atoms_connected": 135,
+      "no_radicals": 135,
+      "bond_lengths": 135,
+      "bond_angles": 135,
+      "internal_steric_clash": 133,
+      "aromatic_ring_flatness": 135,
+      "non-aromatic_ring_non-flatness": 135,
+      "double_bond_flatness": 135,
+      "internal_energy": 113,
+      "protein-ligand_maximum_distance": 135,
+      "minimum_distance_to_protein": 135,
+      "volume_overlap_with_protein": 135
+    },
+    "seed101_failures": [
+      {
+        "state_id": "STI_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 2125.0207,
+        "volume_overlap_protein": 0.006011
+      },
+      {
+        "state_id": "DBA_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 184.9848,
+        "volume_overlap_protein": 0.003594
+      },
+      {
+        "state_id": "UBS_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 214.6173,
+        "volume_overlap_protein": 0.007215
+      },
+      {
+        "state_id": "AHP_zwitter",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 127.7686,
+        "volume_overlap_protein": 0.004288
+      },
+      {
+        "state_id": "MLN_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 129.0071,
+        "volume_overlap_protein": 0.003325
+      },
+      {
+        "state_id": "HPL_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 108.0652,
+        "volume_overlap_protein": 0.006827
+      },
+      {
+        "state_id": "MLE_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 335.3508,
+        "volume_overlap_protein": 0.002437
+      },
+      {
+        "state_id": "MHD_neutral",
+        "failed_checks": [
+          "internal_steric_clash",
+          "internal_energy"
+        ],
+        "energy_ratio": 390.3982,
+        "volume_overlap_protein": 0.000954
+      },
+      {
+        "state_id": "HAD_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 211.3434,
+        "volume_overlap_protein": 0.003223
+      },
+      {
+        "state_id": "DDS_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 199.4648,
+        "volume_overlap_protein": 0.004077
+      },
+      {
+        "state_id": "DEC_deprot",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 1759.8543,
+        "volume_overlap_protein": 0.006655
+      },
+      {
+        "state_id": "EDC_neutral",
+        "failed_checks": [
+          "internal_steric_clash"
+        ],
+        "energy_ratio": 4.9653,
+        "volume_overlap_protein": 0.004834
+      },
+      {
+        "state_id": "HXO_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 110.0272,
+        "volume_overlap_protein": 0.007437
+      },
+      {
+        "state_id": "DBA_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 790.2504,
+        "volume_overlap_protein": 0.001706
+      },
+      {
+        "state_id": "HPL_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 197.0787,
+        "volume_overlap_protein": 0.006511
+      },
+      {
+        "state_id": "STE_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 179.4113,
+        "volume_overlap_protein": 0.001991
+      },
+      {
+        "state_id": "HAD_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 204.4758,
+        "volume_overlap_protein": 0.007476
+      },
+      {
+        "state_id": "DEC_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 446.996,
+        "volume_overlap_protein": 0.010331
+      },
+      {
+        "state_id": "SBA_neutral",
+        "failed_checks": [
+          "internal_energy"
+        ],
+        "energy_ratio": 467.5945,
+        "volume_overlap_protein": 0.011364
+      }
+    ]
+  },
+  "prolif_summary": {
+    "interactions_configured": [
+      "HBDonor",
+      "HBAcceptor",
+      "Anionic",
+      "Cationic",
+      "PiStacking",
+      "PiCation",
+      "CationPi",
+      "Hydrophobic",
+      "XBAcceptor",
+      "XBDonor"
+    ],
+    "crystal_knt_phys_bits_count": 13,
+    "crystal_knt_phys_bits": [
+      "ARG253.B|PiCation",
+      "HIS190.A|Hydrophobic",
+      "HIS256.B|Hydrophobic",
+      "LEU189.A|Hydrophobic",
+      "LEU257.B|Hydrophobic",
+      "PHE112.A|Hydrophobic",
+      "PHE150.A|Hydrophobic",
+      "PHE158.A|Hydrophobic",
+      "TYR104.A|Hydrophobic",
+      "TYR108.A|Hydrophobic",
+      "VAL186.A|Hydrophobic",
+      "VAL192.A|Hydrophobic",
+      "VAL196.A|Hydrophobic"
+    ],
+    "cohort_states_evaluated": 28,
+    "cohort_poses_evaluated": 140,
+    "m06_vs_prolif_tanimoto_correlation_28": {
+      "n": 28,
+      "spearman_rho": 0.8878,
+      "spearman_pvalue": 2.999282895971173e-10,
+      "kendall_tau": 0.7433,
+      "kendall_pvalue": 4.957345852174482e-08
+    },
+    "focal_comparison": {
+      "PRA_deprot": {
+        "m06_consensus_tanimoto_vs_knt": 0.9167,
+        "prolif_consensus_tanimoto_vs_knt": 0.8571,
+        "prolif_median_tanimoto_vs_knt": 0.8571,
+        "prolif_consensus_bits_count": 13,
+        "prolif_consensus_bits": "ARG253.B|Hydrophobic; ARG253.B|PiCation; HIS190.A|Hydrophobic; HIS256.B|Hydrophobic; LEU189.A|Hydrophobic; LEU257.B|Hydrophobic; PHE112.A|Hydrophobic; PHE150.A|Hydrophobic; PHE158.A|Hydrophobic; TYR104.A|Hydrophobic; TYR108.A|Hydrophobic; VAL186.A|Hydrophobic; VAL196.A|Hydrophobic"
+      },
+      "EBC_neutral": {
+        "m06_consensus_tanimoto_vs_knt": 0.4615,
+        "prolif_consensus_tanimoto_vs_knt": 0.4,
+        "prolif_median_tanimoto_vs_knt": 0.4,
+        "prolif_consensus_bits_count": 8,
+        "prolif_consensus_bits": "ARG253.B|Hydrophobic; ARG253.B|PiCation; HIS190.A|Hydrophobic; HIS256.B|Hydrophobic; HIS256.B|PiStacking; LEU189.A|Hydrophobic; PHE158.A|Hydrophobic; TYR104.A|Hydrophobic"
+      },
+      "GLC_deprot": {
+        "m06_consensus_tanimoto_vs_knt": 0.3,
+        "prolif_consensus_tanimoto_vs_knt": 0.2143,
+        "prolif_median_tanimoto_vs_knt": 0.2143,
+        "prolif_consensus_bits_count": 4,
+        "prolif_consensus_bits": "ARG253.B|Hydrophobic; PHE158.A|Hydrophobic; TYR104.A|Hydrophobic; VAL186.A|Hydrophobic"
+      },
+      "VTE_neutral": {
+        "m06_consensus_tanimoto_vs_knt": 0.4074,
+        "prolif_consensus_tanimoto_vs_knt": 0.4667,
+        "prolif_median_tanimoto_vs_knt": 0.4375,
+        "prolif_consensus_bits_count": 9,
+        "prolif_consensus_bits": "ARG253.B|Hydrophobic; HIS190.A|Hydrophobic; HIS256.B|Hydrophobic; LEU257.B|Hydrophobic; PHE158.A|Hydrophobic; PHE174.A|HBDonor; TYR104.A|Hydrophobic; TYR108.A|Hydrophobic; VAL186.A|Hydrophobic"
+      },
+      "STI_neutral": {
+        "m06_consensus_tanimoto_vs_knt": 0.1562,
+        "prolif_consensus_tanimoto_vs_knt": 0.0714,
+        "prolif_median_tanimoto_vs_knt": 0.0714,
+        "prolif_consensus_bits_count": 2,
+        "prolif_consensus_bits": "HIS185.A|Hydrophobic; PHE158.A|Hydrophobic"
+      },
+      "SQU_neutral": {
+        "m06_consensus_tanimoto_vs_knt": 0.4643,
+        "prolif_consensus_tanimoto_vs_knt": 0.625,
+        "prolif_median_tanimoto_vs_knt": 0.5625,
+        "prolif_consensus_bits_count": 13,
+        "prolif_consensus_bits": "ARG253.B|Hydrophobic; HIS190.A|Hydrophobic; HIS256.B|Hydrophobic; LEU189.A|Hydrophobic; LEU257.B|Hydrophobic; PHE112.A|Hydrophobic; PHE150.A|Hydrophobic; PHE158.A|Hydrophobic; TYR104.A|Hydrophobic; TYR108.A|Hydrophobic; TYR249.B|Hydrophobic; VAL186.A|Hydrophobic; VAL277.B|Hydrophobic"
+      }
+    },
+    "methodological_note": "Standard RDKit PDB parsing of receptor_6rz4_dry.pdb keeps OpenMM fixed TYR104 hydroxyl proton torsion (~38.3 deg away from crystal KNT N0) and localized guanidinium +1 on ARG NH2 only, whereas custom fingerprints treat sp3 -OH/-SH/-NH3+ as torsionally rotatable and ARG guanidinium charge as delocalized."
+  },
+  "output_files": {
+    "csv": "records/screening/pose_qc_parity_28.csv",
+    "csv_sha256": "b428468441c58eda44be93191a140d6981e6eb1374aa97a696fa814e50c19631"
+  }
+}

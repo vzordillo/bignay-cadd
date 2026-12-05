@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-05T06:11:04.847594+09:00",
+  "workflow_step": "screening_87_ad4_dry",
+  "engine": "ad4",
+  "protocol": "AD4 (exhaustiveness=8, num_modes=10, cpu=2, seeds=[101, 202, 303])",
+  "primary_score_definition": "AutoDock4.2 binding free energy (kcal/mol, median across seeds)",
+  "secondary_score_definition": "Same as primary_score (AD4 kcal/mol)",
+  "n_states": 87,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "total_jobs": 261,
+  "total_wall_minutes": 0.03,
+  "basic_qc_all_seeds_pass_states": 87,
+  "basic_qc_total_poses_pass": 261,
+  "pra_crystal_rmsds_by_seed_angstrom": {
+    "101": 4.0535,
+    "202": 1.7764,
+    "303": 1.7247
+  },
+  "pra_median_crystal_rmsd_angstrom": 1.7764,
+  "top_15_compounds": [
+    {
+      "rank": 1,
+      "code": "PRA",
+      "state_id": "PRA_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -12.96,
+      "median_secondary_score": -12.96,
+      "median_cross_seed_rmsd_angstrom": 3.9277,
+      "median_tanimoto_all_vs_knt": 0.4286,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 2,
+      "code": "RHA",
+      "state_id": "RHA_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -11.831,
+      "median_secondary_score": -11.831,
+      "median_cross_seed_rmsd_angstrom": 0.3738,
+      "median_tanimoto_all_vs_knt": 0.2424,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 3,
+      "code": "SQU",
+      "state_id": "SQU_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -11.8,
+      "median_secondary_score": -11.8,
+      "median_cross_seed_rmsd_angstrom": 5.3064,
+      "median_tanimoto_all_vs_knt": 0.5517,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 4,
+      "code": "GLC",
+      "state_id": "GLC_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -11.657,
+      "median_secondary_score": -11.657,
+      "median_cross_seed_rmsd_angstrom": 7.8587,
+      "median_tanimoto_all_vs_knt": 0.2353,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 5,
+      "code": "STI",
+      "state_id": "STI_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -11.388,
+      "median_secondary_score": -11.388,
+      "median_cross_seed_rmsd_angstrom": 3.5604,
+      "median_tanimoto_all_vs_knt": 0.2424,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 6,
+      "code": "VTE",
+      "state_id": "VTE_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -11.24,
+      "median_secondary_score": -11.24,
+      "median_cross_seed_rmsd_angstrom": 3.34,
+      "median_tanimoto_all_vs_knt": 0.4643,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 7,
+      "code": "DPF",
+      "state_id": "DPF_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -9.719,
+      "median_secondary_score": -9.719,
+      "median_cross_seed_rmsd_angstrom": 10.7695,
+      "median_tanimoto_all_vs_knt": 0.2903,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 8,
+      "code": "IKP",
+      "state_id": "IKP_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -9.391,
+      "median_secondary_score": -9.391,
+      "median_cross_seed_rmsd_angstrom": 6.9052,
+      "median_tanimoto_all_vs_knt": 0.3704,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 9,
+      "code": "LRG",
+      "state_id": "LRG_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -9.376,
+      "median_secondary_score": -9.376,
+      "median_cross_seed_rmsd_angstrom": 1.2547,
+      "median_tanimoto_all_vs_knt": 0.25,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 10,
+      "code": "DBA",
+      "state_id": "DBA_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -9.338,
+      "median_secondary_score": -9.338,
+      "median_cross_seed_rmsd_angstrom": 1.1469,
+      "median_tanimoto_all_vs_knt": 0.44,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 11,
+      "code": "UBS",
+      "state_id": "UBS_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -9.094,
+      "median_secondary_score": -9.094,
+      "median_cross_seed_rmsd_angstrom": 2.1979,
+      "median_tanimoto_all_vs_knt": 0.4231,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 12,
+      "code": "DTS",
+      "state_id": "DTS_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -8.972,
+      "median_secondary_score": -8.972,
+      "median_cross_seed_rmsd_angstrom": 7.4032,
+      "median_tanimoto_all_vs_knt": 0.4643,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 13,
+      "code": "HNE",
+      "state_id": "HNE_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -8.963,
+      "median_secondary_score": -8.963,
+      "median_cross_seed_rmsd_angstrom": 0.8506,
+      "median_tanimoto_all_vs_knt": 0.2857,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 14,
+      "code": "HPL",
+      "state_id": "HPL_deprot",
+      "formal_charge": -1,
+      "median_primary_score": -8.937,
+      "median_secondary_score": -8.937,
+      "median_cross_seed_rmsd_angstrom": 12.7725,
+      "median_tanimoto_all_vs_knt": 0.4444,
+      "basic_qc_pass_seeds": 3
+    },
+    {
+      "rank": 15,
+      "code": "TET",
+      "state_id": "TET_neutral",
+      "formal_charge": 0,
+      "median_primary_score": -8.917,
+      "median_secondary_score": -8.917,
+      "median_cross_seed_rmsd_angstrom": 6.8519,
+      "median_tanimoto_all_vs_knt": 0.4615,
+      "basic_qc_pass_seeds": 3
+    }
+  ],
+  "outputs": {
+    "csv": "records/screening/screening_87_ad4_dry.csv",
+    "csv_sha256": "e241af63a3e2f046a4d47a70c75d43f14270a83b0b33ebb2c33cae16f73f927a",
+    "docking_dir": "outputs/docking/screening_87_ad4_dry"
+  }
+}

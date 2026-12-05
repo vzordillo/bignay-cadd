@@ -1,0 +1,299 @@
+{
+  "recorded_at": "2026-12-04T14:11:06.598337+09:00",
+  "milestone": "M04b_v2_curated_human_cyslt1r",
+  "target_accession": "Q9Y271",
+  "receptor_uniprot_match": "CLTR1_HUMAN (PDB: 6RZ4)",
+  "accepted_human_active_aids": {
+    "55231": "Human lung membrane CysLT1R (LTD4 receptor) inhibition [IC50]",
+    "55232": "Human lung membrane CysLT1R [3H]LTD4 binding affinity [Ki]",
+    "102799": "Human DMSO-differentiated U937 membrane [3H]LTD4 binding [IC50]",
+    "102800": "Human U937 cell membrane [3H]LTD4 binding [IC50]",
+    "497575": "Human dU937 CysLT1R LTD4-induced Ca2+ antagonism [IC50]",
+    "566263": "Human LTD4 receptor (CysLT1R) inhibition [IC50]",
+    "751668": "Human recombinant CysLT1R in CHOK1 [3H]LTD4 displacement [IC50/Ki]",
+    "1171359": "Human CysLT1R in CHO LTD4-induced antagonism [IC50]",
+    "1194279": "Human CysLT1R in CHO LTD4-induced antagonism [IC50]",
+    "1236046": "Human CysLT1R in CHOK1 LTD4-induced antagonism [IC50]",
+    "1236112": "Human CysLT1R antagonist activity [IC50]",
+    "1333945": "Human CysLT1R in AV12-664 antagonism [IC50]",
+    "1410776": "Human CysLT1R in COS7 antagonist potency [Kd]",
+    "1877343": "Human CysLT1R antagonist activity [IC50]",
+    "1877351": "Human CysLT1R in CHO LTD4-induced antagonism [IC50]"
+  },
+  "accepted_human_inactive_only_aids": {
+    "625145": "DrugMatrix human recombinant CysLT1R [3H]LTD4 radioligand binding",
+    "1789972": "Human LTD4/H Cerep selectivity binding panel",
+    "1790042": "Human CYSLT1_HS Eurofins-Panlabs selectivity panel",
+    "1790475": "Human CYSLT1_HS Eurofins-Panlabs selectivity panel",
+    "1790546": "Human CYSLT1_HS Eurofins-Panlabs selectivity panel",
+    "1791410": "Human LTD4 (h) CysLT1 CEREP ligand profiling",
+    "1794488": "Human CysLT1 Eurofins-Panlabs radioligand binding at 10 uM",
+    "2201787": "Human CYSLT1_HS Eurofins SafetyScreen44 radioactive assay",
+    "2281933": "Human LTD4 receptor Cerep binding panel at 10 uM",
+    "2282042": "Human CYSLT1_HS Eurofins SafetyScreen44 at 30 uM"
+  },
+  "rejected_aids_audit": {
+    "55233": {
+      "reason": "non_human_species_guinea_pig_lung",
+      "assay_name": "In vitro binding affinity against Cysteinyl leukotriene D4 receptor from guinea pig lung membrane"
+    },
+    "55234": {
+      "reason": "species_not_explicitly_human",
+      "assay_name": "Compound was tested for binding affinity against Cysteinyl leukotriene D4 receptor"
+    },
+    "55235": {
+      "reason": "species_not_explicitly_human",
+      "assay_name": "Compound were tested for inhibitory activity against Cysteinyl leukotriene D4 receptor"
+    },
+    "55236": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibitory activity against Cysteinyl leukotriene D4 receptor using [3H]- LTD4 at 10e5 (M)"
+    },
+    "101441": {
+      "reason": "non_receptor_basophil_leukotriene_release_assay",
+      "assay_name": "Compound was evaluated for the inhibition of anti-IgE stimulated LTC4/D4 release from human basophil"
+    },
+    "101442": {
+      "reason": "non_receptor_leukocyte_leukotriene_release_assay",
+      "assay_name": "Compound was evaluated for the inhibition of serum-opsonized zymosan stimulated LTC4/D4 release from human neutrophil"
+    },
+    "101444": {
+      "reason": "ambiguous_ltd4_inhibition_species_unspecified",
+      "assay_name": "Compound was tested for inhibitory activity against LTD4 (leukotriene)."
+    },
+    "101457": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Compound was evaluated for its antagonist affinity against LTD4 on human bronchial muscle"
+    },
+    "102801": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "In vitro antagonistic activity against leukotriene D4 receptor; A - Active"
+    },
+    "102802": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "In vivo antagonistic activity against leukotriene D4 receptor; A - Active"
+    },
+    "258918": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of leukotriene D4 at 1 nM"
+    },
+    "258919": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of leukotriene D4 at 100 nM"
+    },
+    "258920": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of leukotriene D4 at 10 uM"
+    },
+    "271818": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human LTD4 receptor at 10 uM"
+    },
+    "330935": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Activity at CysLT1 receptor expressed in CHO cells assessed as inhibition of in intracellular calcium concentration at 1 uM treated twice fo"
+    },
+    "338157": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from LTD4 receptor"
+    },
+    "338194": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from LTD4 receptor assessed as specific binding relative to total binding"
+    },
+    "390177": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human CysLT1 receptor at 3 uM"
+    },
+    "497576": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Antagonist activity at CysLT1 receptor in human dU937 cells assessed as inhibition of LTD4-induced increase of calcium level treated 30 mins"
+    },
+    "538803": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]Leukotriene D4 Leukotriene from cysteinyl CysLT1 receptor at 1 to 3 uM"
+    },
+    "566203": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human leukotriene D4 receptor at 1 uM relative to control"
+    },
+    "697398": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human cysteinyl CysLT1 receptor at 10 uM by radioligand displacement assay"
+    },
+    "713996": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human LTD4 receptor at 10 uM by CEREP assay"
+    },
+    "751732": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from human recombinant cysteinyl leukotriene receptor 1 expressed in CHOK1 cells at 10 uM after 30 mins relative to"
+    },
+    "752686": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human cysteinyl leukotriene-1 receptor at 10 uM relative to control"
+    },
+    "763074": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Antagonist activity at CysLT1 receptor (unknown origin) expressed in human dU937 cells assessed as reduction in LTD4-induced cytosolic free "
+    },
+    "779232": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Inhibition of CysLT1 receptor (unknown origin) at 10 uM"
+    },
+    "779858": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]-LTD4 from human recombinant leukotriene cysteinyl CysLT1 receptor expressed in CHO-K1 cells at 10 uM relative to contro"
+    },
+    "1060272": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human CysLT1 receptor at 10 uM relative to control"
+    },
+    "1138863": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Binding affinity to cysLTR1 (unknown origin) at 10 uM"
+    },
+    "1165351": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from human CysLT1 receptor at 10 uM"
+    },
+    "1178484": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human CysLT1 receptor at 3 uM by radioligand binding assay"
+    },
+    "1255785": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Binding affinity to LTD4 (unknown origin)"
+    },
+    "1255886": {
+      "reason": "agonist_activity_and_unknown_origin",
+      "assay_name": "Agonist activity at CysLT1 receptor (unknown origin) expressed in CHO cells assessed as calcium mobilization at 3 uM"
+    },
+    "1255931": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Antagonist activity at CysLT1 receptor (unknown origin) expressed in CHO cells assessed as calcium mobilization at 3 uM"
+    },
+    "1276492": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Inhibition of CysLT1 receptor (unknown origin) at 10 uM"
+    },
+    "1282699": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Binding affinity to human cysteinyl leukotriene receptor 1 at 10 uM by radioligand binding assay"
+    },
+    "1301650": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Antagonist activity against CysLT1 receptor (unknown origin) expressed in HEK293 cells assessed as inhibition of LTD4-induced calcium mobili"
+    },
+    "1370311": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H] LTD4 from recombinant human CysLT1 receptor expressed in CHOK1 cell membranes at 10 uM after 30 mins by scintillation c"
+    },
+    "1446800": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Inhibition of cysteinyl leukotriene receptor 1 (unknown origin) expressed in HEK293 cell membranes after 45 mins by scintillation spectromet"
+    },
+    "1492953": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H] LTD4 from recombinant human CysLT1 receptor expressed in CHOK1 cell membranes at 10 uM after 30 mins by scintillation c"
+    },
+    "1495861": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human leukotriene D4 receptor at 10 uM relative to control"
+    },
+    "1502406": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human cysteinyl cys leukotriene receptor 1 at 10 uM relative to control"
+    },
+    "1514837": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from recombinant human CysLT1 receptor at 10 uM after 60 mins by scintillation counting method relative to control"
+    },
+    "1516304": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Activity at human CysLT1 receptor at 10 uM"
+    },
+    "1560939": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Activity at human CysLT1 receptor up to 10 uM"
+    },
+    "1672892": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from full length recombinant human CysLT1 Leukotriene receptor expressed in CHO-K1 cells at 30 uM incubated for 30 "
+    },
+    "1673080": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from full length recombinant human CysLT1 Leukotriene receptor expressed in CHO-K1 cells assessed as residual bindi"
+    },
+    "1676695": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]-LTD4 from human recombinant CysLT1 Leukotriene receptor at 10 uM incubated for 60 mins by scintillation counting analys"
+    },
+    "1682266": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human CYSLTR1 expressed in CHO-K1 cells at 10 uM relative to control"
+    },
+    "1703671": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Binding affinity to Leukotriene D4 receptor (unknown origin) 10 umol/L by radioligand binding assay"
+    },
+    "1751680": {
+      "reason": "receptor_species_unknown_origin",
+      "assay_name": "Inhibition of LTD4 (unknown origin) at 0.1 to 1 uM"
+    },
+    "1791711": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "PRESTO-Tango GPCRome screening (CYSLTR1)"
+    },
+    "1794622": {
+      "reason": "mismatched_non_cyslt1r_subtype_assay",
+      "assay_name": "Leukotriene, Cysteinyl CysLT2 Eurofins-Panlabs radioligand binding assay"
+    },
+    "1812252": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Displacement of [3H]LTD4 from recombinant human CysLT1 receptor at 10 uM after 60 mins by scintillation counting method relative to control"
+    },
+    "1834639": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "CYSLT1_HS Eurofins SafetyScreen44 (BI)"
+    },
+    "1877350": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Antagonist activity against human CysLT1 expressed in CHO cells assessed as inhibition of LTD4 induced cytosolic Calcium ion mobilization at"
+    },
+    "1877361": {
+      "reason": "agonist_activity_not_antagonist",
+      "assay_name": "Agonist activity at human CysLT1 receptor"
+    },
+    "2055424": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Selectivity interaction (Eurofins CEREP Diversity Profile (receptors and ion channels)) EUB0000279b CYSLTR1"
+    },
+    "2187045": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "Inhibition of human CysLT1 at 10 uM relative to control"
+    },
+    "2200983": {
+      "reason": "single_point_or_unverified_format_not_in_curated_allowlist",
+      "assay_name": "RLU of CYSLTR1 at 1.0 \u00b5M in the Aequorin PRESTO-Tango GPCRome screen"
+    }
+  },
+  "files": {
+    "aids_concise": {
+      "path": "inputs/raw/pubchem/enrichment_q9y271/q9y271-aids-concise.json",
+      "sha256": "7b9efbb0499794af60406724b26e09eaff12b136f2173a9141415635670eae2c"
+    },
+    "q9y271_properties": {
+      "path": "inputs/raw/pubchem/enrichment_q9y271/q9y271-properties.json",
+      "sha256": "dccb332e9794f750fa2f4e3941610e386c991f1b70b69eb88953a0c8262f302c"
+    },
+    "monoacid_decoy_pool": {
+      "path": "inputs/raw/pubchem/enrichment_q9y271/pubchem-monoacid-decoy-pool.json",
+      "sha256": "671725753d84c6a73e477c29337a3fc1fb12e3459fd8678c37884eda6d637434"
+    },
+    "neutral_ebc_decoy_pool": {
+      "path": "inputs/raw/pubchem/enrichment_q9y271/pubchem-neutral-ebc-decoy-pool.json",
+      "sha256": "8d23ad0e469f42e3c0bb5edd5758ba461e03bb3c797218f99c5a98d81f494538"
+    }
+  }
+}
